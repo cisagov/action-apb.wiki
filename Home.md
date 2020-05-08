@@ -1,7 +1,7 @@
 
 # APB Status
 
-## 2020-05-08T17:02:14.487323
+## 2020-05-08T18:02:24.464672
 
 ## `org:cisagov archived:false`
 
@@ -96,7 +96,7 @@
 | cisagov/cool-sharedservices-nessus | [![GitHub Build Status](https://github.com/cisagov/cool-sharedservices-nessus/workflows/build/badge.svg)](https://github.com/cisagov/cool-sharedservices-nessus/actions)  | 1 day | False |
 | cisagov/cool-sharedservices-networking | [![GitHub Build Status](https://github.com/cisagov/cool-sharedservices-networking/workflows/build/badge.svg)](https://github.com/cisagov/cool-sharedservices-networking/actions)  | 1 month | False |
 | cisagov/cool-sharedservices-openvpn | [![GitHub Build Status](https://github.com/cisagov/cool-sharedservices-openvpn/workflows/build/badge.svg)](https://github.com/cisagov/cool-sharedservices-openvpn/actions)  | 1 month | False |
-| cisagov/cool-system | [![GitHub Build Status](https://github.com/cisagov/cool-system/workflows/build/badge.svg)](https://github.com/cisagov/cool-system/actions)  | 12 hours | False |
+| cisagov/cool-system | [![GitHub Build Status](https://github.com/cisagov/cool-system/workflows/build/badge.svg)](https://github.com/cisagov/cool-system/actions)  | 13 hours | False |
 | cisagov/cool-users-new-user-alarm | [![GitHub Build Status](https://github.com/cisagov/cool-users-new-user-alarm/workflows/build/badge.svg)](https://github.com/cisagov/cool-users-new-user-alarm/actions)  | 1 month | False |
 | cisagov/cool-users-non-admin | [![GitHub Build Status](https://github.com/cisagov/cool-users-non-admin/workflows/build/badge.svg)](https://github.com/cisagov/cool-users-non-admin/actions)  | 2 months | False |
 | cisagov/copy-old-es-database |  No workflow |  |  |
@@ -163,7 +163,7 @@
 | cisagov/saver |  No workflow |  |  |
 | cisagov/scan-target-data | [![GitHub Build Status](https://github.com/cisagov/scan-target-data/workflows/build/badge.svg)](https://github.com/cisagov/scan-target-data/actions)  | 3 months | False |
 | cisagov/scanner |  No workflow |  |  |
-| cisagov/setup-env-github-action | [![GitHub Build Status](https://github.com/cisagov/setup-env-github-action/workflows/build/badge.svg)](https://github.com/cisagov/setup-env-github-action/actions)  | 1 month | False |
+| cisagov/setup-env-github-action | [![GitHub Build Status](https://github.com/cisagov/setup-env-github-action/workflows/build/badge.svg)](https://github.com/cisagov/setup-env-github-action/actions)  | 40 minutes | False |
 | cisagov/skeleton-ansible-role | [![GitHub Build Status](https://github.com/cisagov/skeleton-ansible-role/workflows/build/badge.svg)](https://github.com/cisagov/skeleton-ansible-role/actions)  | 2 days | False |
 | cisagov/skeleton-aws-lambda | [![GitHub Build Status](https://github.com/cisagov/skeleton-aws-lambda/workflows/build/badge.svg)](https://github.com/cisagov/skeleton-aws-lambda/actions)  | 1 week | False |
 | cisagov/skeleton-docker | [![GitHub Build Status](https://github.com/cisagov/skeleton-docker/workflows/build/badge.svg)](https://github.com/cisagov/skeleton-docker/actions)  | 2 weeks | False |
