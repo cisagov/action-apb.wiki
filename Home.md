@@ -1,7 +1,7 @@
 
 # APB Status
 
-## 2020-05-09T21:32:34.483614
+## 2020-05-09T22:02:26.431524
 
 ## `org:cisagov archived:false`
 
@@ -176,7 +176,7 @@
 | cisagov/sslyze-lambda |  No workflow |  |  |
 | cisagov/ssm-read-role-tf-module | [![GitHub Build Status](https://github.com/cisagov/ssm-read-role-tf-module/workflows/build/badge.svg)](https://github.com/cisagov/ssm-read-role-tf-module/actions)  | 2 months | False |
 | cisagov/stix-editor |  No workflow |  |  |
-| cisagov/teamserver-packer | [![GitHub Build Status](https://github.com/cisagov/teamserver-packer/workflows/build/badge.svg)](https://github.com/cisagov/teamserver-packer/actions)  | 17 hours | False |
+| cisagov/teamserver-packer | [![GitHub Build Status](https://github.com/cisagov/teamserver-packer/workflows/build/badge.svg)](https://github.com/cisagov/teamserver-packer/actions)  | 18 hours | False |
 | cisagov/tic3.0 |  No workflow |  |  |
 | cisagov/travis-wait-improved | [![GitHub Build Status](https://github.com/cisagov/travis-wait-improved/workflows/build/badge.svg)](https://github.com/cisagov/travis-wait-improved/actions)  | 4 months | True |
 | cisagov/trustymail |  No workflow |  |  |
