@@ -1,7 +1,7 @@
 
 # APB Status
 
-## 2020-05-11T10:02:15.495567
+## 2020-05-11T11:02:20.486815
 
 ## `org:cisagov archived:false`
 
@@ -93,10 +93,10 @@
 | cisagov/cool-dns-cyber.dhs.gov | [![GitHub Build Status](https://github.com/cisagov/cool-dns-cyber.dhs.gov/workflows/build/badge.svg)](https://github.com/cisagov/cool-dns-cyber.dhs.gov/actions)  | 3 weeks | False |
 | cisagov/cool-dns-dmarc-import | [![GitHub Build Status](https://github.com/cisagov/cool-dns-dmarc-import/workflows/build/badge.svg)](https://github.com/cisagov/cool-dns-dmarc-import/actions)  | 1 month | False |
 | cisagov/cool-images-parameterstore | [![GitHub Build Status](https://github.com/cisagov/cool-images-parameterstore/workflows/build/badge.svg)](https://github.com/cisagov/cool-images-parameterstore/actions)  | 2 months | False |
-| cisagov/cool-sharedservices-freeipa | [![GitHub Build Status](https://github.com/cisagov/cool-sharedservices-freeipa/workflows/build/badge.svg)](https://github.com/cisagov/cool-sharedservices-freeipa/actions)  | 16 hours | False |
+| cisagov/cool-sharedservices-freeipa | [![GitHub Build Status](https://github.com/cisagov/cool-sharedservices-freeipa/workflows/build/badge.svg)](https://github.com/cisagov/cool-sharedservices-freeipa/actions)  | 17 hours | False |
 | cisagov/cool-sharedservices-nessus | [![GitHub Build Status](https://github.com/cisagov/cool-sharedservices-nessus/workflows/build/badge.svg)](https://github.com/cisagov/cool-sharedservices-nessus/actions)  | 4 days | False |
 | cisagov/cool-sharedservices-networking | [![GitHub Build Status](https://github.com/cisagov/cool-sharedservices-networking/workflows/build/badge.svg)](https://github.com/cisagov/cool-sharedservices-networking/actions)  | 1 month | False |
-| cisagov/cool-sharedservices-openvpn | [![GitHub Build Status](https://github.com/cisagov/cool-sharedservices-openvpn/workflows/build/badge.svg)](https://github.com/cisagov/cool-sharedservices-openvpn/actions)  | 16 hours | False |
+| cisagov/cool-sharedservices-openvpn | [![GitHub Build Status](https://github.com/cisagov/cool-sharedservices-openvpn/workflows/build/badge.svg)](https://github.com/cisagov/cool-sharedservices-openvpn/actions)  | 17 hours | False |
 | cisagov/cool-system | [![GitHub Build Status](https://github.com/cisagov/cool-system/workflows/build/badge.svg)](https://github.com/cisagov/cool-system/actions)  | 3 days | False |
 | cisagov/cool-users-new-user-alarm | [![GitHub Build Status](https://github.com/cisagov/cool-users-new-user-alarm/workflows/build/badge.svg)](https://github.com/cisagov/cool-users-new-user-alarm/actions)  | 1 month | False |
 | cisagov/cool-users-non-admin | [![GitHub Build Status](https://github.com/cisagov/cool-users-non-admin/workflows/build/badge.svg)](https://github.com/cisagov/cool-users-non-admin/actions)  | 2 months | False |
