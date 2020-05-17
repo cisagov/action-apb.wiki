@@ -1,7 +1,7 @@
 
 # APB Status
 
-## 2020-05-17T11:02:21.601038
+## 2020-05-17T12:02:38.954933
 
 ## `org:cisagov archived:false`
 
@@ -153,7 +153,7 @@
 | cisagov/orchestrator |  No workflow |  |  |
 | cisagov/pca-gophish-composition | [![GitHub Build Status](https://github.com/cisagov/pca-gophish-composition/workflows/build/badge.svg)](https://github.com/cisagov/pca-gophish-composition/actions)  | 1 day | False |
 | cisagov/pca-gophish-composition-packer |  No workflow |  |  |
-| cisagov/pca-teamserver-aws | [![GitHub Build Status](https://github.com/cisagov/pca-teamserver-aws/workflows/build/badge.svg)](https://github.com/cisagov/pca-teamserver-aws/actions)  | 1 day | False |
+| cisagov/pca-teamserver-aws | [![GitHub Build Status](https://github.com/cisagov/pca-teamserver-aws/workflows/build/badge.svg)](https://github.com/cisagov/pca-teamserver-aws/actions)  | 2 days | False |
 | cisagov/pca-terraform |  No workflow |  |  |
 | cisagov/pca-vm-import |  No workflow |  |  |
 | cisagov/performance-parser |  No workflow |  |  |
