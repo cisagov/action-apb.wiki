@@ -1,7 +1,7 @@
 
 # APB Status
 
-## 2020-05-25T20:03:46.853467
+## 2020-05-25T21:03:20.634885
 
 ## `org:cisagov archived:false`
 
@@ -159,7 +159,7 @@
 | cisagov/pca-terraform |  No workflow |  |  |
 | cisagov/pca-vm-import |  No workflow |  |  |
 | cisagov/performance-parser |  No workflow |  |  |
-| cisagov/postfix-docker | [![GitHub Build Status](https://github.com/cisagov/postfix-docker/workflows/build/badge.svg)](https://github.com/cisagov/postfix-docker/actions)  | 6 hours | False |
+| cisagov/postfix-docker | [![GitHub Build Status](https://github.com/cisagov/postfix-docker/workflows/build/badge.svg)](https://github.com/cisagov/postfix-docker/actions)  | 7 hours | False |
 | cisagov/pshtt |  No workflow |  |  |
 | cisagov/pshtt_reporter |  No workflow |  |  |
 | cisagov/restore-es-database-from-snapshot |  No workflow |  |  |
