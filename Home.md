@@ -1,7 +1,7 @@
 
 # APB Status
 
-## 2020-05-25T23:03:31.994097
+## 2020-05-26T00:07:08.968877
 
 ## `org:cisagov archived:false`
 
@@ -42,7 +42,7 @@
 | cisagov/ansible-role-freeipa-server | [![GitHub Build Status](https://github.com/cisagov/ansible-role-freeipa-server/workflows/build/badge.svg)](https://github.com/cisagov/ansible-role-freeipa-server/actions)  | 1 month | False |
 | cisagov/ansible-role-guacamole | [![GitHub Build Status](https://github.com/cisagov/ansible-role-guacamole/workflows/build/badge.svg)](https://github.com/cisagov/ansible-role-guacamole/actions)  | 3 months | False |
 | cisagov/ansible-role-htop | [![GitHub Build Status](https://github.com/cisagov/ansible-role-htop/workflows/build/badge.svg)](https://github.com/cisagov/ansible-role-htop/actions)  | 3 months | False |
-| cisagov/ansible-role-kali | [![GitHub Build Status](https://github.com/cisagov/ansible-role-kali/workflows/build/badge.svg)](https://github.com/cisagov/ansible-role-kali/actions)  | 1 week | False |
+| cisagov/ansible-role-kali | [![GitHub Build Status](https://github.com/cisagov/ansible-role-kali/workflows/build/badge.svg)](https://github.com/cisagov/ansible-role-kali/actions)  | 1 week | True |
 | cisagov/ansible-role-libselinux-python |  No workflow |  |  |
 | cisagov/ansible-role-logrotate | [![GitHub Build Status](https://github.com/cisagov/ansible-role-logrotate/workflows/build/badge.svg)](https://github.com/cisagov/ansible-role-logrotate/actions)  | 3 months | False |
 | cisagov/ansible-role-mongo |  No workflow |  |  |
@@ -94,7 +94,7 @@
 | cisagov/cool-dns-certboto | [![GitHub Build Status](https://github.com/cisagov/cool-dns-certboto/workflows/build/badge.svg)](https://github.com/cisagov/cool-dns-certboto/actions)  | 3 months | False |
 | cisagov/cool-dns-cyber.dhs.gov | [![GitHub Build Status](https://github.com/cisagov/cool-dns-cyber.dhs.gov/workflows/build/badge.svg)](https://github.com/cisagov/cool-dns-cyber.dhs.gov/actions)  | 1 month | False |
 | cisagov/cool-dns-dmarc-import | [![GitHub Build Status](https://github.com/cisagov/cool-dns-dmarc-import/workflows/build/badge.svg)](https://github.com/cisagov/cool-dns-dmarc-import/actions)  | 1 month | False |
-| cisagov/cool-images-parameterstore | [![GitHub Build Status](https://github.com/cisagov/cool-images-parameterstore/workflows/build/badge.svg)](https://github.com/cisagov/cool-images-parameterstore/actions)  | 2 months | True |
+| cisagov/cool-images-parameterstore | [![GitHub Build Status](https://github.com/cisagov/cool-images-parameterstore/workflows/build/badge.svg)](https://github.com/cisagov/cool-images-parameterstore/actions)  | 2 months | False |
 | cisagov/cool-sharedservices-freeipa | [![GitHub Build Status](https://github.com/cisagov/cool-sharedservices-freeipa/workflows/build/badge.svg)](https://github.com/cisagov/cool-sharedservices-freeipa/actions)  | 3 days | False |
 | cisagov/cool-sharedservices-nessus | [![GitHub Build Status](https://github.com/cisagov/cool-sharedservices-nessus/workflows/build/badge.svg)](https://github.com/cisagov/cool-sharedservices-nessus/actions)  | 3 weeks | False |
 | cisagov/cool-sharedservices-networking | [![GitHub Build Status](https://github.com/cisagov/cool-sharedservices-networking/workflows/build/badge.svg)](https://github.com/cisagov/cool-sharedservices-networking/actions)  | 2 months | False |
@@ -159,7 +159,7 @@
 | cisagov/pca-terraform |  No workflow |  |  |
 | cisagov/pca-vm-import |  No workflow |  |  |
 | cisagov/performance-parser |  No workflow |  |  |
-| cisagov/postfix-docker | [![GitHub Build Status](https://github.com/cisagov/postfix-docker/workflows/build/badge.svg)](https://github.com/cisagov/postfix-docker/actions)  | 9 hours | False |
+| cisagov/postfix-docker | [![GitHub Build Status](https://github.com/cisagov/postfix-docker/workflows/build/badge.svg)](https://github.com/cisagov/postfix-docker/actions)  | 10 hours | False |
 | cisagov/pshtt |  No workflow |  |  |
 | cisagov/pshtt_reporter |  No workflow |  |  |
 | cisagov/restore-es-database-from-snapshot |  No workflow |  |  |
