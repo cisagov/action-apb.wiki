@@ -1,7 +1,7 @@
 
 # APB Status
 
-## 2020-05-30T22:02:38.708564
+## 2020-05-30T23:02:51.654904
 
 ## `org:cisagov archived:false`
 
@@ -58,6 +58,7 @@
 | cisagov/ansible-role-openvpn | [![GitHub Build Status](https://github.com/cisagov/ansible-role-openvpn/workflows/build/badge.svg)](https://github.com/cisagov/ansible-role-openvpn/actions)  | 1 month | True |
 | cisagov/ansible-role-oracle-java | [![GitHub Build Status](https://github.com/cisagov/ansible-role-oracle-java/workflows/build/badge.svg)](https://github.com/cisagov/ansible-role-oracle-java/actions)  | 6 months | False |
 | cisagov/ansible-role-orchestrator |  No workflow |  |  |
+| cisagov/ansible-role-pca-gophish-composition | [![GitHub Build Status](https://github.com/cisagov/ansible-role-pca-gophish-composition/workflows/build/badge.svg)](https://github.com/cisagov/ansible-role-pca-gophish-composition/actions)  | 2 weeks | False |
 | cisagov/ansible-role-persist-journald | [![GitHub Build Status](https://github.com/cisagov/ansible-role-persist-journald/workflows/build/badge.svg)](https://github.com/cisagov/ansible-role-persist-journald/actions)  | 3 months | False |
 | cisagov/ansible-role-pip | [![GitHub Build Status](https://github.com/cisagov/ansible-role-pip/workflows/build/badge.svg)](https://github.com/cisagov/ansible-role-pip/actions)  | 1 month | False |
 | cisagov/ansible-role-python | [![GitHub Build Status](https://github.com/cisagov/ansible-role-python/workflows/build/badge.svg)](https://github.com/cisagov/ansible-role-python/actions)  | 3 weeks | False |
@@ -127,7 +128,7 @@
 | cisagov/docker-kali-ansible |  No workflow |  |  |
 | cisagov/domain-manager |  No workflow |  |  |
 | cisagov/elastic-ips-terraform |  No workflow |  |  |
-| cisagov/findings-data-import-lambda | [![GitHub Build Status](https://github.com/cisagov/findings-data-import-lambda/workflows/build/badge.svg)](https://github.com/cisagov/findings-data-import-lambda/actions)  | 4 months | False |
+| cisagov/findings-data-import-lambda | [![GitHub Build Status](https://github.com/cisagov/findings-data-import-lambda/workflows/build/badge.svg)](https://github.com/cisagov/findings-data-import-lambda/actions)  | 4 months | True |
 | cisagov/findings-data-import-terraform |  No workflow |  |  |
 | cisagov/findings-data-s3-users | [![GitHub Build Status](https://github.com/cisagov/findings-data-s3-users/workflows/build/badge.svg)](https://github.com/cisagov/findings-data-s3-users/actions)  | 6 months | False |
 | cisagov/flare-misp-service |  No workflow |  |  |
@@ -174,7 +175,7 @@
 | cisagov/setup-env-github-action | [![GitHub Build Status](https://github.com/cisagov/setup-env-github-action/workflows/build/badge.svg)](https://github.com/cisagov/setup-env-github-action/actions)  | 1 day | False |
 | cisagov/skeleton-ansible-role | [![GitHub Build Status](https://github.com/cisagov/skeleton-ansible-role/workflows/build/badge.svg)](https://github.com/cisagov/skeleton-ansible-role/actions)  | 2 days | False |
 | cisagov/skeleton-aws-lambda | [![GitHub Build Status](https://github.com/cisagov/skeleton-aws-lambda/workflows/build/badge.svg)](https://github.com/cisagov/skeleton-aws-lambda/actions)  | 1 week | False |
-| cisagov/skeleton-docker | [![GitHub Build Status](https://github.com/cisagov/skeleton-docker/workflows/build/badge.svg)](https://github.com/cisagov/skeleton-docker/actions)  | 2 weeks | True |
+| cisagov/skeleton-docker | [![GitHub Build Status](https://github.com/cisagov/skeleton-docker/workflows/build/badge.svg)](https://github.com/cisagov/skeleton-docker/actions)  | 1 hour | False |
 | cisagov/skeleton-generic | [![GitHub Build Status](https://github.com/cisagov/skeleton-generic/workflows/build/badge.svg)](https://github.com/cisagov/skeleton-generic/actions)  | 2 weeks | False |
 | cisagov/skeleton-packer | [![GitHub Build Status](https://github.com/cisagov/skeleton-packer/workflows/build/badge.svg)](https://github.com/cisagov/skeleton-packer/actions)  | 3 days | False |
 | cisagov/skeleton-packer-cool | [![GitHub Build Status](https://github.com/cisagov/skeleton-packer-cool/workflows/build/badge.svg)](https://github.com/cisagov/skeleton-packer-cool/actions)  | 3 days | False |
