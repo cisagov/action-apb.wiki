@@ -1,7 +1,7 @@
 
 # APB Status
 
-## 2020-05-30T23:02:51.654904
+## 2020-05-31T00:06:09.690393
 
 ## `org:cisagov archived:false`
 
@@ -175,7 +175,7 @@
 | cisagov/setup-env-github-action | [![GitHub Build Status](https://github.com/cisagov/setup-env-github-action/workflows/build/badge.svg)](https://github.com/cisagov/setup-env-github-action/actions)  | 1 day | False |
 | cisagov/skeleton-ansible-role | [![GitHub Build Status](https://github.com/cisagov/skeleton-ansible-role/workflows/build/badge.svg)](https://github.com/cisagov/skeleton-ansible-role/actions)  | 2 days | False |
 | cisagov/skeleton-aws-lambda | [![GitHub Build Status](https://github.com/cisagov/skeleton-aws-lambda/workflows/build/badge.svg)](https://github.com/cisagov/skeleton-aws-lambda/actions)  | 1 week | False |
-| cisagov/skeleton-docker | [![GitHub Build Status](https://github.com/cisagov/skeleton-docker/workflows/build/badge.svg)](https://github.com/cisagov/skeleton-docker/actions)  | 1 hour | False |
+| cisagov/skeleton-docker | [![GitHub Build Status](https://github.com/cisagov/skeleton-docker/workflows/build/badge.svg)](https://github.com/cisagov/skeleton-docker/actions)  | 2 hours | False |
 | cisagov/skeleton-generic | [![GitHub Build Status](https://github.com/cisagov/skeleton-generic/workflows/build/badge.svg)](https://github.com/cisagov/skeleton-generic/actions)  | 2 weeks | False |
 | cisagov/skeleton-packer | [![GitHub Build Status](https://github.com/cisagov/skeleton-packer/workflows/build/badge.svg)](https://github.com/cisagov/skeleton-packer/actions)  | 3 days | False |
 | cisagov/skeleton-packer-cool | [![GitHub Build Status](https://github.com/cisagov/skeleton-packer-cool/workflows/build/badge.svg)](https://github.com/cisagov/skeleton-packer-cool/actions)  | 3 days | False |
