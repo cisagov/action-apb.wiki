@@ -1,7 +1,7 @@
 
 # APB Status
 
-## 2020-06-07T15:02:51.613120
+## 2020-06-07T16:03:07.660628
 
 ## `org:cisagov archived:false`
 
@@ -59,7 +59,6 @@
 | cisagov/ansible-role-oracle-java | [![GitHub Build Status](https://github.com/cisagov/ansible-role-oracle-java/workflows/build/badge.svg)](https://github.com/cisagov/ansible-role-oracle-java/actions)  | 6 months | False |
 | cisagov/ansible-role-orchestrator |  No workflow |  |  |
 | cisagov/ansible-role-pca-gophish-composition | [![GitHub Build Status](https://github.com/cisagov/ansible-role-pca-gophish-composition/workflows/build/badge.svg)](https://github.com/cisagov/ansible-role-pca-gophish-composition/actions)  | 3 weeks | False |
-| cisagov/ansible-role-persist-journald | [![GitHub Build Status](https://github.com/cisagov/ansible-role-persist-journald/workflows/build/badge.svg)](https://github.com/cisagov/ansible-role-persist-journald/actions)  | 3 months | False |
 | cisagov/ansible-role-pip | [![GitHub Build Status](https://github.com/cisagov/ansible-role-pip/workflows/build/badge.svg)](https://github.com/cisagov/ansible-role-pip/actions)  | 2 months | False |
 | cisagov/ansible-role-python | [![GitHub Build Status](https://github.com/cisagov/ansible-role-python/workflows/build/badge.svg)](https://github.com/cisagov/ansible-role-python/actions)  | 1 month | False |
 | cisagov/ansible-role-remove-python2 | [![GitHub Build Status](https://github.com/cisagov/ansible-role-remove-python2/workflows/build/badge.svg)](https://github.com/cisagov/ansible-role-remove-python2/actions)  | 1 month | False |
@@ -148,6 +147,7 @@
 | cisagov/kali-packer | [![GitHub Build Status](https://github.com/cisagov/kali-packer/workflows/build/badge.svg)](https://github.com/cisagov/kali-packer/actions)  | 1 week | False |
 | cisagov/lambda_functions |  No workflow |  |  |
 | cisagov/lcgit |  No workflow |  |  |
+| cisagov/manage-cyhy-ops | [![GitHub Build Status](https://github.com/cisagov/manage-cyhy-ops/workflows/build/badge.svg)](https://github.com/cisagov/manage-cyhy-ops/actions)  | 1 month | False |
 | cisagov/molecule-iam-user-tf-module | [![GitHub Build Status](https://github.com/cisagov/molecule-iam-user-tf-module/workflows/build/badge.svg)](https://github.com/cisagov/molecule-iam-user-tf-module/actions)  | 2 weeks | False |
 | cisagov/molecule-packer-ci-iam-user-tf-module | [![GitHub Build Status](https://github.com/cisagov/molecule-packer-ci-iam-user-tf-module/workflows/build/badge.svg)](https://github.com/cisagov/molecule-packer-ci-iam-user-tf-module/actions)  | 3 months | True |
 | cisagov/mongo-db-from-config |  No workflow |  |  |
@@ -174,7 +174,7 @@
 | cisagov/setup-env-github-action | [![GitHub Build Status](https://github.com/cisagov/setup-env-github-action/workflows/build/badge.svg)](https://github.com/cisagov/setup-env-github-action/actions)  | 1 week | True |
 | cisagov/skeleton-ansible-role | [![GitHub Build Status](https://github.com/cisagov/skeleton-ansible-role/workflows/build/badge.svg)](https://github.com/cisagov/skeleton-ansible-role/actions)  | 3 days | False |
 | cisagov/skeleton-aws-lambda | [![GitHub Build Status](https://github.com/cisagov/skeleton-aws-lambda/workflows/build/badge.svg)](https://github.com/cisagov/skeleton-aws-lambda/actions)  | 2 weeks | False |
-| cisagov/skeleton-docker | [![GitHub Build Status](https://github.com/cisagov/skeleton-docker/workflows/build/badge.svg)](https://github.com/cisagov/skeleton-docker/actions)  | 15 hours | False |
+| cisagov/skeleton-docker | [![GitHub Build Status](https://github.com/cisagov/skeleton-docker/workflows/build/badge.svg)](https://github.com/cisagov/skeleton-docker/actions)  | 16 hours | False |
 | cisagov/skeleton-generic | [![GitHub Build Status](https://github.com/cisagov/skeleton-generic/workflows/build/badge.svg)](https://github.com/cisagov/skeleton-generic/actions)  | 3 weeks | False |
 | cisagov/skeleton-packer | [![GitHub Build Status](https://github.com/cisagov/skeleton-packer/workflows/build/badge.svg)](https://github.com/cisagov/skeleton-packer/actions)  | 4 days | False |
 | cisagov/skeleton-packer-cool | [![GitHub Build Status](https://github.com/cisagov/skeleton-packer-cool/workflows/build/badge.svg)](https://github.com/cisagov/skeleton-packer-cool/actions)  | 2 weeks | False |
