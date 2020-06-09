@@ -1,7 +1,7 @@
 
 # APB Status
 
-## 2020-06-09T14:03:02.660831
+## 2020-06-09T15:03:01.795739
 
 ## `org:cisagov archived:false`
 
@@ -39,10 +39,10 @@
 | cisagov/ansible-role-docker | [![GitHub Build Status](https://github.com/cisagov/ansible-role-docker/workflows/build/badge.svg)](https://github.com/cisagov/ansible-role-docker/actions)  | 3 weeks | False |
 | cisagov/ansible-role-domain-manager | [![GitHub Build Status](https://github.com/cisagov/ansible-role-domain-manager/workflows/build/badge.svg)](https://github.com/cisagov/ansible-role-domain-manager/actions)  | 6 days | False |
 | cisagov/ansible-role-freeipa-client | [![GitHub Build Status](https://github.com/cisagov/ansible-role-freeipa-client/workflows/build/badge.svg)](https://github.com/cisagov/ansible-role-freeipa-client/actions)  | 1 day | False |
-| cisagov/ansible-role-freeipa-server | [![GitHub Build Status](https://github.com/cisagov/ansible-role-freeipa-server/workflows/build/badge.svg)](https://github.com/cisagov/ansible-role-freeipa-server/actions)  | 20 hours | False |
+| cisagov/ansible-role-freeipa-server | [![GitHub Build Status](https://github.com/cisagov/ansible-role-freeipa-server/workflows/build/badge.svg)](https://github.com/cisagov/ansible-role-freeipa-server/actions)  | 18 minutes | False |
 | cisagov/ansible-role-guacamole | [![GitHub Build Status](https://github.com/cisagov/ansible-role-guacamole/workflows/build/badge.svg)](https://github.com/cisagov/ansible-role-guacamole/actions)  | 3 months | False |
 | cisagov/ansible-role-htop | [![GitHub Build Status](https://github.com/cisagov/ansible-role-htop/workflows/build/badge.svg)](https://github.com/cisagov/ansible-role-htop/actions)  | 3 months | False |
-| cisagov/ansible-role-kali | [![GitHub Build Status](https://github.com/cisagov/ansible-role-kali/workflows/build/badge.svg)](https://github.com/cisagov/ansible-role-kali/actions)  | 12 hours | False |
+| cisagov/ansible-role-kali | [![GitHub Build Status](https://github.com/cisagov/ansible-role-kali/workflows/build/badge.svg)](https://github.com/cisagov/ansible-role-kali/actions)  | 13 hours | False |
 | cisagov/ansible-role-libselinux-python |  No workflow |  |  |
 | cisagov/ansible-role-logrotate | [![GitHub Build Status](https://github.com/cisagov/ansible-role-logrotate/workflows/build/badge.svg)](https://github.com/cisagov/ansible-role-logrotate/actions)  | 3 months | False |
 | cisagov/ansible-role-mongo |  No workflow |  |  |
@@ -134,12 +134,12 @@
 | cisagov/flare-misp-service |  No workflow |  |  |
 | cisagov/freeipa-client-packer | [![GitHub Build Status](https://github.com/cisagov/freeipa-client-packer/workflows/build/badge.svg)](https://github.com/cisagov/freeipa-client-packer/actions)  | 3 months | False |
 | cisagov/freeipa-client-tf-module | [![GitHub Build Status](https://github.com/cisagov/freeipa-client-tf-module/workflows/build/badge.svg)](https://github.com/cisagov/freeipa-client-tf-module/actions)  | 4 months | True |
-| cisagov/freeipa-server-packer | [![GitHub Build Status](https://github.com/cisagov/freeipa-server-packer/workflows/build/badge.svg)](https://github.com/cisagov/freeipa-server-packer/actions)  | 20 hours | False |
+| cisagov/freeipa-server-packer | [![GitHub Build Status](https://github.com/cisagov/freeipa-server-packer/workflows/build/badge.svg)](https://github.com/cisagov/freeipa-server-packer/actions)  | 1 day | False |
 | cisagov/freeipa-server-tf-module | [![GitHub Build Status](https://github.com/cisagov/freeipa-server-tf-module/workflows/build/badge.svg)](https://github.com/cisagov/freeipa-server-tf-module/actions)  | 5 days | False |
 | cisagov/gatherer |  No workflow |  |  |
 | cisagov/github_org_name_change |  No workflow |  |  |
 | cisagov/gophish-docker | [![GitHub Build Status](https://github.com/cisagov/gophish-docker/workflows/build/badge.svg)](https://github.com/cisagov/gophish-docker/actions)  | 5 days | False |
-| cisagov/gophish-tools | [![GitHub Build Status](https://github.com/cisagov/gophish-tools/workflows/build/badge.svg)](https://github.com/cisagov/gophish-tools/actions)  | 11 minutes | False |
+| cisagov/gophish-tools | [![GitHub Build Status](https://github.com/cisagov/gophish-tools/workflows/build/badge.svg)](https://github.com/cisagov/gophish-tools/actions)  | 1 hour | False |
 | cisagov/guacamole-composition | [![GitHub Build Status](https://github.com/cisagov/guacamole-composition/workflows/build/badge.svg)](https://github.com/cisagov/guacamole-composition/actions)  | 3 months | False |
 | cisagov/guacamole-packer | [![GitHub Build Status](https://github.com/cisagov/guacamole-packer/workflows/build/badge.svg)](https://github.com/cisagov/guacamole-packer/actions)  | 5 days | False |
 | cisagov/ioc-scanner |  No workflow |  |  |
