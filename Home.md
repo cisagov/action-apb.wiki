@@ -1,7 +1,7 @@
 
 # APB Status
 
-## 2020-06-25T04:03:32.606717
+## 2020-06-25T05:02:52.611808
 
 ## `org:cisagov archived:false`
 
@@ -171,7 +171,7 @@
 | cisagov/rva-terraform |  No workflow |  |  |
 | cisagov/s3-read-role-tf-module | [![GitHub Build Status](https://github.com/cisagov/s3-read-role-tf-module/workflows/build/badge.svg)](https://github.com/cisagov/s3-read-role-tf-module/actions)  | 2 months | False |
 | cisagov/saver |  No workflow |  |  |
-| cisagov/scan-target-data | [![GitHub Build Status](https://github.com/cisagov/scan-target-data/workflows/build/badge.svg)](https://github.com/cisagov/scan-target-data/actions)  | 10 hours | False |
+| cisagov/scan-target-data | [![GitHub Build Status](https://github.com/cisagov/scan-target-data/workflows/build/badge.svg)](https://github.com/cisagov/scan-target-data/actions)  | 11 hours | False |
 | cisagov/scanner |  No workflow |  |  |
 | cisagov/security-contact-finder |  No workflow |  |  |
 | cisagov/setup-env-github-action | [![GitHub Build Status](https://github.com/cisagov/setup-env-github-action/workflows/build/badge.svg)](https://github.com/cisagov/setup-env-github-action/actions)  | 1 month | True |
