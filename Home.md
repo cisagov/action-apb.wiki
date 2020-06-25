@@ -1,7 +1,7 @@
 
 # APB Status
 
-## 2020-06-25T03:03:02.646600
+## 2020-06-25T04:03:32.606717
 
 ## `org:cisagov archived:false`
 
@@ -130,7 +130,7 @@
 | cisagov/docker-kali-ansible |  No workflow |  |  |
 | cisagov/domain-manager |  No workflow |  |  |
 | cisagov/elastic-ips-terraform |  No workflow |  |  |
-| cisagov/findings-data-import-lambda | [![GitHub Build Status](https://github.com/cisagov/findings-data-import-lambda/workflows/build/badge.svg)](https://github.com/cisagov/findings-data-import-lambda/actions)  | 1 day | False |
+| cisagov/findings-data-import-lambda | [![GitHub Build Status](https://github.com/cisagov/findings-data-import-lambda/workflows/build/badge.svg)](https://github.com/cisagov/findings-data-import-lambda/actions)  | 2 days | False |
 | cisagov/findings-data-import-terraform |  No workflow |  |  |
 | cisagov/findings-data-s3-users | [![GitHub Build Status](https://github.com/cisagov/findings-data-s3-users/workflows/build/badge.svg)](https://github.com/cisagov/findings-data-s3-users/actions)  | 7 months | False |
 | cisagov/flare-misp-service |  No workflow |  |  |
@@ -171,7 +171,7 @@
 | cisagov/rva-terraform |  No workflow |  |  |
 | cisagov/s3-read-role-tf-module | [![GitHub Build Status](https://github.com/cisagov/s3-read-role-tf-module/workflows/build/badge.svg)](https://github.com/cisagov/s3-read-role-tf-module/actions)  | 2 months | False |
 | cisagov/saver |  No workflow |  |  |
-| cisagov/scan-target-data | [![GitHub Build Status](https://github.com/cisagov/scan-target-data/workflows/build/badge.svg)](https://github.com/cisagov/scan-target-data/actions)  | 9 hours | False |
+| cisagov/scan-target-data | [![GitHub Build Status](https://github.com/cisagov/scan-target-data/workflows/build/badge.svg)](https://github.com/cisagov/scan-target-data/actions)  | 10 hours | False |
 | cisagov/scanner |  No workflow |  |  |
 | cisagov/security-contact-finder |  No workflow |  |  |
 | cisagov/setup-env-github-action | [![GitHub Build Status](https://github.com/cisagov/setup-env-github-action/workflows/build/badge.svg)](https://github.com/cisagov/setup-env-github-action/actions)  | 1 month | True |
