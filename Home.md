@@ -1,7 +1,7 @@
 
 # APB Status
 
-## 2020-06-28T21:03:08.752082
+## 2020-06-28T22:03:08.741851
 
 ## `org:cisagov archived:false`
 
@@ -142,10 +142,10 @@
 | cisagov/github_org_name_change |  No workflow |  |  |
 | cisagov/gophish-docker | [![GitHub Build Status](https://github.com/cisagov/gophish-docker/workflows/build/badge.svg)](https://github.com/cisagov/gophish-docker/actions)  | 5 days | False |
 | cisagov/gophish-tools | [![GitHub Build Status](https://github.com/cisagov/gophish-tools/workflows/build/badge.svg)](https://github.com/cisagov/gophish-tools/actions)  | 3 days | False |
-| cisagov/guacamole-composition | [![GitHub Build Status](https://github.com/cisagov/guacamole-composition/workflows/build/badge.svg)](https://github.com/cisagov/guacamole-composition/actions)  | 6 hours | False |
+| cisagov/guacamole-composition | [![GitHub Build Status](https://github.com/cisagov/guacamole-composition/workflows/build/badge.svg)](https://github.com/cisagov/guacamole-composition/actions)  | 7 hours | False |
 | cisagov/guacamole-packer | [![GitHub Build Status](https://github.com/cisagov/guacamole-packer/workflows/build/badge.svg)](https://github.com/cisagov/guacamole-packer/actions)  | 5 days | False |
 | cisagov/handbook |  No workflow |  |  |
-| cisagov/ioc-scanner | [![GitHub Build Status](https://github.com/cisagov/ioc-scanner/workflows/build/badge.svg)](https://github.com/cisagov/ioc-scanner/actions)  | 3 hours | False |
+| cisagov/ioc-scanner | [![GitHub Build Status](https://github.com/cisagov/ioc-scanner/workflows/build/badge.svg)](https://github.com/cisagov/ioc-scanner/actions)  | 4 hours | False |
 | cisagov/ipsec-tunnel-tf-module | [![GitHub Build Status](https://github.com/cisagov/ipsec-tunnel-tf-module/workflows/build/badge.svg)](https://github.com/cisagov/ipsec-tunnel-tf-module/actions)  | 7 months | False |
 | cisagov/kali-packer | [![GitHub Build Status](https://github.com/cisagov/kali-packer/workflows/build/badge.svg)](https://github.com/cisagov/kali-packer/actions)  | 5 days | False |
 | cisagov/lambda_functions |  No workflow |  |  |
