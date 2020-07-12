@@ -1,7 +1,7 @@
 
 # APB Status
 
-## 2020-07-12T04:03:41.790013
+## 2020-07-12T05:03:28.812311
 
 ## `org:cisagov archived:false`
 
@@ -40,7 +40,7 @@
 | cisagov/ansible-role-docker | [![GitHub Build Status](https://github.com/cisagov/ansible-role-docker/workflows/build/badge.svg)](https://github.com/cisagov/ansible-role-docker/actions)  | 3 weeks | False |
 | cisagov/ansible-role-domain-manager | [![GitHub Build Status](https://github.com/cisagov/ansible-role-domain-manager/workflows/build/badge.svg)](https://github.com/cisagov/ansible-role-domain-manager/actions)  | 5 days | False |
 | cisagov/ansible-role-freeipa-client | [![GitHub Build Status](https://github.com/cisagov/ansible-role-freeipa-client/workflows/build/badge.svg)](https://github.com/cisagov/ansible-role-freeipa-client/actions)  | 3 weeks | False |
-| cisagov/ansible-role-freeipa-server | [![GitHub Build Status](https://github.com/cisagov/ansible-role-freeipa-server/workflows/build/badge.svg)](https://github.com/cisagov/ansible-role-freeipa-server/actions)  | 2 days | False |
+| cisagov/ansible-role-freeipa-server | [![GitHub Build Status](https://github.com/cisagov/ansible-role-freeipa-server/workflows/build/badge.svg)](https://github.com/cisagov/ansible-role-freeipa-server/actions)  | 3 days | False |
 | cisagov/ansible-role-guacamole | [![GitHub Build Status](https://github.com/cisagov/ansible-role-guacamole/workflows/build/badge.svg)](https://github.com/cisagov/ansible-role-guacamole/actions)  | 4 days | False |
 | cisagov/ansible-role-htop | [![GitHub Build Status](https://github.com/cisagov/ansible-role-htop/workflows/build/badge.svg)](https://github.com/cisagov/ansible-role-htop/actions)  | 4 months | True |
 | cisagov/ansible-role-httpd | [![GitHub Build Status](https://github.com/cisagov/ansible-role-httpd/workflows/build/badge.svg)](https://github.com/cisagov/ansible-role-httpd/actions)  | 4 days | False |
@@ -83,7 +83,7 @@
 | cisagov/bod-18-01-terraform |  No workflow |  |  |
 | cisagov/build-debian-buster-ami |  No workflow |  |  |
 | cisagov/cal-overlay |  No workflow |  |  |
-| cisagov/cert-read-role-tf-module | [![GitHub Build Status](https://github.com/cisagov/cert-read-role-tf-module/workflows/build/badge.svg)](https://github.com/cisagov/cert-read-role-tf-module/actions)  | 4 days | False |
+| cisagov/cert-read-role-tf-module | [![GitHub Build Status](https://github.com/cisagov/cert-read-role-tf-module/workflows/build/badge.svg)](https://github.com/cisagov/cert-read-role-tf-module/actions)  | 5 days | False |
 | cisagov/certboto-docker | [![GitHub Build Status](https://github.com/cisagov/certboto-docker/workflows/build/badge.svg)](https://github.com/cisagov/certboto-docker/actions)  | 5 days | False |
 | cisagov/check-cve-2019-19781 | [![GitHub Build Status](https://github.com/cisagov/check-cve-2019-19781/workflows/build/badge.svg)](https://github.com/cisagov/check-cve-2019-19781/actions)  | 5 days | False |
 | cisagov/check-your-pulse | [![GitHub Build Status](https://github.com/cisagov/check-your-pulse/workflows/build/badge.svg)](https://github.com/cisagov/check-your-pulse/actions)  | 3 months | True |
