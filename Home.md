@@ -1,7 +1,7 @@
 
 # APB Status
 
-## 2020-07-19T03:03:40.822552
+## 2020-07-19T04:03:28.627261
 
 ## `org:cisagov archived:false`
 
@@ -39,6 +39,7 @@
 | cisagov/ansible-role-disable-numa |  No workflow |  |  |
 | cisagov/ansible-role-docker | [![GitHub Build Status](https://github.com/cisagov/ansible-role-docker/workflows/build/badge.svg)](https://github.com/cisagov/ansible-role-docker/actions)  | 5 days | False |
 | cisagov/ansible-role-domain-manager | [![GitHub Build Status](https://github.com/cisagov/ansible-role-domain-manager/workflows/build/badge.svg)](https://github.com/cisagov/ansible-role-domain-manager/actions)  | 5 days | False |
+| cisagov/ansible-role-freeipa-client | [![GitHub Build Status](https://github.com/cisagov/ansible-role-freeipa-client/workflows/build/badge.svg)](https://github.com/cisagov/ansible-role-freeipa-client/actions)  | 5 days | False |
 | cisagov/ansible-role-freeipa-server | [![GitHub Build Status](https://github.com/cisagov/ansible-role-freeipa-server/workflows/build/badge.svg)](https://github.com/cisagov/ansible-role-freeipa-server/actions)  | 1 day | False |
 | cisagov/ansible-role-guacamole | [![GitHub Build Status](https://github.com/cisagov/ansible-role-guacamole/workflows/build/badge.svg)](https://github.com/cisagov/ansible-role-guacamole/actions)  | 5 days | False |
 | cisagov/ansible-role-htop | [![GitHub Build Status](https://github.com/cisagov/ansible-role-htop/workflows/build/badge.svg)](https://github.com/cisagov/ansible-role-htop/actions)  | 5 months | True |
@@ -166,7 +167,7 @@
 | cisagov/openvpn-packer | [![GitHub Build Status](https://github.com/cisagov/openvpn-packer/workflows/build/badge.svg)](https://github.com/cisagov/openvpn-packer/actions)  | 1 day | False |
 | cisagov/openvpn-server-tf-module | [![GitHub Build Status](https://github.com/cisagov/openvpn-server-tf-module/workflows/build/badge.svg)](https://github.com/cisagov/openvpn-server-tf-module/actions)  | 5 days | False |
 | cisagov/orchestrator |  No workflow |  |  |
-| cisagov/pca-gophish-composition | [![GitHub Build Status](https://github.com/cisagov/pca-gophish-composition/workflows/build/badge.svg)](https://github.com/cisagov/pca-gophish-composition/actions)  | 4 days | False |
+| cisagov/pca-gophish-composition | [![GitHub Build Status](https://github.com/cisagov/pca-gophish-composition/workflows/build/badge.svg)](https://github.com/cisagov/pca-gophish-composition/actions)  | 5 days | False |
 | cisagov/pca-gophish-composition-packer | [![GitHub Build Status](https://github.com/cisagov/pca-gophish-composition-packer/workflows/build/badge.svg)](https://github.com/cisagov/pca-gophish-composition-packer/actions)  | 1 day | False |
 | cisagov/pca-teamserver-aws | [![GitHub Build Status](https://github.com/cisagov/pca-teamserver-aws/workflows/build/badge.svg)](https://github.com/cisagov/pca-teamserver-aws/actions)  | 6 days | False |
 | cisagov/pca-terraform |  No workflow |  |  |
