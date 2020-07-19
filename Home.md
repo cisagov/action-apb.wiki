@@ -1,7 +1,7 @@
 
 # APB Status
 
-## 2020-07-19T04:03:28.627261
+## 2020-07-19T05:03:39.700542
 
 ## `org:cisagov archived:false`
 
@@ -136,7 +136,7 @@
 | cisagov/docker-kali-ansible |  No workflow |  |  |
 | cisagov/domain-manager |  No workflow |  |  |
 | cisagov/elastic-ips-terraform |  No workflow |  |  |
-| cisagov/findcdn | [![GitHub Build Status](https://github.com/cisagov/findcdn/workflows/build/badge.svg)](https://github.com/cisagov/findcdn/actions)  | 4 days | False |
+| cisagov/findcdn | [![GitHub Build Status](https://github.com/cisagov/findcdn/workflows/build/badge.svg)](https://github.com/cisagov/findcdn/actions)  | 5 days | False |
 | cisagov/findings-data-import-lambda | [![GitHub Build Status](https://github.com/cisagov/findings-data-import-lambda/workflows/build/badge.svg)](https://github.com/cisagov/findings-data-import-lambda/actions)  | 5 days | False |
 | cisagov/findings-data-import-terraform |  No workflow |  |  |
 | cisagov/findings-data-s3-users | [![GitHub Build Status](https://github.com/cisagov/findings-data-s3-users/workflows/build/badge.svg)](https://github.com/cisagov/findings-data-s3-users/actions)  | 7 months | False |
