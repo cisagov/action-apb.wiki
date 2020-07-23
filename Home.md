@@ -1,7 +1,7 @@
 
 # APB Status
 
-## 2020-07-23T21:03:20.693991
+## 2020-07-23T22:03:48.703074
 
 ## `org:cisagov archived:false`
 
@@ -58,13 +58,13 @@
 | cisagov/ansible-role-nmap |  No workflow |  |  |
 | cisagov/ansible-role-numactl |  No workflow |  |  |
 | cisagov/ansible-role-nvme | [![GitHub Build Status](https://github.com/cisagov/ansible-role-nvme/workflows/build/badge.svg)](https://github.com/cisagov/ansible-role-nvme/actions)  | 1 week | False |
-| cisagov/ansible-role-openjdk | [![GitHub Build Status](https://github.com/cisagov/ansible-role-openjdk/workflows/build/badge.svg)](https://github.com/cisagov/ansible-role-openjdk/actions)  | 1 hour | False |
+| cisagov/ansible-role-openjdk | [![GitHub Build Status](https://github.com/cisagov/ansible-role-openjdk/workflows/build/badge.svg)](https://github.com/cisagov/ansible-role-openjdk/actions)  | 2 hours | False |
 | cisagov/ansible-role-openvpn | [![GitHub Build Status](https://github.com/cisagov/ansible-role-openvpn/workflows/build/badge.svg)](https://github.com/cisagov/ansible-role-openvpn/actions)  | 1 day | False |
 | cisagov/ansible-role-oracle-java | [![GitHub Build Status](https://github.com/cisagov/ansible-role-oracle-java/workflows/build/badge.svg)](https://github.com/cisagov/ansible-role-oracle-java/actions)  | 7 months | False |
 | cisagov/ansible-role-orchestrator |  No workflow |  |  |
 | cisagov/ansible-role-pca-gophish-composition | [![GitHub Build Status](https://github.com/cisagov/ansible-role-pca-gophish-composition/workflows/build/badge.svg)](https://github.com/cisagov/ansible-role-pca-gophish-composition/actions)  | 3 days | False |
 | cisagov/ansible-role-persist-journald | [![GitHub Build Status](https://github.com/cisagov/ansible-role-persist-journald/workflows/build/badge.svg)](https://github.com/cisagov/ansible-role-persist-journald/actions)  | 5 months | False |
-| cisagov/ansible-role-pip | [![GitHub Build Status](https://github.com/cisagov/ansible-role-pip/workflows/build/badge.svg)](https://github.com/cisagov/ansible-role-pip/actions)  | 4 minutes | False |
+| cisagov/ansible-role-pip | [![GitHub Build Status](https://github.com/cisagov/ansible-role-pip/workflows/build/badge.svg)](https://github.com/cisagov/ansible-role-pip/actions)  | 1 hour | False |
 | cisagov/ansible-role-python | [![GitHub Build Status](https://github.com/cisagov/ansible-role-python/workflows/build/badge.svg)](https://github.com/cisagov/ansible-role-python/actions)  | 1 day | False |
 | cisagov/ansible-role-remove-python2 | [![GitHub Build Status](https://github.com/cisagov/ansible-role-remove-python2/workflows/build/badge.svg)](https://github.com/cisagov/ansible-role-remove-python2/actions)  | 1 day | False |
 | cisagov/ansible-role-server-setup | [![GitHub Build Status](https://github.com/cisagov/ansible-role-server-setup/workflows/build/badge.svg)](https://github.com/cisagov/ansible-role-server-setup/actions)  | 3 months | False |
