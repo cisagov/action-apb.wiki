@@ -1,7 +1,7 @@
 
 # APB Status
 
-## 2020-07-25T17:03:26.758281
+## 2020-07-25T18:03:55.670562
 
 ## `org:cisagov archived:false`
 
@@ -152,9 +152,9 @@
 | cisagov/guacamole-composition | [![GitHub Build Status](https://github.com/cisagov/guacamole-composition/workflows/build/badge.svg)](https://github.com/cisagov/guacamole-composition/actions)  | 2 weeks | False |
 | cisagov/guacamole-packer | [![GitHub Build Status](https://github.com/cisagov/guacamole-packer/workflows/build/badge.svg)](https://github.com/cisagov/guacamole-packer/actions)  | 1 day | False |
 | cisagov/handbook |  No workflow |  |  |
-| cisagov/ioc-scanner | [![GitHub Build Status](https://github.com/cisagov/ioc-scanner/workflows/build/badge.svg)](https://github.com/cisagov/ioc-scanner/actions)  | 19 hours | False |
+| cisagov/ioc-scanner | [![GitHub Build Status](https://github.com/cisagov/ioc-scanner/workflows/build/badge.svg)](https://github.com/cisagov/ioc-scanner/actions)  | 20 hours | False |
 | cisagov/ipsec-tunnel-tf-module | [![GitHub Build Status](https://github.com/cisagov/ipsec-tunnel-tf-module/workflows/build/badge.svg)](https://github.com/cisagov/ipsec-tunnel-tf-module/actions)  | 8 months | True |
-| cisagov/kali-packer | [![GitHub Build Status](https://github.com/cisagov/kali-packer/workflows/build/badge.svg)](https://github.com/cisagov/kali-packer/actions)  | 20 hours | False |
+| cisagov/kali-packer | [![GitHub Build Status](https://github.com/cisagov/kali-packer/workflows/build/badge.svg)](https://github.com/cisagov/kali-packer/actions)  | 1 day | False |
 | cisagov/lambda_functions |  No workflow |  |  |
 | cisagov/lcgit |  No workflow |  |  |
 | cisagov/manage-cyhy-ops | [![GitHub Build Status](https://github.com/cisagov/manage-cyhy-ops/workflows/build/badge.svg)](https://github.com/cisagov/manage-cyhy-ops/actions)  | 3 months | False |
@@ -164,7 +164,7 @@
 | cisagov/ncats-data-dictionary |  No workflow |  |  |
 | cisagov/ncats-webd |  No workflow |  |  |
 | cisagov/ncats-webui |  No workflow |  |  |
-| cisagov/nessus-packer | [![GitHub Build Status](https://github.com/cisagov/nessus-packer/workflows/build/badge.svg)](https://github.com/cisagov/nessus-packer/actions)  | 20 hours | False |
+| cisagov/nessus-packer | [![GitHub Build Status](https://github.com/cisagov/nessus-packer/workflows/build/badge.svg)](https://github.com/cisagov/nessus-packer/actions)  | 1 day | False |
 | cisagov/openvpn-packer | [![GitHub Build Status](https://github.com/cisagov/openvpn-packer/workflows/build/badge.svg)](https://github.com/cisagov/openvpn-packer/actions)  | 3 days | False |
 | cisagov/openvpn-server-tf-module | [![GitHub Build Status](https://github.com/cisagov/openvpn-server-tf-module/workflows/build/badge.svg)](https://github.com/cisagov/openvpn-server-tf-module/actions)  | 3 days | False |
 | cisagov/orchestrator |  No workflow |  |  |
