@@ -1,7 +1,7 @@
 
 # APB Status
 
-## 2020-07-26T04:03:38.821912
+## 2020-07-26T05:03:30.757536
 
 ## `org:cisagov archived:false`
 
@@ -168,7 +168,7 @@
 | cisagov/openvpn-packer | [![GitHub Build Status](https://github.com/cisagov/openvpn-packer/workflows/build/badge.svg)](https://github.com/cisagov/openvpn-packer/actions)  | 3 days | False |
 | cisagov/openvpn-server-tf-module | [![GitHub Build Status](https://github.com/cisagov/openvpn-server-tf-module/workflows/build/badge.svg)](https://github.com/cisagov/openvpn-server-tf-module/actions)  | 3 days | False |
 | cisagov/orchestrator |  No workflow |  |  |
-| cisagov/pca-gophish-composition | [![GitHub Build Status](https://github.com/cisagov/pca-gophish-composition/workflows/build/badge.svg)](https://github.com/cisagov/pca-gophish-composition/actions)  | 4 days | False |
+| cisagov/pca-gophish-composition | [![GitHub Build Status](https://github.com/cisagov/pca-gophish-composition/workflows/build/badge.svg)](https://github.com/cisagov/pca-gophish-composition/actions)  | 5 days | False |
 | cisagov/pca-gophish-composition-packer | [![GitHub Build Status](https://github.com/cisagov/pca-gophish-composition-packer/workflows/build/badge.svg)](https://github.com/cisagov/pca-gophish-composition-packer/actions)  | 1 day | False |
 | cisagov/pca-teamserver-aws | [![GitHub Build Status](https://github.com/cisagov/pca-teamserver-aws/workflows/build/badge.svg)](https://github.com/cisagov/pca-teamserver-aws/actions)  | 1 day | False |
 | cisagov/pca-terraform |  No workflow |  |  |
