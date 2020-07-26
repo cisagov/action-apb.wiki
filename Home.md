@@ -1,7 +1,7 @@
 
 # APB Status
 
-## 2020-07-26T13:03:24.725764
+## 2020-07-26T14:03:58.892273
 
 ## `org:cisagov archived:false`
 
@@ -193,7 +193,7 @@
 | cisagov/skeleton-packer | [![GitHub Build Status](https://github.com/cisagov/skeleton-packer/workflows/build/badge.svg)](https://github.com/cisagov/skeleton-packer/actions)  | 2 days | False |
 | cisagov/skeleton-packer-cool | [![GitHub Build Status](https://github.com/cisagov/skeleton-packer-cool/workflows/build/badge.svg)](https://github.com/cisagov/skeleton-packer-cool/actions)  | 1 week | False |
 | cisagov/skeleton-python-library | [![GitHub Build Status](https://github.com/cisagov/skeleton-python-library/workflows/build/badge.svg)](https://github.com/cisagov/skeleton-python-library/actions)  | 6 days | False |
-| cisagov/skeleton-tf-module | [![GitHub Build Status](https://github.com/cisagov/skeleton-tf-module/workflows/build/badge.svg)](https://github.com/cisagov/skeleton-tf-module/actions)  | 6 days | False |
+| cisagov/skeleton-tf-module | [![GitHub Build Status](https://github.com/cisagov/skeleton-tf-module/workflows/build/badge.svg)](https://github.com/cisagov/skeleton-tf-module/actions)  | 1 week | False |
 | cisagov/sslyze-lambda |  No workflow |  |  |
 | cisagov/ssm-read-role-tf-module | [![GitHub Build Status](https://github.com/cisagov/ssm-read-role-tf-module/workflows/build/badge.svg)](https://github.com/cisagov/ssm-read-role-tf-module/actions)  | 3 months | False |
 | cisagov/stix-editor |  No workflow |  |  |
