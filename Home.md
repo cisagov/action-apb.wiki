@@ -1,7 +1,7 @@
 
 # APB Status
 
-## 2020-07-26T05:03:30.757536
+## 2020-07-26T06:04:15.790726
 
 ## `org:cisagov archived:false`
 
@@ -12,7 +12,7 @@
 | cisagov/Excel2STIX |  No workflow |  |  |
 | cisagov/Sogu |  No workflow |  |  |
 | cisagov/action-apb | [![GitHub Build Status](https://github.com/cisagov/action-apb/workflows/build/badge.svg)](https://github.com/cisagov/action-apb/actions)  | 2 weeks | False |
-| cisagov/action-apb-dashboard | [![GitHub Build Status](https://github.com/cisagov/action-apb-dashboard/workflows/build/badge.svg)](https://github.com/cisagov/action-apb-dashboard/actions)  | 1 week | False |
+| cisagov/action-apb-dashboard | [![GitHub Build Status](https://github.com/cisagov/action-apb-dashboard/workflows/build/badge.svg)](https://github.com/cisagov/action-apb-dashboard/actions)  | 2 weeks | False |
 | cisagov/action-lineage | [![GitHub Build Status](https://github.com/cisagov/action-lineage/workflows/build/badge.svg)](https://github.com/cisagov/action-lineage/actions)  | 2 weeks | False |
 | cisagov/admiral | [![GitHub Build Status](https://github.com/cisagov/admiral/workflows/build/badge.svg)](https://github.com/cisagov/admiral/actions)  | 4 months | True |
 | cisagov/ami-build-iam-user-tf-module | [![GitHub Build Status](https://github.com/cisagov/ami-build-iam-user-tf-module/workflows/build/badge.svg)](https://github.com/cisagov/ami-build-iam-user-tf-module/actions)  | 2 weeks | False |
