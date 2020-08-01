@@ -1,7 +1,7 @@
 
 # APB Status
 
-## 2020-08-01T22:03:45.555202
+## 2020-08-01T23:04:10.526049
 
 ## `org:cisagov archived:false`
 
@@ -213,5 +213,6 @@
 | cisagov/trustymail |  No workflow |  |  |
 | cisagov/trustymail-lambda |  No workflow |  |  |
 | cisagov/trustymail_reporter |  No workflow |  |  |
+| cisagov/vpn-config-gen | [![GitHub Build Status](https://github.com/cisagov/vpn-config-gen/workflows/build/badge.svg)](https://github.com/cisagov/vpn-config-gen/actions)  | 2 months | False |
 | cisagov/vulnerability-age-data | [![GitHub Build Status](https://github.com/cisagov/vulnerability-age-data/workflows/build/badge.svg)](https://github.com/cisagov/vulnerability-age-data/actions)  | 9 months | False |
 | cisagov/vulnerable-instances |  No workflow |  |  |
