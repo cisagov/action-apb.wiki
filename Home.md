@@ -1,7 +1,7 @@
 
 # APB Status
 
-## 2020-08-02T02:03:57.552059
+## 2020-08-02T03:03:50.503977
 
 ## `org:cisagov archived:false`
 
@@ -110,7 +110,7 @@
 | cisagov/cool-sharedservices-nessus | [![GitHub Build Status](https://github.com/cisagov/cool-sharedservices-nessus/workflows/build/badge.svg)](https://github.com/cisagov/cool-sharedservices-nessus/actions)  | 3 weeks | False |
 | cisagov/cool-sharedservices-networking | [![GitHub Build Status](https://github.com/cisagov/cool-sharedservices-networking/workflows/build/badge.svg)](https://github.com/cisagov/cool-sharedservices-networking/actions)  | 3 weeks | False |
 | cisagov/cool-sharedservices-openvpn | [![GitHub Build Status](https://github.com/cisagov/cool-sharedservices-openvpn/workflows/build/badge.svg)](https://github.com/cisagov/cool-sharedservices-openvpn/actions)  | 4 days | False |
-| cisagov/cool-system | [![GitHub Build Status](https://github.com/cisagov/cool-system/workflows/build/badge.svg)](https://github.com/cisagov/cool-system/actions)  | 1 day | False |
+| cisagov/cool-system | [![GitHub Build Status](https://github.com/cisagov/cool-system/workflows/build/badge.svg)](https://github.com/cisagov/cool-system/actions)  | 2 days | False |
 | cisagov/cool-tfvars |  No workflow |  |  |
 | cisagov/cool-users |  No workflow |  |  |
 | cisagov/cool-users-new-user-alarm | [![GitHub Build Status](https://github.com/cisagov/cool-users-new-user-alarm/workflows/build/badge.svg)](https://github.com/cisagov/cool-users-new-user-alarm/actions)  | 4 months | False |
