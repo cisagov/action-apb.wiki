@@ -1,7 +1,7 @@
 
 # APB Status
 
-## 2020-08-03T06:04:19.083561
+## 2020-08-03T07:03:47.504270
 
 ## `org:cisagov archived:false`
 
@@ -34,7 +34,7 @@
 | cisagov/ansible-role-cyhy-logrotate |  No workflow |  |  |
 | cisagov/ansible-role-cyhy-mailer |  No workflow |  |  |
 | cisagov/ansible-role-cyhy-reports | [![GitHub Build Status](https://github.com/cisagov/ansible-role-cyhy-reports/workflows/build/badge.svg)](https://github.com/cisagov/ansible-role-cyhy-reports/actions)  | 5 days | False |
-| cisagov/ansible-role-cyhy-runner | [![GitHub Build Status](https://github.com/cisagov/ansible-role-cyhy-runner/workflows/build/badge.svg)](https://github.com/cisagov/ansible-role-cyhy-runner/actions)  | 5 days | False |
+| cisagov/ansible-role-cyhy-runner | [![GitHub Build Status](https://github.com/cisagov/ansible-role-cyhy-runner/workflows/build/badge.svg)](https://github.com/cisagov/ansible-role-cyhy-runner/actions)  | 6 days | False |
 | cisagov/ansible-role-dev-ssh-access | [![GitHub Build Status](https://github.com/cisagov/ansible-role-dev-ssh-access/workflows/build/badge.svg)](https://github.com/cisagov/ansible-role-dev-ssh-access/actions)  | 5 days | False |
 | cisagov/ansible-role-devops-user | [![GitHub Build Status](https://github.com/cisagov/ansible-role-devops-user/workflows/build/badge.svg)](https://github.com/cisagov/ansible-role-devops-user/actions)  | 5 days | False |
 | cisagov/ansible-role-disable-numa |  No workflow |  |  |
@@ -71,7 +71,6 @@
 | cisagov/ansible-role-ufw | [![GitHub Build Status](https://github.com/cisagov/ansible-role-ufw/workflows/build/badge.svg)](https://github.com/cisagov/ansible-role-ufw/actions)  | 2 days | False |
 | cisagov/ansible-role-upgrade | [![GitHub Build Status](https://github.com/cisagov/ansible-role-upgrade/workflows/build/badge.svg)](https://github.com/cisagov/ansible-role-upgrade/actions)  | 3 months | True |
 | cisagov/ansible-role-vnc-server | [![GitHub Build Status](https://github.com/cisagov/ansible-role-vnc-server/workflows/build/badge.svg)](https://github.com/cisagov/ansible-role-vnc-server/actions)  | 3 months | False |
-| cisagov/ansible-role-xfce | [![GitHub Build Status](https://github.com/cisagov/ansible-role-xfce/workflows/build/badge.svg)](https://github.com/cisagov/ansible-role-xfce/actions)  | 3 months | False |
 | cisagov/ansible-role-xfce-cool | [![GitHub Build Status](https://github.com/cisagov/ansible-role-xfce-cool/workflows/build/badge.svg)](https://github.com/cisagov/ansible-role-xfce-cool/actions)  | 3 months | False |
 | cisagov/ansible-role-xfs |  No workflow |  |  |
 | cisagov/assessment-data-export | [![GitHub Build Status](https://github.com/cisagov/assessment-data-export/workflows/build/badge.svg)](https://github.com/cisagov/assessment-data-export/actions)  | 3 months | True |
@@ -130,7 +129,7 @@
 | cisagov/cyhy-runner |  No workflow |  |  |
 | cisagov/cyhy-web |  No workflow |  |  |
 | cisagov/cyhy_amis |  No workflow |  |  |
-| cisagov/development-guide | [![GitHub Build Status](https://github.com/cisagov/development-guide/workflows/build/badge.svg)](https://github.com/cisagov/development-guide/actions)  | 3 days | False |
+| cisagov/development-guide | [![GitHub Build Status](https://github.com/cisagov/development-guide/workflows/build/badge.svg)](https://github.com/cisagov/development-guide/actions)  | 4 days | False |
 | cisagov/distributed-subnets-tf-module | [![GitHub Build Status](https://github.com/cisagov/distributed-subnets-tf-module/workflows/build/badge.svg)](https://github.com/cisagov/distributed-subnets-tf-module/actions)  | 1 week | False |
 | cisagov/dmarc-import |  No workflow |  |  |
 | cisagov/dmarc-import-lambda |  No workflow |  |  |
@@ -180,7 +179,7 @@
 | cisagov/pca-gophish-composition | [![GitHub Build Status](https://github.com/cisagov/pca-gophish-composition/workflows/build/badge.svg)](https://github.com/cisagov/pca-gophish-composition/actions)  | 3 days | False |
 | cisagov/pca-gophish-composition-packer | [![GitHub Build Status](https://github.com/cisagov/pca-gophish-composition-packer/workflows/build/badge.svg)](https://github.com/cisagov/pca-gophish-composition-packer/actions)  | 2 days | False |
 | cisagov/pca-report-library | [![GitHub Build Status](https://github.com/cisagov/pca-report-library/workflows/build/badge.svg)](https://github.com/cisagov/pca-report-library/actions)  | 4 days | False |
-| cisagov/pca-teamserver-aws | [![GitHub Build Status](https://github.com/cisagov/pca-teamserver-aws/workflows/build/badge.svg)](https://github.com/cisagov/pca-teamserver-aws/actions)  | 3 days | False |
+| cisagov/pca-teamserver-aws | [![GitHub Build Status](https://github.com/cisagov/pca-teamserver-aws/workflows/build/badge.svg)](https://github.com/cisagov/pca-teamserver-aws/actions)  | 4 days | False |
 | cisagov/pca-terraform |  No workflow |  |  |
 | cisagov/pca-vm-import |  No workflow |  |  |
 | cisagov/pe-domain-monitor | [![GitHub Build Status](https://github.com/cisagov/pe-domain-monitor/workflows/build/badge.svg)](https://github.com/cisagov/pe-domain-monitor/actions)  | 1 week | True |
