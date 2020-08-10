@@ -1,7 +1,7 @@
 
 # APB Status
 
-## 2020-08-10T07:03:58.562928
+## 2020-08-10T08:06:57.538592
 
 ## `org:cisagov archived:false`
 
@@ -183,7 +183,7 @@
 | cisagov/pca-teamserver-aws | [![GitHub Build Status](https://github.com/cisagov/pca-teamserver-aws/workflows/build/badge.svg)](https://github.com/cisagov/pca-teamserver-aws/actions)  | 6 days | False |
 | cisagov/pca-terraform |  No workflow |  |  |
 | cisagov/pca-vm-import |  No workflow |  |  |
-| cisagov/pe-domain-monitor | [![GitHub Build Status](https://github.com/cisagov/pe-domain-monitor/workflows/build/badge.svg)](https://github.com/cisagov/pe-domain-monitor/actions)  | 2 weeks | True |
+| cisagov/pe-domain-monitor | [![GitHub Build Status](https://github.com/cisagov/pe-domain-monitor/workflows/build/badge.svg)](https://github.com/cisagov/pe-domain-monitor/actions)  | 3 weeks | True |
 | cisagov/performance-parser |  No workflow |  |  |
 | cisagov/postfix-docker | [![GitHub Build Status](https://github.com/cisagov/postfix-docker/workflows/build/badge.svg)](https://github.com/cisagov/postfix-docker/actions)  | 6 days | False |
 | cisagov/prescup19-challenges |  No workflow |  |  |
