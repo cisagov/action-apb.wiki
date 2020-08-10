@@ -1,7 +1,7 @@
 
 # APB Status
 
-## 2020-08-10T12:04:59.634568
+## 2020-08-10T13:03:48.534720
 
 ## `org:cisagov archived:false`
 
@@ -71,6 +71,7 @@
 | cisagov/ansible-role-ufw | [![GitHub Build Status](https://github.com/cisagov/ansible-role-ufw/workflows/build/badge.svg)](https://github.com/cisagov/ansible-role-ufw/actions)  | 6 days | False |
 | cisagov/ansible-role-upgrade | [![GitHub Build Status](https://github.com/cisagov/ansible-role-upgrade/workflows/build/badge.svg)](https://github.com/cisagov/ansible-role-upgrade/actions)  | 2 days | False |
 | cisagov/ansible-role-vnc-server | [![GitHub Build Status](https://github.com/cisagov/ansible-role-vnc-server/workflows/build/badge.svg)](https://github.com/cisagov/ansible-role-vnc-server/actions)  | 4 months | False |
+| cisagov/ansible-role-xfce | [![GitHub Build Status](https://github.com/cisagov/ansible-role-xfce/workflows/build/badge.svg)](https://github.com/cisagov/ansible-role-xfce/actions)  | 4 months | False |
 | cisagov/ansible-role-xfce-cool | [![GitHub Build Status](https://github.com/cisagov/ansible-role-xfce-cool/workflows/build/badge.svg)](https://github.com/cisagov/ansible-role-xfce-cool/actions)  | 3 months | False |
 | cisagov/ansible-role-xfs |  No workflow |  |  |
 | cisagov/assessment-data-export | [![GitHub Build Status](https://github.com/cisagov/assessment-data-export/workflows/build/badge.svg)](https://github.com/cisagov/assessment-data-export/actions)  | 3 months | True |
