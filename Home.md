@@ -1,7 +1,7 @@
 
 # APB Status
 
-## 2020-08-10T17:03:40.607725
+## 2020-08-10T18:04:17.630238
 
 ## `org:cisagov archived:false`
 
@@ -69,7 +69,7 @@
 | cisagov/ansible-role-remove-python2 | [![GitHub Build Status](https://github.com/cisagov/ansible-role-remove-python2/workflows/build/badge.svg)](https://github.com/cisagov/ansible-role-remove-python2/actions)  | 2 weeks | False |
 | cisagov/ansible-role-server-setup | [![GitHub Build Status](https://github.com/cisagov/ansible-role-server-setup/workflows/build/badge.svg)](https://github.com/cisagov/ansible-role-server-setup/actions)  | 4 months | False |
 | cisagov/ansible-role-ufw | [![GitHub Build Status](https://github.com/cisagov/ansible-role-ufw/workflows/build/badge.svg)](https://github.com/cisagov/ansible-role-ufw/actions)  | 1 week | False |
-| cisagov/ansible-role-upgrade | [![GitHub Build Status](https://github.com/cisagov/ansible-role-upgrade/workflows/build/badge.svg)](https://github.com/cisagov/ansible-role-upgrade/actions)  | 1 hour | False |
+| cisagov/ansible-role-upgrade | [![GitHub Build Status](https://github.com/cisagov/ansible-role-upgrade/workflows/build/badge.svg)](https://github.com/cisagov/ansible-role-upgrade/actions)  | 2 hours | False |
 | cisagov/ansible-role-vnc-server | [![GitHub Build Status](https://github.com/cisagov/ansible-role-vnc-server/workflows/build/badge.svg)](https://github.com/cisagov/ansible-role-vnc-server/actions)  | 4 months | False |
 | cisagov/ansible-role-xfce | [![GitHub Build Status](https://github.com/cisagov/ansible-role-xfce/workflows/build/badge.svg)](https://github.com/cisagov/ansible-role-xfce/actions)  | 4 months | False |
 | cisagov/ansible-role-xfce-cool | [![GitHub Build Status](https://github.com/cisagov/ansible-role-xfce-cool/workflows/build/badge.svg)](https://github.com/cisagov/ansible-role-xfce-cool/actions)  | 3 months | False |
@@ -130,7 +130,7 @@
 | cisagov/cyhy-runner |  No workflow |  |  |
 | cisagov/cyhy-web |  No workflow |  |  |
 | cisagov/cyhy_amis |  No workflow |  |  |
-| cisagov/development-guide | [![GitHub Build Status](https://github.com/cisagov/development-guide/workflows/build/badge.svg)](https://github.com/cisagov/development-guide/actions)  | 3 hours | False |
+| cisagov/development-guide | [![GitHub Build Status](https://github.com/cisagov/development-guide/workflows/build/badge.svg)](https://github.com/cisagov/development-guide/actions)  | 4 hours | False |
 | cisagov/distributed-subnets-tf-module | [![GitHub Build Status](https://github.com/cisagov/distributed-subnets-tf-module/workflows/build/badge.svg)](https://github.com/cisagov/distributed-subnets-tf-module/actions)  | 3 days | False |
 | cisagov/dmarc-import |  No workflow |  |  |
 | cisagov/dmarc-import-lambda |  No workflow |  |  |
@@ -146,12 +146,12 @@
 | cisagov/elastic-ips-terraform |  No workflow |  |  |
 | cisagov/fargate-container-def-tf-module | [![GitHub Build Status](https://github.com/cisagov/fargate-container-def-tf-module/workflows/build/badge.svg)](https://github.com/cisagov/fargate-container-def-tf-module/actions)  | 2 weeks | False |
 | cisagov/fargate-service-tf-module | [![GitHub Build Status](https://github.com/cisagov/fargate-service-tf-module/workflows/build/badge.svg)](https://github.com/cisagov/fargate-service-tf-module/actions)  | 2 weeks | False |
-| cisagov/findcdn | [![GitHub Build Status](https://github.com/cisagov/findcdn/workflows/build/badge.svg)](https://github.com/cisagov/findcdn/actions)  | 3 days | False |
+| cisagov/findcdn | [![GitHub Build Status](https://github.com/cisagov/findcdn/workflows/build/badge.svg)](https://github.com/cisagov/findcdn/actions)  | 7 minutes | False |
 | cisagov/findings-data-import-lambda | [![GitHub Build Status](https://github.com/cisagov/findings-data-import-lambda/workflows/build/badge.svg)](https://github.com/cisagov/findings-data-import-lambda/actions)  | 1 week | False |
 | cisagov/findings-data-import-terraform |  No workflow |  |  |
 | cisagov/findings-data-s3-users | [![GitHub Build Status](https://github.com/cisagov/findings-data-s3-users/workflows/build/badge.svg)](https://github.com/cisagov/findings-data-s3-users/actions)  | 8 months | False |
 | cisagov/flare-misp-service |  No workflow |  |  |
-| cisagov/freeipa-client-packer | [![GitHub Build Status](https://github.com/cisagov/freeipa-client-packer/workflows/build/badge.svg)](https://github.com/cisagov/freeipa-client-packer/actions)  | 5 months | False |
+| cisagov/freeipa-client-packer | [![GitHub Build Status](https://github.com/cisagov/freeipa-client-packer/workflows/build/badge.svg)](https://github.com/cisagov/freeipa-client-packer/actions)  | 6 months | False |
 | cisagov/freeipa-server-packer | [![GitHub Build Status](https://github.com/cisagov/freeipa-server-packer/workflows/build/badge.svg)](https://github.com/cisagov/freeipa-server-packer/actions)  | 4 days | False |
 | cisagov/freeipa-server-tf-module | [![GitHub Build Status](https://github.com/cisagov/freeipa-server-tf-module/workflows/build/badge.svg)](https://github.com/cisagov/freeipa-server-tf-module/actions)  | 1 month | False |
 | cisagov/gatherer |  No workflow |  |  |
@@ -204,7 +204,7 @@
 | cisagov/skeleton-packer | [![GitHub Build Status](https://github.com/cisagov/skeleton-packer/workflows/build/badge.svg)](https://github.com/cisagov/skeleton-packer/actions)  | 5 days | False |
 | cisagov/skeleton-packer-cool | [![GitHub Build Status](https://github.com/cisagov/skeleton-packer-cool/workflows/build/badge.svg)](https://github.com/cisagov/skeleton-packer-cool/actions)  | 3 weeks | False |
 | cisagov/skeleton-python-library | [![GitHub Build Status](https://github.com/cisagov/skeleton-python-library/workflows/build/badge.svg)](https://github.com/cisagov/skeleton-python-library/actions)  | 3 days | False |
-| cisagov/skeleton-tf-module | [![GitHub Build Status](https://github.com/cisagov/skeleton-tf-module/workflows/build/badge.svg)](https://github.com/cisagov/skeleton-tf-module/actions)  | 5 minutes | False |
+| cisagov/skeleton-tf-module | [![GitHub Build Status](https://github.com/cisagov/skeleton-tf-module/workflows/build/badge.svg)](https://github.com/cisagov/skeleton-tf-module/actions)  | 9 minutes | False |
 | cisagov/sslyze-lambda |  No workflow |  |  |
 | cisagov/ssm-read-role-tf-module | [![GitHub Build Status](https://github.com/cisagov/ssm-read-role-tf-module/workflows/build/badge.svg)](https://github.com/cisagov/ssm-read-role-tf-module/actions)  | 3 months | False |
 | cisagov/stix-editor |  No workflow |  |  |
