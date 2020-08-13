@@ -1,7 +1,7 @@
 
 # APB Status
 
-## 2020-08-13T12:04:42.602278
+## 2020-08-13T13:03:53.604873
 
 ## `org:cisagov archived:false`
 
@@ -46,7 +46,7 @@
 | cisagov/ansible-role-htop | [![GitHub Build Status](https://github.com/cisagov/ansible-role-htop/workflows/build/badge.svg)](https://github.com/cisagov/ansible-role-htop/actions)  | 5 months | False |
 | cisagov/ansible-role-httpd | [![GitHub Build Status](https://github.com/cisagov/ansible-role-httpd/workflows/build/badge.svg)](https://github.com/cisagov/ansible-role-httpd/actions)  | 1 week | False |
 | cisagov/ansible-role-joiner-user | [![GitHub Build Status](https://github.com/cisagov/ansible-role-joiner-user/workflows/build/badge.svg)](https://github.com/cisagov/ansible-role-joiner-user/actions)  | 2 weeks | False |
-| cisagov/ansible-role-kali | [![GitHub Build Status](https://github.com/cisagov/ansible-role-kali/workflows/build/badge.svg)](https://github.com/cisagov/ansible-role-kali/actions)  | 19 hours | False |
+| cisagov/ansible-role-kali | [![GitHub Build Status](https://github.com/cisagov/ansible-role-kali/workflows/build/badge.svg)](https://github.com/cisagov/ansible-role-kali/actions)  | 20 hours | False |
 | cisagov/ansible-role-libselinux-python |  No workflow |  |  |
 | cisagov/ansible-role-logrotate | [![GitHub Build Status](https://github.com/cisagov/ansible-role-logrotate/workflows/build/badge.svg)](https://github.com/cisagov/ansible-role-logrotate/actions)  | 5 months | False |
 | cisagov/ansible-role-mongo |  No workflow |  |  |
@@ -77,7 +77,7 @@
 | cisagov/assessment-data-export | [![GitHub Build Status](https://github.com/cisagov/assessment-data-export/workflows/build/badge.svg)](https://github.com/cisagov/assessment-data-export/actions)  | 3 months | True |
 | cisagov/assessment-data-import-lambda | [![GitHub Build Status](https://github.com/cisagov/assessment-data-import-lambda/workflows/build/badge.svg)](https://github.com/cisagov/assessment-data-import-lambda/actions)  | 5 months | False |
 | cisagov/assessment-data-import-terraform |  No workflow |  |  |
-| cisagov/aws-profile-sync | [![GitHub Build Status](https://github.com/cisagov/aws-profile-sync/workflows/build/badge.svg)](https://github.com/cisagov/aws-profile-sync/actions)  | 17 hours | False |
+| cisagov/aws-profile-sync | [![GitHub Build Status](https://github.com/cisagov/aws-profile-sync/workflows/build/badge.svg)](https://github.com/cisagov/aws-profile-sync/actions)  | 18 hours | False |
 | cisagov/aws_playground |  No workflow |  |  |
 | cisagov/bod-18-01-celery |  No workflow |  |  |
 | cisagov/bod-18-01-cloudwatch-users |  No workflow |  |  |
@@ -97,8 +97,8 @@
 | cisagov/con-pca-gophish | [![GitHub Build Status](https://github.com/cisagov/con-pca-gophish/workflows/build/badge.svg)](https://github.com/cisagov/con-pca-gophish/actions)  | 2 weeks | False |
 | cisagov/con-pca-reports | [![GitHub Build Status](https://github.com/cisagov/con-pca-reports/workflows/build/badge.svg)](https://github.com/cisagov/con-pca-reports/actions)  | 2 weeks | False |
 | cisagov/con-pca-web | [![GitHub Build Status](https://github.com/cisagov/con-pca-web/workflows/build/badge.svg)](https://github.com/cisagov/con-pca-web/actions)  | 2 weeks | True |
-| cisagov/cool-accounts | [![GitHub Build Status](https://github.com/cisagov/cool-accounts/workflows/build/badge.svg)](https://github.com/cisagov/cool-accounts/actions)  | 20 hours | False |
-| cisagov/cool-assessment-terraform | [![GitHub Build Status](https://github.com/cisagov/cool-assessment-terraform/workflows/build/badge.svg)](https://github.com/cisagov/cool-assessment-terraform/actions)  | 6 days | False |
+| cisagov/cool-accounts | [![GitHub Build Status](https://github.com/cisagov/cool-accounts/workflows/build/badge.svg)](https://github.com/cisagov/cool-accounts/actions)  | 1 day | False |
+| cisagov/cool-assessment-terraform | [![GitHub Build Status](https://github.com/cisagov/cool-assessment-terraform/workflows/build/badge.svg)](https://github.com/cisagov/cool-assessment-terraform/actions)  | 1 week | False |
 | cisagov/cool-assessment-tfvars |  No workflow |  |  |
 | cisagov/cool-aws-profiles |  No workflow |  |  |
 | cisagov/cool-dns-57.69.64.in-addr.arpa | [![GitHub Build Status](https://github.com/cisagov/cool-dns-57.69.64.in-addr.arpa/workflows/build/badge.svg)](https://github.com/cisagov/cool-dns-57.69.64.in-addr.arpa/actions)  | 5 months | False |
@@ -140,7 +140,7 @@
 | cisagov/docker-fedora33-ansible |  No workflow |  |  |
 | cisagov/docker-kali-ansible |  No workflow |  |  |
 | cisagov/domain-manager |  No workflow |  |  |
-| cisagov/domain-manager-api | [![GitHub Build Status](https://github.com/cisagov/domain-manager-api/workflows/build/badge.svg)](https://github.com/cisagov/domain-manager-api/actions)  | 7 hours | False |
+| cisagov/domain-manager-api | [![GitHub Build Status](https://github.com/cisagov/domain-manager-api/workflows/build/badge.svg)](https://github.com/cisagov/domain-manager-api/actions)  | 8 hours | False |
 | cisagov/domain-manager-script | [![GitHub Build Status](https://github.com/cisagov/domain-manager-script/workflows/build/badge.svg)](https://github.com/cisagov/domain-manager-script/actions)  | 1 week | False |
 | cisagov/domain-manager-ui | [![GitHub Build Status](https://github.com/cisagov/domain-manager-ui/workflows/build/badge.svg)](https://github.com/cisagov/domain-manager-ui/actions)  | 1 week | False |
 | cisagov/elastic-ips-terraform |  No workflow |  |  |
