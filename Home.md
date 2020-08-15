@@ -1,7 +1,7 @@
 
 # APB Status
 
-## 2020-08-15T21:04:05.544898
+## 2020-08-15T22:03:55.532918
 
 ## `org:cisagov archived:false`
 
@@ -197,7 +197,7 @@
 | cisagov/scanner |  No workflow |  |  |
 | cisagov/security-contact-finder |  No workflow |  |  |
 | cisagov/setup-env-github-action | [![GitHub Build Status](https://github.com/cisagov/setup-env-github-action/workflows/build/badge.svg)](https://github.com/cisagov/setup-env-github-action/actions)  | 5 days | False |
-| cisagov/skeleton-ansible-role | [![GitHub Build Status](https://github.com/cisagov/skeleton-ansible-role/workflows/build/badge.svg)](https://github.com/cisagov/skeleton-ansible-role/actions)  | 4 days | False |
+| cisagov/skeleton-ansible-role | [![GitHub Build Status](https://github.com/cisagov/skeleton-ansible-role/workflows/build/badge.svg)](https://github.com/cisagov/skeleton-ansible-role/actions)  | 5 days | False |
 | cisagov/skeleton-ansible-role-with-test-user | [![GitHub Build Status](https://github.com/cisagov/skeleton-ansible-role-with-test-user/workflows/build/badge.svg)](https://github.com/cisagov/skeleton-ansible-role-with-test-user/actions)  | 2 days | False |
 | cisagov/skeleton-aws-lambda | [![GitHub Build Status](https://github.com/cisagov/skeleton-aws-lambda/workflows/build/badge.svg)](https://github.com/cisagov/skeleton-aws-lambda/actions)  | 1 month | False |
 | cisagov/skeleton-docker | [![GitHub Build Status](https://github.com/cisagov/skeleton-docker/workflows/build/badge.svg)](https://github.com/cisagov/skeleton-docker/actions)  | 5 days | False |
