@@ -1,7 +1,7 @@
 
 # APB Status
 
-## 2020-08-16T17:03:51.518394
+## 2020-08-16T18:04:24.500826
 
 ## `org:cisagov archived:false`
 
@@ -161,7 +161,7 @@
 | cisagov/guacamole-composition | [![GitHub Build Status](https://github.com/cisagov/guacamole-composition/workflows/build/badge.svg)](https://github.com/cisagov/guacamole-composition/actions)  | 1 month | False |
 | cisagov/guacamole-packer | [![GitHub Build Status](https://github.com/cisagov/guacamole-packer/workflows/build/badge.svg)](https://github.com/cisagov/guacamole-packer/actions)  | 4 days | False |
 | cisagov/handbook |  No workflow |  |  |
-| cisagov/ioc-scanner | [![GitHub Build Status](https://github.com/cisagov/ioc-scanner/workflows/build/badge.svg)](https://github.com/cisagov/ioc-scanner/actions)  | 5 days | False |
+| cisagov/ioc-scanner | [![GitHub Build Status](https://github.com/cisagov/ioc-scanner/workflows/build/badge.svg)](https://github.com/cisagov/ioc-scanner/actions)  | 6 days | False |
 | cisagov/ipsec-tunnel-tf-module | [![GitHub Build Status](https://github.com/cisagov/ipsec-tunnel-tf-module/workflows/build/badge.svg)](https://github.com/cisagov/ipsec-tunnel-tf-module/actions)  | 9 months | False |
 | cisagov/kali-packer | [![GitHub Build Status](https://github.com/cisagov/kali-packer/workflows/build/badge.svg)](https://github.com/cisagov/kali-packer/actions)  | 5 days | False |
 | cisagov/lambda_functions |  No workflow |  |  |
