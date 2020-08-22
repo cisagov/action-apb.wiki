@@ -1,7 +1,7 @@
 
 # APB Status
 
-## 2020-08-22T14:04:44.544507
+## 2020-08-22T15:04:45.624980
 
 ## `org:cisagov archived:false`
 
@@ -120,7 +120,7 @@
 | cisagov/crossfeed |  No workflow |  |  |
 | cisagov/cset |  No workflow |  |  |
 | cisagov/cset-analytics |  No workflow |  |  |
-| cisagov/cset-analytics-api | [![GitHub Build Status](https://github.com/cisagov/cset-analytics-api/workflows/build/badge.svg)](https://github.com/cisagov/cset-analytics-api/actions)  | 19 hours | False |
+| cisagov/cset-analytics-api | [![GitHub Build Status](https://github.com/cisagov/cset-analytics-api/workflows/build/badge.svg)](https://github.com/cisagov/cset-analytics-api/actions)  | 20 hours | False |
 | cisagov/cset-analytics-ui | [![GitHub Build Status](https://github.com/cisagov/cset-analytics-ui/workflows/build/badge.svg)](https://github.com/cisagov/cset-analytics-ui/actions)  | 4 days | False |
 | cisagov/cset-bucket-terraform |  No workflow |  |  |
 | cisagov/cyber.dhs.gov |  No workflow |  |  |
@@ -197,7 +197,7 @@
 | cisagov/rva-terraform |  No workflow |  |  |
 | cisagov/s3-read-role-tf-module | [![GitHub Build Status](https://github.com/cisagov/s3-read-role-tf-module/workflows/build/badge.svg)](https://github.com/cisagov/s3-read-role-tf-module/actions)  | 4 months | False |
 | cisagov/saver |  No workflow |  |  |
-| cisagov/scan-target-data | [![GitHub Build Status](https://github.com/cisagov/scan-target-data/workflows/build/badge.svg)](https://github.com/cisagov/scan-target-data/actions)  | 20 hours | False |
+| cisagov/scan-target-data | [![GitHub Build Status](https://github.com/cisagov/scan-target-data/workflows/build/badge.svg)](https://github.com/cisagov/scan-target-data/actions)  | 1 day | False |
 | cisagov/scanner |  No workflow |  |  |
 | cisagov/security-contact-finder |  No workflow |  |  |
 | cisagov/setup-env-github-action | [![GitHub Build Status](https://github.com/cisagov/setup-env-github-action/workflows/build/badge.svg)](https://github.com/cisagov/setup-env-github-action/actions)  | 2 days | False |
@@ -207,7 +207,7 @@
 | cisagov/skeleton-docker | [![GitHub Build Status](https://github.com/cisagov/skeleton-docker/workflows/build/badge.svg)](https://github.com/cisagov/skeleton-docker/actions)  | 4 days | False |
 | cisagov/skeleton-generic | [![GitHub Build Status](https://github.com/cisagov/skeleton-generic/workflows/build/badge.svg)](https://github.com/cisagov/skeleton-generic/actions)  | 3 weeks | False |
 | cisagov/skeleton-packer | [![GitHub Build Status](https://github.com/cisagov/skeleton-packer/workflows/build/badge.svg)](https://github.com/cisagov/skeleton-packer/actions)  | 2 days | False |
-| cisagov/skeleton-python-library | [![GitHub Build Status](https://github.com/cisagov/skeleton-python-library/workflows/build/badge.svg)](https://github.com/cisagov/skeleton-python-library/actions)  | 18 hours | False |
+| cisagov/skeleton-python-library | [![GitHub Build Status](https://github.com/cisagov/skeleton-python-library/workflows/build/badge.svg)](https://github.com/cisagov/skeleton-python-library/actions)  | 19 hours | False |
 | cisagov/skeleton-tf-module | [![GitHub Build Status](https://github.com/cisagov/skeleton-tf-module/workflows/build/badge.svg)](https://github.com/cisagov/skeleton-tf-module/actions)  | 2 days | False |
 | cisagov/sslyze-lambda |  No workflow |  |  |
 | cisagov/ssm-read-role-tf-module | [![GitHub Build Status](https://github.com/cisagov/ssm-read-role-tf-module/workflows/build/badge.svg)](https://github.com/cisagov/ssm-read-role-tf-module/actions)  | 3 months | False |
