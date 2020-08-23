@@ -1,7 +1,7 @@
 
 # APB Status
 
-## 2020-08-23T17:04:19.476630
+## 2020-08-23T18:06:41.500724
 
 ## `org:cisagov archived:false`
 
@@ -149,7 +149,7 @@
 | cisagov/elastic-ips-terraform |  No workflow |  |  |
 | cisagov/fargate-browserless-tf-module | [![GitHub Build Status](https://github.com/cisagov/fargate-browserless-tf-module/workflows/build/badge.svg)](https://github.com/cisagov/fargate-browserless-tf-module/actions)  | 1 week | False |
 | cisagov/fargate-container-def-tf-module | [![GitHub Build Status](https://github.com/cisagov/fargate-container-def-tf-module/workflows/build/badge.svg)](https://github.com/cisagov/fargate-container-def-tf-module/actions)  | 1 month | False |
-| cisagov/fargate-service-tf-module | [![GitHub Build Status](https://github.com/cisagov/fargate-service-tf-module/workflows/build/badge.svg)](https://github.com/cisagov/fargate-service-tf-module/actions)  | 6 days | False |
+| cisagov/fargate-service-tf-module | [![GitHub Build Status](https://github.com/cisagov/fargate-service-tf-module/workflows/build/badge.svg)](https://github.com/cisagov/fargate-service-tf-module/actions)  | 1 week | False |
 | cisagov/findcdn | [![GitHub Build Status](https://github.com/cisagov/findcdn/workflows/build/badge.svg)](https://github.com/cisagov/findcdn/actions)  | 4 days | False |
 | cisagov/findings-data-import-lambda | [![GitHub Build Status](https://github.com/cisagov/findings-data-import-lambda/workflows/build/badge.svg)](https://github.com/cisagov/findings-data-import-lambda/actions)  | 3 weeks | False |
 | cisagov/findings-data-import-terraform |  No workflow |  |  |
@@ -165,7 +165,7 @@
 | cisagov/guacamole-composition | [![GitHub Build Status](https://github.com/cisagov/guacamole-composition/workflows/build/badge.svg)](https://github.com/cisagov/guacamole-composition/actions)  | 1 month | False |
 | cisagov/guacamole-packer | [![GitHub Build Status](https://github.com/cisagov/guacamole-packer/workflows/build/badge.svg)](https://github.com/cisagov/guacamole-packer/actions)  | 2 days | False |
 | cisagov/handbook |  No workflow |  |  |
-| cisagov/ioc-scanner | [![GitHub Build Status](https://github.com/cisagov/ioc-scanner/workflows/build/badge.svg)](https://github.com/cisagov/ioc-scanner/actions)  | 5 days | False |
+| cisagov/ioc-scanner | [![GitHub Build Status](https://github.com/cisagov/ioc-scanner/workflows/build/badge.svg)](https://github.com/cisagov/ioc-scanner/actions)  | 6 days | False |
 | cisagov/ipsec-tunnel-tf-module | [![GitHub Build Status](https://github.com/cisagov/ipsec-tunnel-tf-module/workflows/build/badge.svg)](https://github.com/cisagov/ipsec-tunnel-tf-module/actions)  | 9 months | False |
 | cisagov/kali-packer | [![GitHub Build Status](https://github.com/cisagov/kali-packer/workflows/build/badge.svg)](https://github.com/cisagov/kali-packer/actions)  | 3 days | False |
 | cisagov/lambda_functions |  No workflow |  |  |
