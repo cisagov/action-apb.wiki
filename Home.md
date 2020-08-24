@@ -1,7 +1,7 @@
 
 # APB Status
 
-## 2020-08-24T09:04:03.545231
+## 2020-08-24T10:04:08.543463
 
 ## `org:cisagov archived:false`
 
@@ -98,7 +98,7 @@
 | cisagov/con-pca-gophish | [![GitHub Build Status](https://github.com/cisagov/con-pca-gophish/workflows/build/badge.svg)](https://github.com/cisagov/con-pca-gophish/actions)  | 4 weeks | False |
 | cisagov/con-pca-reports | [![GitHub Build Status](https://github.com/cisagov/con-pca-reports/workflows/build/badge.svg)](https://github.com/cisagov/con-pca-reports/actions)  | 1 month | False |
 | cisagov/con-pca-web | [![GitHub Build Status](https://github.com/cisagov/con-pca-web/workflows/build/badge.svg)](https://github.com/cisagov/con-pca-web/actions)  | 4 weeks | True |
-| cisagov/cool-accounts | [![GitHub Build Status](https://github.com/cisagov/cool-accounts/workflows/build/badge.svg)](https://github.com/cisagov/cool-accounts/actions)  | 3 days | False |
+| cisagov/cool-accounts | [![GitHub Build Status](https://github.com/cisagov/cool-accounts/workflows/build/badge.svg)](https://github.com/cisagov/cool-accounts/actions)  | 4 days | False |
 | cisagov/cool-assessment-terraform | [![GitHub Build Status](https://github.com/cisagov/cool-assessment-terraform/workflows/build/badge.svg)](https://github.com/cisagov/cool-assessment-terraform/actions)  | 2 weeks | False |
 | cisagov/cool-assessment-tfvars |  No workflow |  |  |
 | cisagov/cool-aws-profiles |  No workflow |  |  |
