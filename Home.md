@@ -1,7 +1,7 @@
 
 # APB Status
 
-## 2020-08-24T04:10:24.547789
+## 2020-08-24T05:04:16.524924
 
 ## `org:cisagov archived:false`
 
@@ -41,13 +41,13 @@
 | cisagov/ansible-role-disable-numa |  No workflow |  |  |
 | cisagov/ansible-role-docker | [![GitHub Build Status](https://github.com/cisagov/ansible-role-docker/workflows/build/badge.svg)](https://github.com/cisagov/ansible-role-docker/actions)  | 1 month | False |
 | cisagov/ansible-role-domain-manager | [![GitHub Build Status](https://github.com/cisagov/ansible-role-domain-manager/workflows/build/badge.svg)](https://github.com/cisagov/ansible-role-domain-manager/actions)  | 1 week | False |
-| cisagov/ansible-role-freeipa-client | [![GitHub Build Status](https://github.com/cisagov/ansible-role-freeipa-client/workflows/build/badge.svg)](https://github.com/cisagov/ansible-role-freeipa-client/actions)  | 2 weeks | False |
+| cisagov/ansible-role-freeipa-client | [![GitHub Build Status](https://github.com/cisagov/ansible-role-freeipa-client/workflows/build/badge.svg)](https://github.com/cisagov/ansible-role-freeipa-client/actions)  | 3 weeks | False |
 | cisagov/ansible-role-freeipa-server | [![GitHub Build Status](https://github.com/cisagov/ansible-role-freeipa-server/workflows/build/badge.svg)](https://github.com/cisagov/ansible-role-freeipa-server/actions)  | 5 days | False |
 | cisagov/ansible-role-guacamole | [![GitHub Build Status](https://github.com/cisagov/ansible-role-guacamole/workflows/build/badge.svg)](https://github.com/cisagov/ansible-role-guacamole/actions)  | 3 weeks | False |
 | cisagov/ansible-role-htop | [![GitHub Build Status](https://github.com/cisagov/ansible-role-htop/workflows/build/badge.svg)](https://github.com/cisagov/ansible-role-htop/actions)  | 6 months | False |
-| cisagov/ansible-role-httpd | [![GitHub Build Status](https://github.com/cisagov/ansible-role-httpd/workflows/build/badge.svg)](https://github.com/cisagov/ansible-role-httpd/actions)  | 2 weeks | False |
+| cisagov/ansible-role-httpd | [![GitHub Build Status](https://github.com/cisagov/ansible-role-httpd/workflows/build/badge.svg)](https://github.com/cisagov/ansible-role-httpd/actions)  | 3 weeks | False |
 | cisagov/ansible-role-joiner-user | [![GitHub Build Status](https://github.com/cisagov/ansible-role-joiner-user/workflows/build/badge.svg)](https://github.com/cisagov/ansible-role-joiner-user/actions)  | 1 month | False |
-| cisagov/ansible-role-kali | [![GitHub Build Status](https://github.com/cisagov/ansible-role-kali/workflows/build/badge.svg)](https://github.com/cisagov/ansible-role-kali/actions)  | 4 days | False |
+| cisagov/ansible-role-kali | [![GitHub Build Status](https://github.com/cisagov/ansible-role-kali/workflows/build/badge.svg)](https://github.com/cisagov/ansible-role-kali/actions)  | 5 days | False |
 | cisagov/ansible-role-libselinux-python |  No workflow |  |  |
 | cisagov/ansible-role-logrotate | [![GitHub Build Status](https://github.com/cisagov/ansible-role-logrotate/workflows/build/badge.svg)](https://github.com/cisagov/ansible-role-logrotate/actions)  | 6 months | False |
 | cisagov/ansible-role-mongo |  No workflow |  |  |
