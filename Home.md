@@ -1,7 +1,7 @@
 
 # APB Status
 
-## 2020-08-30T17:03:04.634296
+## 2020-08-30T18:02:52.525943
 
 ## `org:cisagov archived:false`
 
@@ -180,7 +180,7 @@
 | cisagov/ncats-webui |  No workflow |  |  |
 | cisagov/nessus-packer | [![GitHub Build Status](https://github.com/cisagov/nessus-packer/workflows/build/badge.svg)](https://github.com/cisagov/nessus-packer/actions)  | 3 days | False |
 | cisagov/openvpn-packer | [![GitHub Build Status](https://github.com/cisagov/openvpn-packer/workflows/build/badge.svg)](https://github.com/cisagov/openvpn-packer/actions)  | 3 days | False |
-| cisagov/openvpn-server-tf-module | [![GitHub Build Status](https://github.com/cisagov/openvpn-server-tf-module/workflows/build/badge.svg)](https://github.com/cisagov/openvpn-server-tf-module/actions)  | 4 days | False |
+| cisagov/openvpn-server-tf-module | [![GitHub Build Status](https://github.com/cisagov/openvpn-server-tf-module/workflows/build/badge.svg)](https://github.com/cisagov/openvpn-server-tf-module/actions)  | 19 minutes | False |
 | cisagov/orchestrator |  No workflow |  |  |
 | cisagov/pca-gophish-composition | [![GitHub Build Status](https://github.com/cisagov/pca-gophish-composition/workflows/build/badge.svg)](https://github.com/cisagov/pca-gophish-composition/actions)  | 5 days | False |
 | cisagov/pca-gophish-composition-packer | [![GitHub Build Status](https://github.com/cisagov/pca-gophish-composition-packer/workflows/build/badge.svg)](https://github.com/cisagov/pca-gophish-composition-packer/actions)  | 1 week | False |
