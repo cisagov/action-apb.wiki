@@ -1,7 +1,7 @@
 
 # APB Status
 
-## 2020-08-30T12:11:25.577820
+## 2020-08-30T13:03:15.591471
 
 ## `org:cisagov archived:false`
 
@@ -95,7 +95,6 @@
 | cisagov/code-gov-update |  No workflow |  |  |
 | cisagov/con-pca |  No workflow |  |  |
 | cisagov/con-pca-api | [![GitHub Build Status](https://github.com/cisagov/con-pca-api/workflows/build/badge.svg)](https://github.com/cisagov/con-pca-api/actions)  | 1 month | True |
-| cisagov/con-pca-gophish | [![GitHub Build Status](https://github.com/cisagov/con-pca-gophish/workflows/build/badge.svg)](https://github.com/cisagov/con-pca-gophish/actions)  | 1 month | False |
 | cisagov/con-pca-reports | [![GitHub Build Status](https://github.com/cisagov/con-pca-reports/workflows/build/badge.svg)](https://github.com/cisagov/con-pca-reports/actions)  | 1 month | False |
 | cisagov/con-pca-web | [![GitHub Build Status](https://github.com/cisagov/con-pca-web/workflows/build/badge.svg)](https://github.com/cisagov/con-pca-web/actions)  | 1 month | True |
 | cisagov/cool-accounts | [![GitHub Build Status](https://github.com/cisagov/cool-accounts/workflows/build/badge.svg)](https://github.com/cisagov/cool-accounts/actions)  | 3 days | False |
