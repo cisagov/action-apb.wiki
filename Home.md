@@ -1,7 +1,7 @@
 
 # APB Status
 
-## 2020-09-17T20:05:03.689209
+## 2020-09-17T21:04:40.632075
 
 ## `org:cisagov archived:false`
 
@@ -61,7 +61,7 @@
 | cisagov/ansible-role-numactl |  No workflow |  |  |
 | cisagov/ansible-role-nvme | [![GitHub Build Status](https://github.com/cisagov/ansible-role-nvme/workflows/build/badge.svg)](https://github.com/cisagov/ansible-role-nvme/actions)  | 1 week | False |
 | cisagov/ansible-role-openjdk | [![GitHub Build Status](https://github.com/cisagov/ansible-role-openjdk/workflows/build/badge.svg)](https://github.com/cisagov/ansible-role-openjdk/actions)  | 1 day | False |
-| cisagov/ansible-role-openvpn | [![GitHub Build Status](https://github.com/cisagov/ansible-role-openvpn/workflows/build/badge.svg)](https://github.com/cisagov/ansible-role-openvpn/actions)  | 2 hours | False |
+| cisagov/ansible-role-openvpn | [![GitHub Build Status](https://github.com/cisagov/ansible-role-openvpn/workflows/build/badge.svg)](https://github.com/cisagov/ansible-role-openvpn/actions)  | 3 hours | False |
 | cisagov/ansible-role-oracle-java | [![GitHub Build Status](https://github.com/cisagov/ansible-role-oracle-java/workflows/build/badge.svg)](https://github.com/cisagov/ansible-role-oracle-java/actions)  | 9 months | False |
 | cisagov/ansible-role-orchestrator |  No workflow |  |  |
 | cisagov/ansible-role-pca-gophish-composition | [![GitHub Build Status](https://github.com/cisagov/ansible-role-pca-gophish-composition/workflows/build/badge.svg)](https://github.com/cisagov/ansible-role-pca-gophish-composition/actions)  | 1 week | False |
@@ -146,7 +146,7 @@
 | cisagov/docker-kali-ansible |  No workflow |  |  |
 | cisagov/domain-manager |  No workflow |  |  |
 | cisagov/domain-manager-api | [![GitHub Build Status](https://github.com/cisagov/domain-manager-api/workflows/build/badge.svg)](https://github.com/cisagov/domain-manager-api/actions)  | 1 month | True |
-| cisagov/domain-manager-script | [![GitHub Build Status](https://github.com/cisagov/domain-manager-script/workflows/build/badge.svg)](https://github.com/cisagov/domain-manager-script/actions)  | 1 hour | False |
+| cisagov/domain-manager-script | [![GitHub Build Status](https://github.com/cisagov/domain-manager-script/workflows/build/badge.svg)](https://github.com/cisagov/domain-manager-script/actions)  | 2 hours | False |
 | cisagov/domain-manager-ui | [![GitHub Build Status](https://github.com/cisagov/domain-manager-ui/workflows/build/badge.svg)](https://github.com/cisagov/domain-manager-ui/actions)  | 1 month | False |
 | cisagov/elastic-ips-terraform |  No workflow |  |  |
 | cisagov/fargate-browserless-tf-module | [![GitHub Build Status](https://github.com/cisagov/fargate-browserless-tf-module/workflows/build/badge.svg)](https://github.com/cisagov/fargate-browserless-tf-module/actions)  | 1 month | False |
