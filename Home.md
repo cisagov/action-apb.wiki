@@ -1,7 +1,7 @@
 
 # APB Status
 
-## 2020-09-20T08:04:43.542924
+## 2020-09-20T09:04:14.581548
 
 ## `org:cisagov archived:false`
 
@@ -43,7 +43,7 @@
 | cisagov/ansible-role-docker | [![GitHub Build Status](https://github.com/cisagov/ansible-role-docker/workflows/build/badge.svg)](https://github.com/cisagov/ansible-role-docker/actions)  | 2 weeks | False |
 | cisagov/ansible-role-domain-manager | [![GitHub Build Status](https://github.com/cisagov/ansible-role-domain-manager/workflows/build/badge.svg)](https://github.com/cisagov/ansible-role-domain-manager/actions)  | 2 weeks | False |
 | cisagov/ansible-role-freeipa-client | [![GitHub Build Status](https://github.com/cisagov/ansible-role-freeipa-client/workflows/build/badge.svg)](https://github.com/cisagov/ansible-role-freeipa-client/actions)  | 2 weeks | False |
-| cisagov/ansible-role-freeipa-server | [![GitHub Build Status](https://github.com/cisagov/ansible-role-freeipa-server/workflows/build/badge.svg)](https://github.com/cisagov/ansible-role-freeipa-server/actions)  | 1 day | False |
+| cisagov/ansible-role-freeipa-server | [![GitHub Build Status](https://github.com/cisagov/ansible-role-freeipa-server/workflows/build/badge.svg)](https://github.com/cisagov/ansible-role-freeipa-server/actions)  | 2 days | False |
 | cisagov/ansible-role-guacamole | [![GitHub Build Status](https://github.com/cisagov/ansible-role-guacamole/workflows/build/badge.svg)](https://github.com/cisagov/ansible-role-guacamole/actions)  | 2 weeks | False |
 | cisagov/ansible-role-htop | [![GitHub Build Status](https://github.com/cisagov/ansible-role-htop/workflows/build/badge.svg)](https://github.com/cisagov/ansible-role-htop/actions)  | 7 months | False |
 | cisagov/ansible-role-httpd | [![GitHub Build Status](https://github.com/cisagov/ansible-role-httpd/workflows/build/badge.svg)](https://github.com/cisagov/ansible-role-httpd/actions)  | 2 weeks | False |
@@ -60,7 +60,7 @@
 | cisagov/ansible-role-nmap |  No workflow |  |  |
 | cisagov/ansible-role-numactl |  No workflow |  |  |
 | cisagov/ansible-role-nvme | [![GitHub Build Status](https://github.com/cisagov/ansible-role-nvme/workflows/build/badge.svg)](https://github.com/cisagov/ansible-role-nvme/actions)  | 2 weeks | False |
-| cisagov/ansible-role-openjdk | [![GitHub Build Status](https://github.com/cisagov/ansible-role-openjdk/workflows/build/badge.svg)](https://github.com/cisagov/ansible-role-openjdk/actions)  | 3 days | False |
+| cisagov/ansible-role-openjdk | [![GitHub Build Status](https://github.com/cisagov/ansible-role-openjdk/workflows/build/badge.svg)](https://github.com/cisagov/ansible-role-openjdk/actions)  | 4 days | False |
 | cisagov/ansible-role-openvpn | [![GitHub Build Status](https://github.com/cisagov/ansible-role-openvpn/workflows/build/badge.svg)](https://github.com/cisagov/ansible-role-openvpn/actions)  | 3 days | False |
 | cisagov/ansible-role-oracle-java | [![GitHub Build Status](https://github.com/cisagov/ansible-role-oracle-java/workflows/build/badge.svg)](https://github.com/cisagov/ansible-role-oracle-java/actions)  | 9 months | False |
 | cisagov/ansible-role-orchestrator |  No workflow |  |  |
@@ -151,7 +151,7 @@
 | cisagov/elastic-ips-terraform |  No workflow |  |  |
 | cisagov/fargate-browserless-tf-module | [![GitHub Build Status](https://github.com/cisagov/fargate-browserless-tf-module/workflows/build/badge.svg)](https://github.com/cisagov/fargate-browserless-tf-module/actions)  | 1 month | False |
 | cisagov/fargate-container-def-tf-module | [![GitHub Build Status](https://github.com/cisagov/fargate-container-def-tf-module/workflows/build/badge.svg)](https://github.com/cisagov/fargate-container-def-tf-module/actions)  | 2 months | False |
-| cisagov/fargate-service-tf-module | [![GitHub Build Status](https://github.com/cisagov/fargate-service-tf-module/workflows/build/badge.svg)](https://github.com/cisagov/fargate-service-tf-module/actions)  | 4 weeks | False |
+| cisagov/fargate-service-tf-module | [![GitHub Build Status](https://github.com/cisagov/fargate-service-tf-module/workflows/build/badge.svg)](https://github.com/cisagov/fargate-service-tf-module/actions)  | 1 month | False |
 | cisagov/findcdn | [![GitHub Build Status](https://github.com/cisagov/findcdn/workflows/build/badge.svg)](https://github.com/cisagov/findcdn/actions)  | 1 week | False |
 | cisagov/findings-data-import-lambda | [![GitHub Build Status](https://github.com/cisagov/findings-data-import-lambda/workflows/build/badge.svg)](https://github.com/cisagov/findings-data-import-lambda/actions)  | 1 week | False |
 | cisagov/findings-data-import-terraform | [![GitHub Build Status](https://github.com/cisagov/findings-data-import-terraform/workflows/build/badge.svg)](https://github.com/cisagov/findings-data-import-terraform/actions)  | 2 weeks | False |
