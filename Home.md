@@ -1,7 +1,7 @@
 
 # APB Status
 
-## 2020-10-04T17:04:37.603398
+## 2020-10-04T18:05:06.514331
 
 ## `org:cisagov archived:false`
 
@@ -163,7 +163,7 @@
 | cisagov/freeipa-server-tf-module | [![GitHub Build Status](https://github.com/cisagov/freeipa-server-tf-module/workflows/build/badge.svg)](https://github.com/cisagov/freeipa-server-tf-module/actions)  | 3 days | False |
 | cisagov/gatherer |  No workflow |  |  |
 | cisagov/github_org_name_change |  No workflow |  |  |
-| cisagov/gophish-docker | [![GitHub Build Status](https://github.com/cisagov/gophish-docker/workflows/build/badge.svg)](https://github.com/cisagov/gophish-docker/actions)  | 1 hour | False |
+| cisagov/gophish-docker | [![GitHub Build Status](https://github.com/cisagov/gophish-docker/workflows/build/badge.svg)](https://github.com/cisagov/gophish-docker/actions)  | 2 hours | False |
 | cisagov/gophish-tools | [![GitHub Build Status](https://github.com/cisagov/gophish-tools/workflows/build/badge.svg)](https://github.com/cisagov/gophish-tools/actions)  | 5 days | False |
 | cisagov/guacamole-composition | [![GitHub Build Status](https://github.com/cisagov/guacamole-composition/workflows/build/badge.svg)](https://github.com/cisagov/guacamole-composition/actions)  | 4 days | False |
 | cisagov/guacamole-packer | [![GitHub Build Status](https://github.com/cisagov/guacamole-packer/workflows/build/badge.svg)](https://github.com/cisagov/guacamole-packer/actions)  | 4 days | False |
