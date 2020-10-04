@@ -1,7 +1,7 @@
 
 # APB Status
 
-## 2020-10-04T07:05:15.482620
+## 2020-10-04T08:05:24.584201
 
 ## `org:cisagov archived:false`
 
@@ -21,7 +21,7 @@
 | cisagov/ansible-manage-user | [![GitHub Build Status](https://github.com/cisagov/ansible-manage-user/workflows/build/badge.svg)](https://github.com/cisagov/ansible-manage-user/actions)  | 4 weeks | False |
 | cisagov/ansible-role-amazon-efs-utils | [![GitHub Build Status](https://github.com/cisagov/ansible-role-amazon-efs-utils/workflows/build/badge.svg)](https://github.com/cisagov/ansible-role-amazon-efs-utils/actions)  | 1 week | False |
 | cisagov/ansible-role-amazon-ssm-agent | [![GitHub Build Status](https://github.com/cisagov/ansible-role-amazon-ssm-agent/workflows/build/badge.svg)](https://github.com/cisagov/ansible-role-amazon-ssm-agent/actions)  | 6 days | False |
-| cisagov/ansible-role-banner | [![GitHub Build Status](https://github.com/cisagov/ansible-role-banner/workflows/build/badge.svg)](https://github.com/cisagov/ansible-role-banner/actions)  | 1 week | False |
+| cisagov/ansible-role-banner | [![GitHub Build Status](https://github.com/cisagov/ansible-role-banner/workflows/build/badge.svg)](https://github.com/cisagov/ansible-role-banner/actions)  | 2 weeks | False |
 | cisagov/ansible-role-bloodhound | [![GitHub Build Status](https://github.com/cisagov/ansible-role-bloodhound/workflows/build/badge.svg)](https://github.com/cisagov/ansible-role-bloodhound/actions)  | 5 days | False |
 | cisagov/ansible-role-chrony-aws | [![GitHub Build Status](https://github.com/cisagov/ansible-role-chrony-aws/workflows/build/badge.svg)](https://github.com/cisagov/ansible-role-chrony-aws/actions)  | 5 days | False |
 | cisagov/ansible-role-clamav | [![GitHub Build Status](https://github.com/cisagov/ansible-role-clamav/workflows/build/badge.svg)](https://github.com/cisagov/ansible-role-clamav/actions)  | 5 months | False |
