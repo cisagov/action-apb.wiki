@@ -1,7 +1,7 @@
 
 # APB Status
 
-## 2020-10-04T02:05:23.581559
+## 2020-10-04T03:04:59.556944
 
 ## `org:cisagov archived:false`
 
@@ -12,7 +12,7 @@
 | cisagov/Excel2STIX |  No workflow |  |  |
 | cisagov/Malcolm |  No workflow |  |  |
 | cisagov/Sogu |  No workflow |  |  |
-| cisagov/action-apb | [![GitHub Build Status](https://github.com/cisagov/action-apb/workflows/build/badge.svg)](https://github.com/cisagov/action-apb/actions)  | 4 weeks | False |
+| cisagov/action-apb | [![GitHub Build Status](https://github.com/cisagov/action-apb/workflows/build/badge.svg)](https://github.com/cisagov/action-apb/actions)  | 1 month | False |
 | cisagov/action-apb-dashboard | [![GitHub Build Status](https://github.com/cisagov/action-apb-dashboard/workflows/build/badge.svg)](https://github.com/cisagov/action-apb-dashboard/actions)  | 4 weeks | False |
 | cisagov/action-lineage | [![GitHub Build Status](https://github.com/cisagov/action-lineage/workflows/build/badge.svg)](https://github.com/cisagov/action-lineage/actions)  | 3 weeks | False |
 | cisagov/admiral | [![GitHub Build Status](https://github.com/cisagov/admiral/workflows/build/badge.svg)](https://github.com/cisagov/admiral/actions)  | 6 months | True |
@@ -31,11 +31,11 @@
 | cisagov/ansible-role-code-gov-update |  No workflow |  |  |
 | cisagov/ansible-role-cyhy-archive |  No workflow |  |  |
 | cisagov/ansible-role-cyhy-commander | [![GitHub Build Status](https://github.com/cisagov/ansible-role-cyhy-commander/workflows/build/badge.svg)](https://github.com/cisagov/ansible-role-cyhy-commander/actions)  | 1 week | False |
-| cisagov/ansible-role-cyhy-core | [![GitHub Build Status](https://github.com/cisagov/ansible-role-cyhy-core/workflows/build/badge.svg)](https://github.com/cisagov/ansible-role-cyhy-core/actions)  | 1 week | False |
+| cisagov/ansible-role-cyhy-core | [![GitHub Build Status](https://github.com/cisagov/ansible-role-cyhy-core/workflows/build/badge.svg)](https://github.com/cisagov/ansible-role-cyhy-core/actions)  | 2 weeks | False |
 | cisagov/ansible-role-cyhy-feeds |  No workflow |  |  |
 | cisagov/ansible-role-cyhy-logrotate |  No workflow |  |  |
 | cisagov/ansible-role-cyhy-mailer |  No workflow |  |  |
-| cisagov/ansible-role-cyhy-reports | [![GitHub Build Status](https://github.com/cisagov/ansible-role-cyhy-reports/workflows/build/badge.svg)](https://github.com/cisagov/ansible-role-cyhy-reports/actions)  | 1 week | False |
+| cisagov/ansible-role-cyhy-reports | [![GitHub Build Status](https://github.com/cisagov/ansible-role-cyhy-reports/workflows/build/badge.svg)](https://github.com/cisagov/ansible-role-cyhy-reports/actions)  | 2 weeks | False |
 | cisagov/ansible-role-cyhy-runner | [![GitHub Build Status](https://github.com/cisagov/ansible-role-cyhy-runner/workflows/build/badge.svg)](https://github.com/cisagov/ansible-role-cyhy-runner/actions)  | 3 days | False |
 | cisagov/ansible-role-dev-ssh-access | [![GitHub Build Status](https://github.com/cisagov/ansible-role-dev-ssh-access/workflows/build/badge.svg)](https://github.com/cisagov/ansible-role-dev-ssh-access/actions)  | 4 weeks | False |
 | cisagov/ansible-role-devops-user | [![GitHub Build Status](https://github.com/cisagov/ansible-role-devops-user/workflows/build/badge.svg)](https://github.com/cisagov/ansible-role-devops-user/actions)  | 3 weeks | False |
@@ -135,7 +135,7 @@
 | cisagov/cyhy-runner | [![GitHub Build Status](https://github.com/cisagov/cyhy-runner/workflows/build/badge.svg)](https://github.com/cisagov/cyhy-runner/actions)  | 3 days | False |
 | cisagov/cyhy-web |  No workflow |  |  |
 | cisagov/cyhy_amis |  No workflow |  |  |
-| cisagov/development-guide | [![GitHub Build Status](https://github.com/cisagov/development-guide/workflows/build/badge.svg)](https://github.com/cisagov/development-guide/actions)  | 4 days | False |
+| cisagov/development-guide | [![GitHub Build Status](https://github.com/cisagov/development-guide/workflows/build/badge.svg)](https://github.com/cisagov/development-guide/actions)  | 5 days | False |
 | cisagov/distributed-subnets-tf-module | [![GitHub Build Status](https://github.com/cisagov/distributed-subnets-tf-module/workflows/build/badge.svg)](https://github.com/cisagov/distributed-subnets-tf-module/actions)  | 1 day | False |
 | cisagov/dmarc-import |  No workflow |  |  |
 | cisagov/dmarc-import-lambda |  No workflow |  |  |
