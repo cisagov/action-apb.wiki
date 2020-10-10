@@ -1,7 +1,7 @@
 
 # APB Status
 
-## 2020-10-10T18:05:35.578348
+## 2020-10-10T19:04:40.574425
 
 ## `org:cisagov archived:false`
 
@@ -136,6 +136,7 @@
 | cisagov/cyhy-web |  No workflow |  |  |
 | cisagov/cyhy_amis |  No workflow |  |  |
 | cisagov/development-guide | [![GitHub Build Status](https://github.com/cisagov/development-guide/workflows/build/badge.svg)](https://github.com/cisagov/development-guide/actions)  | 3 days | False |
+| cisagov/distributed-subnets-tf-module | [![GitHub Build Status](https://github.com/cisagov/distributed-subnets-tf-module/workflows/build/badge.svg)](https://github.com/cisagov/distributed-subnets-tf-module/actions)  | 1 day | False |
 | cisagov/dmarc-import |  No workflow |  |  |
 | cisagov/dmarc-import-lambda |  No workflow |  |  |
 | cisagov/dmarc-import-tf-module | [![GitHub Build Status](https://github.com/cisagov/dmarc-import-tf-module/workflows/build/badge.svg)](https://github.com/cisagov/dmarc-import-tf-module/actions)  | 1 day | False |
@@ -146,7 +147,7 @@
 | cisagov/docker-packer | [![GitHub Build Status](https://github.com/cisagov/docker-packer/workflows/build/badge.svg)](https://github.com/cisagov/docker-packer/actions)  | 1 day | False |
 | cisagov/domain-manager |  No workflow |  |  |
 | cisagov/domain-manager-api | [![GitHub Build Status](https://github.com/cisagov/domain-manager-api/workflows/build/badge.svg)](https://github.com/cisagov/domain-manager-api/actions)  | 2 months | True |
-| cisagov/domain-manager-script | [![GitHub Build Status](https://github.com/cisagov/domain-manager-script/workflows/build/badge.svg)](https://github.com/cisagov/domain-manager-script/actions)  | 14 hours | False |
+| cisagov/domain-manager-script | [![GitHub Build Status](https://github.com/cisagov/domain-manager-script/workflows/build/badge.svg)](https://github.com/cisagov/domain-manager-script/actions)  | 15 hours | False |
 | cisagov/domain-manager-ui | [![GitHub Build Status](https://github.com/cisagov/domain-manager-ui/workflows/build/badge.svg)](https://github.com/cisagov/domain-manager-ui/actions)  | 3 weeks | True |
 | cisagov/elastic-ips-terraform |  No workflow |  |  |
 | cisagov/fargate-browserless-tf-module | [![GitHub Build Status](https://github.com/cisagov/fargate-browserless-tf-module/workflows/build/badge.svg)](https://github.com/cisagov/fargate-browserless-tf-module/actions)  | 5 days | False |
