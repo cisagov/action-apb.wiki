@@ -1,7 +1,7 @@
 
 # APB Status
 
-## 2020-10-11T01:24:20.552562
+## 2020-10-11T02:05:51.561689
 
 ## `org:cisagov archived:false`
 
@@ -27,7 +27,7 @@
 | cisagov/ansible-role-clamav | [![GitHub Build Status](https://github.com/cisagov/ansible-role-clamav/workflows/build/badge.svg)](https://github.com/cisagov/ansible-role-clamav/actions)  | 6 months | False |
 | cisagov/ansible-role-client-cert-update |  No workflow |  |  |
 | cisagov/ansible-role-cloudwatch-agent | [![GitHub Build Status](https://github.com/cisagov/ansible-role-cloudwatch-agent/workflows/build/badge.svg)](https://github.com/cisagov/ansible-role-cloudwatch-agent/actions)  | 1 day | False |
-| cisagov/ansible-role-cobalt-strike | [![GitHub Build Status](https://github.com/cisagov/ansible-role-cobalt-strike/workflows/build/badge.svg)](https://github.com/cisagov/ansible-role-cobalt-strike/actions)  | 4 days | False |
+| cisagov/ansible-role-cobalt-strike | [![GitHub Build Status](https://github.com/cisagov/ansible-role-cobalt-strike/workflows/build/badge.svg)](https://github.com/cisagov/ansible-role-cobalt-strike/actions)  | 5 days | False |
 | cisagov/ansible-role-code-gov-update | [![GitHub Build Status](https://github.com/cisagov/ansible-role-code-gov-update/workflows/build/badge.svg)](https://github.com/cisagov/ansible-role-code-gov-update/actions)  | 1 day | False |
 | cisagov/ansible-role-cyhy-archive |  No workflow |  |  |
 | cisagov/ansible-role-cyhy-commander | [![GitHub Build Status](https://github.com/cisagov/ansible-role-cyhy-commander/workflows/build/badge.svg)](https://github.com/cisagov/ansible-role-cyhy-commander/actions)  | 4 days | False |
@@ -86,7 +86,6 @@
 | cisagov/bod-18-01-terraform |  No workflow |  |  |
 | cisagov/build-debian-buster-ami |  No workflow |  |  |
 | cisagov/cal-overlay |  No workflow |  |  |
-| cisagov/cert-read-role-tf-module | [![GitHub Build Status](https://github.com/cisagov/cert-read-role-tf-module/workflows/build/badge.svg)](https://github.com/cisagov/cert-read-role-tf-module/actions)  | 1 day | False |
 | cisagov/certboto-docker | [![GitHub Build Status](https://github.com/cisagov/certboto-docker/workflows/build/badge.svg)](https://github.com/cisagov/certboto-docker/actions)  | 1 day | False |
 | cisagov/check-cve-2019-19781 | [![GitHub Build Status](https://github.com/cisagov/check-cve-2019-19781/workflows/build/badge.svg)](https://github.com/cisagov/check-cve-2019-19781/actions)  | 1 day | False |
 | cisagov/check-your-pulse | [![GitHub Build Status](https://github.com/cisagov/check-your-pulse/workflows/build/badge.svg)](https://github.com/cisagov/check-your-pulse/actions)  | 2 months | True |
@@ -164,7 +163,7 @@
 | cisagov/github_org_name_change |  No workflow |  |  |
 | cisagov/gophish-docker | [![GitHub Build Status](https://github.com/cisagov/gophish-docker/workflows/build/badge.svg)](https://github.com/cisagov/gophish-docker/actions)  | 1 day | False |
 | cisagov/gophish-tools | [![GitHub Build Status](https://github.com/cisagov/gophish-tools/workflows/build/badge.svg)](https://github.com/cisagov/gophish-tools/actions)  | 1 day | False |
-| cisagov/guacamole-composition | [![GitHub Build Status](https://github.com/cisagov/guacamole-composition/workflows/build/badge.svg)](https://github.com/cisagov/guacamole-composition/actions)  | 1 day | False |
+| cisagov/guacamole-composition | [![GitHub Build Status](https://github.com/cisagov/guacamole-composition/workflows/build/badge.svg)](https://github.com/cisagov/guacamole-composition/actions)  | 2 days | False |
 | cisagov/guacamole-packer | [![GitHub Build Status](https://github.com/cisagov/guacamole-packer/workflows/build/badge.svg)](https://github.com/cisagov/guacamole-packer/actions)  | 1 day | False |
 | cisagov/handbook |  No workflow |  |  |
 | cisagov/inl-aws |  No workflow |  |  |
@@ -217,6 +216,5 @@
 | cisagov/trustymail |  No workflow |  |  |
 | cisagov/trustymail-lambda |  No workflow |  |  |
 | cisagov/trustymail_reporter |  No workflow |  |  |
-| cisagov/vpn-config-gen | [![GitHub Build Status](https://github.com/cisagov/vpn-config-gen/workflows/build/badge.svg)](https://github.com/cisagov/vpn-config-gen/actions)  | 5 months | False |
 | cisagov/vulnerability-age-data | [![GitHub Build Status](https://github.com/cisagov/vulnerability-age-data/workflows/build/badge.svg)](https://github.com/cisagov/vulnerability-age-data/actions)  | 3 days | False |
 | cisagov/vulnerable-instances |  No workflow |  |  |
