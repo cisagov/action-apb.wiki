@@ -1,7 +1,7 @@
 
 # APB Status
 
-## 2020-10-18T16:07:33.636919
+## 2020-10-18T17:05:11.514000
 
 ## `org:cisagov archived:false`
 
@@ -130,8 +130,6 @@
 | cisagov/cyhy-feeds | [![GitHub Build Status](https://github.com/cisagov/cyhy-feeds/workflows/build/badge.svg)](https://github.com/cisagov/cyhy-feeds/actions)  | 7 months | True |
 | cisagov/cyhy-mailer |  No workflow |  |  |
 | cisagov/cyhy-reports |  No workflow |  |  |
-| cisagov/cyhy-runner | [![GitHub Build Status](https://github.com/cisagov/cyhy-runner/workflows/build/badge.svg)](https://github.com/cisagov/cyhy-runner/actions)  | 1 week | False |
-| cisagov/cyhy-system | [![GitHub Build Status](https://github.com/cisagov/cyhy-system/workflows/build/badge.svg)](https://github.com/cisagov/cyhy-system/actions)  | 1 week | False |
 | cisagov/cyhy-web |  No workflow |  |  |
 | cisagov/cyhy_amis |  No workflow |  |  |
 | cisagov/development-guide | [![GitHub Build Status](https://github.com/cisagov/development-guide/workflows/build/badge.svg)](https://github.com/cisagov/development-guide/actions)  | 4 days | False |
