@@ -1,7 +1,7 @@
 
 # APB Status
 
-## 2020-10-24T18:05:45.553941
+## 2020-10-24T19:05:26.579942
 
 ## `org:cisagov archived:false`
 
@@ -76,7 +76,7 @@
 | cisagov/ansible-role-xfce-cool | [![GitHub Build Status](https://github.com/cisagov/ansible-role-xfce-cool/workflows/build/badge.svg)](https://github.com/cisagov/ansible-role-xfce-cool/actions)  | 6 months | False |
 | cisagov/ansible-role-xfs |  No workflow |  |  |
 | cisagov/assessment-data-export | [![GitHub Build Status](https://github.com/cisagov/assessment-data-export/workflows/build/badge.svg)](https://github.com/cisagov/assessment-data-export/actions)  | 1 day | False |
-| cisagov/assessment-data-import-lambda | [![GitHub Build Status](https://github.com/cisagov/assessment-data-import-lambda/workflows/build/badge.svg)](https://github.com/cisagov/assessment-data-import-lambda/actions)  | 20 hours | False |
+| cisagov/assessment-data-import-lambda | [![GitHub Build Status](https://github.com/cisagov/assessment-data-import-lambda/workflows/build/badge.svg)](https://github.com/cisagov/assessment-data-import-lambda/actions)  | 1 day | False |
 | cisagov/assessment-data-import-terraform | [![GitHub Build Status](https://github.com/cisagov/assessment-data-import-terraform/workflows/build/badge.svg)](https://github.com/cisagov/assessment-data-import-terraform/actions)  | 2 days | False |
 | cisagov/aws-profile-sync | [![GitHub Build Status](https://github.com/cisagov/aws-profile-sync/workflows/build/badge.svg)](https://github.com/cisagov/aws-profile-sync/actions)  | 1 day | False |
 | cisagov/aws_playground |  No workflow |  |  |
