@@ -1,7 +1,7 @@
 
 # APB Status
 
-## 2020-10-25T10:06:00.518586
+## 2020-10-25T11:05:27.604399
 
 ## `org:cisagov archived:false`
 
@@ -23,7 +23,6 @@
 | cisagov/ansible-role-amazon-ssm-agent | [![GitHub Build Status](https://github.com/cisagov/ansible-role-amazon-ssm-agent/workflows/build/badge.svg)](https://github.com/cisagov/ansible-role-amazon-ssm-agent/actions)  | 2 days | False |
 | cisagov/ansible-role-banner | [![GitHub Build Status](https://github.com/cisagov/ansible-role-banner/workflows/build/badge.svg)](https://github.com/cisagov/ansible-role-banner/actions)  | 3 days | False |
 | cisagov/ansible-role-bloodhound | [![GitHub Build Status](https://github.com/cisagov/ansible-role-bloodhound/workflows/build/badge.svg)](https://github.com/cisagov/ansible-role-bloodhound/actions)  | 2 days | False |
-| cisagov/ansible-role-chrony-aws | [![GitHub Build Status](https://github.com/cisagov/ansible-role-chrony-aws/workflows/build/badge.svg)](https://github.com/cisagov/ansible-role-chrony-aws/actions)  | 2 days | False |
 | cisagov/ansible-role-clamav | [![GitHub Build Status](https://github.com/cisagov/ansible-role-clamav/workflows/build/badge.svg)](https://github.com/cisagov/ansible-role-clamav/actions)  | 3 days | False |
 | cisagov/ansible-role-client-cert-update |  No workflow |  |  |
 | cisagov/ansible-role-cloudwatch-agent | [![GitHub Build Status](https://github.com/cisagov/ansible-role-cloudwatch-agent/workflows/build/badge.svg)](https://github.com/cisagov/ansible-role-cloudwatch-agent/actions)  | 3 days | False |
