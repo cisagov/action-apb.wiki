@@ -1,7 +1,7 @@
 
 # APB Status
 
-## 2020-10-25T13:05:05.516029
+## 2020-10-25T14:05:53.538393
 
 ## `org:cisagov archived:false`
 
@@ -43,7 +43,6 @@
 | cisagov/ansible-role-docker | [![GitHub Build Status](https://github.com/cisagov/ansible-role-docker/workflows/build/badge.svg)](https://github.com/cisagov/ansible-role-docker/actions)  | 3 days | False |
 | cisagov/ansible-role-domain-manager | [![GitHub Build Status](https://github.com/cisagov/ansible-role-domain-manager/workflows/build/badge.svg)](https://github.com/cisagov/ansible-role-domain-manager/actions)  | 2 days | False |
 | cisagov/ansible-role-freeipa-client | [![GitHub Build Status](https://github.com/cisagov/ansible-role-freeipa-client/workflows/build/badge.svg)](https://github.com/cisagov/ansible-role-freeipa-client/actions)  | 2 days | False |
-| cisagov/ansible-role-freeipa-server | [![GitHub Build Status](https://github.com/cisagov/ansible-role-freeipa-server/workflows/build/badge.svg)](https://github.com/cisagov/ansible-role-freeipa-server/actions)  | 2 days | False |
 | cisagov/ansible-role-guacamole | [![GitHub Build Status](https://github.com/cisagov/ansible-role-guacamole/workflows/build/badge.svg)](https://github.com/cisagov/ansible-role-guacamole/actions)  | 2 days | False |
 | cisagov/ansible-role-htop | [![GitHub Build Status](https://github.com/cisagov/ansible-role-htop/workflows/build/badge.svg)](https://github.com/cisagov/ansible-role-htop/actions)  | 2 days | False |
 | cisagov/ansible-role-httpd | [![GitHub Build Status](https://github.com/cisagov/ansible-role-httpd/workflows/build/badge.svg)](https://github.com/cisagov/ansible-role-httpd/actions)  | 2 days | False |
@@ -130,7 +129,6 @@
 | cisagov/cyhy-mailer |  No workflow |  |  |
 | cisagov/cyhy-reports |  No workflow |  |  |
 | cisagov/cyhy-runner | [![GitHub Build Status](https://github.com/cisagov/cyhy-runner/workflows/build/badge.svg)](https://github.com/cisagov/cyhy-runner/actions)  | 5 days | False |
-| cisagov/cyhy-system | [![GitHub Build Status](https://github.com/cisagov/cyhy-system/workflows/build/badge.svg)](https://github.com/cisagov/cyhy-system/actions)  | 3 days | False |
 | cisagov/cyhy-web |  No workflow |  |  |
 | cisagov/cyhy_amis |  No workflow |  |  |
 | cisagov/debian-packer | [![GitHub Build Status](https://github.com/cisagov/debian-packer/workflows/build/badge.svg)](https://github.com/cisagov/debian-packer/actions)  | 2 days | False |
