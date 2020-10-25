@@ -1,7 +1,7 @@
 
 # APB Status
 
-## 2020-10-25T04:06:27.592610
+## 2020-10-25T05:05:20.548082
 
 ## `org:cisagov archived:false`
 
@@ -12,6 +12,7 @@
 | cisagov/Excel2STIX |  No workflow |  |  |
 | cisagov/Malcolm |  No workflow |  |  |
 | cisagov/Sogu |  No workflow |  |  |
+| cisagov/action-apb | [![GitHub Build Status](https://github.com/cisagov/action-apb/workflows/build/badge.svg)](https://github.com/cisagov/action-apb/actions)  | 2 days | False |
 | cisagov/action-apb-dashboard | [![GitHub Build Status](https://github.com/cisagov/action-apb-dashboard/workflows/build/badge.svg)](https://github.com/cisagov/action-apb-dashboard/actions)  | 2 days | False |
 | cisagov/action-lineage | [![GitHub Build Status](https://github.com/cisagov/action-lineage/workflows/build/badge.svg)](https://github.com/cisagov/action-lineage/actions)  | 1 day | False |
 | cisagov/admiral | [![GitHub Build Status](https://github.com/cisagov/admiral/workflows/build/badge.svg)](https://github.com/cisagov/admiral/actions)  | 7 months | True |
@@ -40,7 +41,7 @@
 | cisagov/ansible-role-devops-user | [![GitHub Build Status](https://github.com/cisagov/ansible-role-devops-user/workflows/build/badge.svg)](https://github.com/cisagov/ansible-role-devops-user/actions)  | 1 day | False |
 | cisagov/ansible-role-disable-numa |  No workflow |  |  |
 | cisagov/ansible-role-docker | [![GitHub Build Status](https://github.com/cisagov/ansible-role-docker/workflows/build/badge.svg)](https://github.com/cisagov/ansible-role-docker/actions)  | 2 days | False |
-| cisagov/ansible-role-domain-manager | [![GitHub Build Status](https://github.com/cisagov/ansible-role-domain-manager/workflows/build/badge.svg)](https://github.com/cisagov/ansible-role-domain-manager/actions)  | 1 day | False |
+| cisagov/ansible-role-domain-manager | [![GitHub Build Status](https://github.com/cisagov/ansible-role-domain-manager/workflows/build/badge.svg)](https://github.com/cisagov/ansible-role-domain-manager/actions)  | 2 days | False |
 | cisagov/ansible-role-freeipa-client | [![GitHub Build Status](https://github.com/cisagov/ansible-role-freeipa-client/workflows/build/badge.svg)](https://github.com/cisagov/ansible-role-freeipa-client/actions)  | 1 day | False |
 | cisagov/ansible-role-freeipa-server | [![GitHub Build Status](https://github.com/cisagov/ansible-role-freeipa-server/workflows/build/badge.svg)](https://github.com/cisagov/ansible-role-freeipa-server/actions)  | 1 day | False |
 | cisagov/ansible-role-guacamole | [![GitHub Build Status](https://github.com/cisagov/ansible-role-guacamole/workflows/build/badge.svg)](https://github.com/cisagov/ansible-role-guacamole/actions)  | 2 days | False |
