@@ -1,7 +1,7 @@
 
 # APB Status
 
-## 2020-10-26T11:05:31.543086
+## 2020-10-26T12:07:12.544841
 
 ## `org:cisagov archived:false`
 
@@ -18,7 +18,7 @@
 | cisagov/admiral | [![GitHub Build Status](https://github.com/cisagov/admiral/workflows/build/badge.svg)](https://github.com/cisagov/admiral/actions)  | 7 months | True |
 | cisagov/ami-build-iam-user-tf-module | [![GitHub Build Status](https://github.com/cisagov/ami-build-iam-user-tf-module/workflows/build/badge.svg)](https://github.com/cisagov/ami-build-iam-user-tf-module/actions)  | 3 days | False |
 | cisagov/ami-launch-permission-tf-module | [![GitHub Build Status](https://github.com/cisagov/ami-launch-permission-tf-module/workflows/build/badge.svg)](https://github.com/cisagov/ami-launch-permission-tf-module/actions)  | 3 days | False |
-| cisagov/ansible-manage-user | [![GitHub Build Status](https://github.com/cisagov/ansible-manage-user/workflows/build/badge.svg)](https://github.com/cisagov/ansible-manage-user/actions)  | 5 days | False |
+| cisagov/ansible-manage-user | [![GitHub Build Status](https://github.com/cisagov/ansible-manage-user/workflows/build/badge.svg)](https://github.com/cisagov/ansible-manage-user/actions)  | 6 days | False |
 | cisagov/ansible-role-amazon-efs-utils | [![GitHub Build Status](https://github.com/cisagov/ansible-role-amazon-efs-utils/workflows/build/badge.svg)](https://github.com/cisagov/ansible-role-amazon-efs-utils/actions)  | 3 days | False |
 | cisagov/ansible-role-amazon-ssm-agent | [![GitHub Build Status](https://github.com/cisagov/ansible-role-amazon-ssm-agent/workflows/build/badge.svg)](https://github.com/cisagov/ansible-role-amazon-ssm-agent/actions)  | 3 days | False |
 | cisagov/ansible-role-banner | [![GitHub Build Status](https://github.com/cisagov/ansible-role-banner/workflows/build/badge.svg)](https://github.com/cisagov/ansible-role-banner/actions)  | 4 days | False |
