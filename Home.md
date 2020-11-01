@@ -1,7 +1,7 @@
 
 # APB Status
 
-## 2020-11-01T18:03:37.572426
+## 2020-11-01T19:03:22.609464
 
 ## `org:cisagov archived:false`
 
@@ -173,7 +173,7 @@
 | cisagov/kali-packer | [![GitHub Build Status](https://github.com/cisagov/kali-packer/workflows/build/badge.svg)](https://github.com/cisagov/kali-packer/actions)  | 2 days | False |
 | cisagov/lambda_functions |  No workflow |  |  |
 | cisagov/lcgit |  No workflow |  |  |
-| cisagov/manage-cyhy-ops | [![GitHub Build Status](https://github.com/cisagov/manage-cyhy-ops/workflows/build/badge.svg)](https://github.com/cisagov/manage-cyhy-ops/actions)  | 6 days | False |
+| cisagov/manage-cyhy-ops | [![GitHub Build Status](https://github.com/cisagov/manage-cyhy-ops/workflows/build/badge.svg)](https://github.com/cisagov/manage-cyhy-ops/actions)  | 1 week | False |
 | cisagov/molecule-iam-user-tf-module | [![GitHub Build Status](https://github.com/cisagov/molecule-iam-user-tf-module/workflows/build/badge.svg)](https://github.com/cisagov/molecule-iam-user-tf-module/actions)  | 1 week | False |
 | cisagov/mongo-db-from-config |  No workflow |  |  |
 | cisagov/ncats-data-dictionary |  No workflow |  |  |
