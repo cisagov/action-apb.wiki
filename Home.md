@@ -1,7 +1,7 @@
 
 # APB Status
 
-## 2020-11-07T20:03:36.513096
+## 2020-11-07T21:03:30.539410
 
 ## `org:cisagov archived:false`
 
@@ -31,7 +31,7 @@
 | cisagov/ansible-role-code-gov-update | [![GitHub Build Status](https://github.com/cisagov/ansible-role-code-gov-update/workflows/build/badge.svg)](https://github.com/cisagov/ansible-role-code-gov-update/actions)  | 2 weeks | False |
 | cisagov/ansible-role-cyhy-archive |  No workflow |  |  |
 | cisagov/ansible-role-cyhy-commander | [![GitHub Build Status](https://github.com/cisagov/ansible-role-cyhy-commander/workflows/build/badge.svg)](https://github.com/cisagov/ansible-role-cyhy-commander/actions)  | 5 days | False |
-| cisagov/ansible-role-cyhy-core | [![GitHub Build Status](https://github.com/cisagov/ansible-role-cyhy-core/workflows/build/badge.svg)](https://github.com/cisagov/ansible-role-cyhy-core/actions)  | 18 hours | False |
+| cisagov/ansible-role-cyhy-core | [![GitHub Build Status](https://github.com/cisagov/ansible-role-cyhy-core/workflows/build/badge.svg)](https://github.com/cisagov/ansible-role-cyhy-core/actions)  | 19 hours | False |
 | cisagov/ansible-role-cyhy-feeds |  No workflow |  |  |
 | cisagov/ansible-role-cyhy-logrotate |  No workflow |  |  |
 | cisagov/ansible-role-cyhy-mailer |  No workflow |  |  |
@@ -206,7 +206,7 @@
 | cisagov/skeleton-ansible-role | [![GitHub Build Status](https://github.com/cisagov/skeleton-ansible-role/workflows/build/badge.svg)](https://github.com/cisagov/skeleton-ansible-role/actions)  | 2 days | False |
 | cisagov/skeleton-ansible-role-with-test-user | [![GitHub Build Status](https://github.com/cisagov/skeleton-ansible-role-with-test-user/workflows/build/badge.svg)](https://github.com/cisagov/skeleton-ansible-role-with-test-user/actions)  | 2 days | False |
 | cisagov/skeleton-aws-lambda | [![GitHub Build Status](https://github.com/cisagov/skeleton-aws-lambda/workflows/build/badge.svg)](https://github.com/cisagov/skeleton-aws-lambda/actions)  | 2 weeks | False |
-| cisagov/skeleton-docker | [![GitHub Build Status](https://github.com/cisagov/skeleton-docker/workflows/build/badge.svg)](https://github.com/cisagov/skeleton-docker/actions)  | 10 hours | False |
+| cisagov/skeleton-docker | [![GitHub Build Status](https://github.com/cisagov/skeleton-docker/workflows/build/badge.svg)](https://github.com/cisagov/skeleton-docker/actions)  | 11 hours | False |
 | cisagov/skeleton-generic | [![GitHub Build Status](https://github.com/cisagov/skeleton-generic/workflows/build/badge.svg)](https://github.com/cisagov/skeleton-generic/actions)  | 4 days | False |
 | cisagov/skeleton-packer | [![GitHub Build Status](https://github.com/cisagov/skeleton-packer/workflows/build/badge.svg)](https://github.com/cisagov/skeleton-packer/actions)  | 2 days | False |
 | cisagov/skeleton-python-library | [![GitHub Build Status](https://github.com/cisagov/skeleton-python-library/workflows/build/badge.svg)](https://github.com/cisagov/skeleton-python-library/actions)  | 2 days | False |
