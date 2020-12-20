@@ -1,7 +1,7 @@
 
 # APB Status
 
-## 2020-12-20T01:42:52.605969
+## 2020-12-20T02:19:39.602680
 
 ## `org:cisagov archived:false`
 
@@ -99,7 +99,7 @@
 | cisagov/con-pca-web | [![GitHub Build Status](https://github.com/cisagov/con-pca-web/workflows/build/badge.svg)](https://github.com/cisagov/con-pca-web/actions)  | 5 months | True |
 | cisagov/cool-accounts | [![GitHub Build Status](https://github.com/cisagov/cool-accounts/workflows/build/badge.svg)](https://github.com/cisagov/cool-accounts/actions)  | 1 day | False |
 | cisagov/cool-accounts-pca | [![GitHub Build Status](https://github.com/cisagov/cool-accounts-pca/workflows/build/badge.svg)](https://github.com/cisagov/cool-accounts-pca/actions)  | 1 day | False |
-| cisagov/cool-assessment-terraform | [![GitHub Build Status](https://github.com/cisagov/cool-assessment-terraform/workflows/build/badge.svg)](https://github.com/cisagov/cool-assessment-terraform/actions)  | 1 day | False |
+| cisagov/cool-assessment-terraform | [![GitHub Build Status](https://github.com/cisagov/cool-assessment-terraform/workflows/build/badge.svg)](https://github.com/cisagov/cool-assessment-terraform/actions)  | 2 days | False |
 | cisagov/cool-assessment-tfvars |  No workflow |  |  |
 | cisagov/cool-aws-profiles |  No workflow |  |  |
 | cisagov/cool-dns-57.69.64.in-addr.arpa | [![GitHub Build Status](https://github.com/cisagov/cool-dns-57.69.64.in-addr.arpa/workflows/build/badge.svg)](https://github.com/cisagov/cool-dns-57.69.64.in-addr.arpa/actions)  | 10 months | True |
@@ -212,7 +212,7 @@
 | cisagov/skeleton-ansible-role | [![GitHub Build Status](https://github.com/cisagov/skeleton-ansible-role/workflows/build/badge.svg)](https://github.com/cisagov/skeleton-ansible-role/actions)  | 2 days | False |
 | cisagov/skeleton-ansible-role-with-test-user | [![GitHub Build Status](https://github.com/cisagov/skeleton-ansible-role-with-test-user/workflows/build/badge.svg)](https://github.com/cisagov/skeleton-ansible-role-with-test-user/actions)  | 5 days | False |
 | cisagov/skeleton-aws-lambda | [![GitHub Build Status](https://github.com/cisagov/skeleton-aws-lambda/workflows/build/badge.svg)](https://github.com/cisagov/skeleton-aws-lambda/actions)  | 2 weeks | False |
-| cisagov/skeleton-docker | [![GitHub Build Status](https://github.com/cisagov/skeleton-docker/workflows/build/badge.svg)](https://github.com/cisagov/skeleton-docker/actions)  | 15 hours | False |
+| cisagov/skeleton-docker | [![GitHub Build Status](https://github.com/cisagov/skeleton-docker/workflows/build/badge.svg)](https://github.com/cisagov/skeleton-docker/actions)  | 16 hours | False |
 | cisagov/skeleton-generic | [![GitHub Build Status](https://github.com/cisagov/skeleton-generic/workflows/build/badge.svg)](https://github.com/cisagov/skeleton-generic/actions)  | 2 days | False |
 | cisagov/skeleton-packer | [![GitHub Build Status](https://github.com/cisagov/skeleton-packer/workflows/build/badge.svg)](https://github.com/cisagov/skeleton-packer/actions)  | 2 days | False |
 | cisagov/skeleton-python-library | [![GitHub Build Status](https://github.com/cisagov/skeleton-python-library/workflows/build/badge.svg)](https://github.com/cisagov/skeleton-python-library/actions)  | 2 days | False |
