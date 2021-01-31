@@ -1,7 +1,7 @@
 
 # APB Status
 
-## 2021-01-31T01:49:43.635376
+## 2021-01-31T02:26:17.638335
 
 ## `org:cisagov archived:false`
 
@@ -164,7 +164,6 @@
 | cisagov/fargate-container-def-tf-module | [![GitHub Build Status](https://github.com/cisagov/fargate-container-def-tf-module/workflows/build/badge.svg)](https://github.com/cisagov/fargate-container-def-tf-module/actions)  | 2 months | True |
 | cisagov/fargate-service-tf-module | [![GitHub Build Status](https://github.com/cisagov/fargate-service-tf-module/workflows/build/badge.svg)](https://github.com/cisagov/fargate-service-tf-module/actions)  | 5 months | True |
 | cisagov/findcdn | [![GitHub Build Status](https://github.com/cisagov/findcdn/workflows/build/badge.svg)](https://github.com/cisagov/findcdn/actions)  | 3 days | False |
-| cisagov/findings-data-import-lambda | [![GitHub Build Status](https://github.com/cisagov/findings-data-import-lambda/workflows/build/badge.svg)](https://github.com/cisagov/findings-data-import-lambda/actions)  | 5 days | False |
 | cisagov/findings-data-import-terraform | [![GitHub Build Status](https://github.com/cisagov/findings-data-import-terraform/workflows/build/badge.svg)](https://github.com/cisagov/findings-data-import-terraform/actions)  | 4 days | False |
 | cisagov/findings-data-s3-users | [![GitHub Build Status](https://github.com/cisagov/findings-data-s3-users/workflows/build/badge.svg)](https://github.com/cisagov/findings-data-s3-users/actions)  | 4 days | False |
 | cisagov/flare-misp-service |  No workflow |  |  |
