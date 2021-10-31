@@ -1,7 +1,7 @@
 
 # APB Status
 
-## 2021-10-31T01:54:27.878429
+## 2021-10-31T02:25:22.634278
 
 ## `org:cisagov archived:false`
 
@@ -189,7 +189,7 @@
 | cisagov/dns_audit |  No workflow |  |  |
 | cisagov/docker-debian11-ansible | [![GitHub Build Status](https://github.com/cisagov/docker-debian11-ansible/workflows/build/badge.svg)](https://github.com/cisagov/docker-debian11-ansible/actions)  | 1 month | True |
 | cisagov/docker-debian12-ansible | [![GitHub Build Status](https://github.com/cisagov/docker-debian12-ansible/workflows/build/badge.svg)](https://github.com/cisagov/docker-debian12-ansible/actions)  | 1 week | False |
-| cisagov/docker-kali-ansible | [![GitHub Build Status](https://github.com/cisagov/docker-kali-ansible/workflows/build/badge.svg)](https://github.com/cisagov/docker-kali-ansible/actions)  | 1 week | False |
+| cisagov/docker-kali-ansible | [![GitHub Build Status](https://github.com/cisagov/docker-kali-ansible/workflows/build/badge.svg)](https://github.com/cisagov/docker-kali-ansible/actions)  | 18 minutes | False |
 | cisagov/docker-packer | [![GitHub Build Status](https://github.com/cisagov/docker-packer/workflows/build/badge.svg)](https://github.com/cisagov/docker-packer/actions)  | 4 days | False |
 | cisagov/domain-manager |  No workflow |  |  |
 | cisagov/domain-manager-api | [![GitHub Build Status](https://github.com/cisagov/domain-manager-api/workflows/build/badge.svg)](https://github.com/cisagov/domain-manager-api/actions)  | 16 hours | False |
