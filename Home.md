@@ -1,7 +1,7 @@
 
 # APB Status
 
-## 2021-11-14T01:53:20.642186
+## 2021-11-14T02:24:56.874098
 
 ## `org:cisagov archived:false`
 
@@ -24,7 +24,7 @@
 | cisagov/Sparrow |  No workflow |  |  |
 | cisagov/action-apb | [![GitHub Build Status](https://github.com/cisagov/action-apb/workflows/build/badge.svg)](https://github.com/cisagov/action-apb/actions)  | 2 weeks | False |
 | cisagov/action-apb-dashboard | [![GitHub Build Status](https://github.com/cisagov/action-apb-dashboard/workflows/build/badge.svg)](https://github.com/cisagov/action-apb-dashboard/actions)  | 2 weeks | False |
-| cisagov/action-lineage | [![GitHub Build Status](https://github.com/cisagov/action-lineage/workflows/build/badge.svg)](https://github.com/cisagov/action-lineage/actions)  | 5 days | False |
+| cisagov/action-lineage | [![GitHub Build Status](https://github.com/cisagov/action-lineage/workflows/build/badge.svg)](https://github.com/cisagov/action-lineage/actions)  | 6 days | False |
 | cisagov/admiral | [![GitHub Build Status](https://github.com/cisagov/admiral/workflows/build/badge.svg)](https://github.com/cisagov/admiral/actions)  | 2 years | True |
 | cisagov/ami-build-iam-user-tf-module | [![GitHub Build Status](https://github.com/cisagov/ami-build-iam-user-tf-module/workflows/build/badge.svg)](https://github.com/cisagov/ami-build-iam-user-tf-module/actions)  | 2 months | False |
 | cisagov/ami-launch-permission-tf-module | [![GitHub Build Status](https://github.com/cisagov/ami-launch-permission-tf-module/workflows/build/badge.svg)](https://github.com/cisagov/ami-launch-permission-tf-module/actions)  | 2 days | False |
@@ -191,7 +191,7 @@
 | cisagov/dns_audit |  No workflow |  |  |
 | cisagov/docker-debian11-ansible | [![GitHub Build Status](https://github.com/cisagov/docker-debian11-ansible/workflows/build/badge.svg)](https://github.com/cisagov/docker-debian11-ansible/actions)  | 2 months | True |
 | cisagov/docker-debian12-ansible | [![GitHub Build Status](https://github.com/cisagov/docker-debian12-ansible/workflows/build/badge.svg)](https://github.com/cisagov/docker-debian12-ansible/actions)  | 3 weeks | True |
-| cisagov/docker-kali-ansible | [![GitHub Build Status](https://github.com/cisagov/docker-kali-ansible/workflows/build/badge.svg)](https://github.com/cisagov/docker-kali-ansible/actions)  | 1 week | False |
+| cisagov/docker-kali-ansible | [![GitHub Build Status](https://github.com/cisagov/docker-kali-ansible/workflows/build/badge.svg)](https://github.com/cisagov/docker-kali-ansible/actions)  | 19 minutes | False |
 | cisagov/docker-packer | [![GitHub Build Status](https://github.com/cisagov/docker-packer/workflows/build/badge.svg)](https://github.com/cisagov/docker-packer/actions)  | 1 week | False |
 | cisagov/domain-manager |  No workflow |  |  |
 | cisagov/domain-manager-api | [![GitHub Build Status](https://github.com/cisagov/domain-manager-api/workflows/build/badge.svg)](https://github.com/cisagov/domain-manager-api/actions)  | 16 hours | False |
