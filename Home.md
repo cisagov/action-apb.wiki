@@ -1,7 +1,7 @@
 
 # APB Status
 
-## 2021-12-29T01:57:03.588222
+## 2021-12-29T02:32:03.591872
 
 ## `org:cisagov archived:false`
 
@@ -107,7 +107,7 @@
 | cisagov/aws-profile-sync | [![GitHub Build Status](https://github.com/cisagov/aws-profile-sync/workflows/build/badge.svg)](https://github.com/cisagov/aws-profile-sync/actions)  | 1 day | False |
 | cisagov/aws_playground |  No workflow |  |  |
 | cisagov/awssh | [![GitHub Build Status](https://github.com/cisagov/awssh/workflows/build/badge.svg)](https://github.com/cisagov/awssh/actions)  | 1 week | False |
-| cisagov/bad-practices | [![GitHub Build Status](https://github.com/cisagov/bad-practices/workflows/build/badge.svg)](https://github.com/cisagov/bad-practices/actions)  | 1 week | False |
+| cisagov/bad-practices | [![GitHub Build Status](https://github.com/cisagov/bad-practices/workflows/build/badge.svg)](https://github.com/cisagov/bad-practices/actions)  | 1 week | True |
 | cisagov/bod-18-01-celery |  No workflow |  |  |
 | cisagov/bod-18-01-cloudwatch-users |  No workflow |  |  |
 | cisagov/bod-18-01-terraform |  No workflow |  |  |
@@ -206,7 +206,7 @@
 | cisagov/elastic-ips-terraform |  No workflow |  |  |
 | cisagov/fargate-browserless-tf-module | [![GitHub Build Status](https://github.com/cisagov/fargate-browserless-tf-module/workflows/build/badge.svg)](https://github.com/cisagov/fargate-browserless-tf-module/actions)  | 1 year | False |
 | cisagov/fargate-container-def-tf-module | [![GitHub Build Status](https://github.com/cisagov/fargate-container-def-tf-module/workflows/build/badge.svg)](https://github.com/cisagov/fargate-container-def-tf-module/actions)  | 10 months | True |
-| cisagov/fargate-service-tf-module | [![GitHub Build Status](https://github.com/cisagov/fargate-service-tf-module/workflows/build/badge.svg)](https://github.com/cisagov/fargate-service-tf-module/actions)  | 1 year | True |
+| cisagov/fargate-service-tf-module | [![GitHub Build Status](https://github.com/cisagov/fargate-service-tf-module/workflows/build/badge.svg)](https://github.com/cisagov/fargate-service-tf-module/actions)  | 1 year | False |
 | cisagov/findcdn | [![GitHub Build Status](https://github.com/cisagov/findcdn/workflows/build/badge.svg)](https://github.com/cisagov/findcdn/actions)  | 3 days | False |
 | cisagov/findings-data-import-lambda | [![GitHub Build Status](https://github.com/cisagov/findings-data-import-lambda/workflows/build/badge.svg)](https://github.com/cisagov/findings-data-import-lambda/actions)  | 5 days | False |
 | cisagov/findings-data-import-terraform | [![GitHub Build Status](https://github.com/cisagov/findings-data-import-terraform/workflows/build/badge.svg)](https://github.com/cisagov/findings-data-import-terraform/actions)  | 5 days | False |
@@ -226,7 +226,7 @@
 | cisagov/guacamole-composition | [![GitHub Build Status](https://github.com/cisagov/guacamole-composition/workflows/build/badge.svg)](https://github.com/cisagov/guacamole-composition/actions)  | 5 days | False |
 | cisagov/guacamole-packer | [![GitHub Build Status](https://github.com/cisagov/guacamole-packer/workflows/build/badge.svg)](https://github.com/cisagov/guacamole-packer/actions)  | 4 days | False |
 | cisagov/guacscanner | [![GitHub Build Status](https://github.com/cisagov/guacscanner/workflows/build/badge.svg)](https://github.com/cisagov/guacscanner/actions)  | 1 day | False |
-| cisagov/guacscanner-docker | [![GitHub Build Status](https://github.com/cisagov/guacscanner-docker/workflows/build/badge.svg)](https://github.com/cisagov/guacscanner-docker/actions)  | 11 hours | False |
+| cisagov/guacscanner-docker | [![GitHub Build Status](https://github.com/cisagov/guacscanner-docker/workflows/build/badge.svg)](https://github.com/cisagov/guacscanner-docker/actions)  | 12 hours | False |
 | cisagov/hash-http-content | [![GitHub Build Status](https://github.com/cisagov/hash-http-content/workflows/build/badge.svg)](https://github.com/cisagov/hash-http-content/actions)  | 3 days | False |
 | cisagov/icsnpp-bacnet |  No workflow |  |  |
 | cisagov/icsnpp-bsap |  No workflow |  |  |
@@ -242,8 +242,8 @@
 | cisagov/kali-packer | [![GitHub Build Status](https://github.com/cisagov/kali-packer/workflows/build/badge.svg)](https://github.com/cisagov/kali-packer/actions)  | 1 day | False |
 | cisagov/lambda_functions |  No workflow |  |  |
 | cisagov/lcgit |  No workflow |  |  |
-| cisagov/log4j-affected-db | [![GitHub Build Status](https://github.com/cisagov/log4j-affected-db/workflows/build/badge.svg)](https://github.com/cisagov/log4j-affected-db/actions)  | 4 hours | False |
-| cisagov/log4j-md-yml | [![GitHub Build Status](https://github.com/cisagov/log4j-md-yml/workflows/build/badge.svg)](https://github.com/cisagov/log4j-md-yml/actions)  | 5 hours | False |
+| cisagov/log4j-affected-db | [![GitHub Build Status](https://github.com/cisagov/log4j-affected-db/workflows/build/badge.svg)](https://github.com/cisagov/log4j-affected-db/actions)  | 5 hours | False |
+| cisagov/log4j-md-yml | [![GitHub Build Status](https://github.com/cisagov/log4j-md-yml/workflows/build/badge.svg)](https://github.com/cisagov/log4j-md-yml/actions)  | 6 hours | False |
 | cisagov/log4j-scanner |  No workflow |  |  |
 | cisagov/manage-cyhy-ops | [![GitHub Build Status](https://github.com/cisagov/manage-cyhy-ops/workflows/build/badge.svg)](https://github.com/cisagov/manage-cyhy-ops/actions)  | 2 months | False |
 | cisagov/molecule-iam-user-tf-module | [![GitHub Build Status](https://github.com/cisagov/molecule-iam-user-tf-module/workflows/build/badge.svg)](https://github.com/cisagov/molecule-iam-user-tf-module/actions)  | 5 days | False |
@@ -263,7 +263,7 @@
 | cisagov/pca-reports |  No workflow |  |  |
 | cisagov/pca-runbooks |  No workflow |  |  |
 | cisagov/pca-vm-import |  No workflow |  |  |
-| cisagov/pe-reports | [![GitHub Build Status](https://github.com/cisagov/pe-reports/workflows/build/badge.svg)](https://github.com/cisagov/pe-reports/actions)  | 3 hours | False |
+| cisagov/pe-reports | [![GitHub Build Status](https://github.com/cisagov/pe-reports/workflows/build/badge.svg)](https://github.com/cisagov/pe-reports/actions)  | 4 hours | False |
 | cisagov/pe-reports-docker | [![GitHub Build Status](https://github.com/cisagov/pe-reports-docker/workflows/build/badge.svg)](https://github.com/cisagov/pe-reports-docker/actions)  | 2 weeks | True |
 | cisagov/pentest-findings |  No workflow |  |  |
 | cisagov/performance-parser |  No workflow |  |  |
