@@ -1,7 +1,7 @@
 
 # APB Status
 
-## 2022-01-30T01:57:00.651830
+## 2022-01-30T02:28:46.726489
 
 ## `org:cisagov archived:false`
 
@@ -191,9 +191,9 @@
 | cisagov/dmarc-import-lambda |  No workflow |  |  |
 | cisagov/dmarc-import-tf-module | [![GitHub Build Status](https://github.com/cisagov/dmarc-import-tf-module/workflows/build/badge.svg)](https://github.com/cisagov/dmarc-import-tf-module/actions)  | 3 days | False |
 | cisagov/dns_audit |  No workflow |  |  |
-| cisagov/docker-debian11-ansible | [![GitHub Build Status](https://github.com/cisagov/docker-debian11-ansible/workflows/build/badge.svg)](https://github.com/cisagov/docker-debian11-ansible/actions)  | 1 week | False |
-| cisagov/docker-debian12-ansible | [![GitHub Build Status](https://github.com/cisagov/docker-debian12-ansible/workflows/build/badge.svg)](https://github.com/cisagov/docker-debian12-ansible/actions)  | 1 week | False |
-| cisagov/docker-kali-ansible | [![GitHub Build Status](https://github.com/cisagov/docker-kali-ansible/workflows/build/badge.svg)](https://github.com/cisagov/docker-kali-ansible/actions)  | 1 week | False |
+| cisagov/docker-debian11-ansible | [![GitHub Build Status](https://github.com/cisagov/docker-debian11-ansible/workflows/build/badge.svg)](https://github.com/cisagov/docker-debian11-ansible/actions)  | 27 minutes | False |
+| cisagov/docker-debian12-ansible | [![GitHub Build Status](https://github.com/cisagov/docker-debian12-ansible/workflows/build/badge.svg)](https://github.com/cisagov/docker-debian12-ansible/actions)  | 26 minutes | False |
+| cisagov/docker-kali-ansible | [![GitHub Build Status](https://github.com/cisagov/docker-kali-ansible/workflows/build/badge.svg)](https://github.com/cisagov/docker-kali-ansible/actions)  | 25 minutes | False |
 | cisagov/docker-packer | [![GitHub Build Status](https://github.com/cisagov/docker-packer/workflows/build/badge.svg)](https://github.com/cisagov/docker-packer/actions)  | 2 weeks | False |
 | cisagov/domain-manager |  No workflow |  |  |
 | cisagov/domain-manager-api | [![GitHub Build Status](https://github.com/cisagov/domain-manager-api/workflows/build/badge.svg)](https://github.com/cisagov/domain-manager-api/actions)  | 16 hours | False |
