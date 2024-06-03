@@ -1,7 +1,7 @@
 
 # APB Status
 
-## 2024-06-03T18:14:35.530310
+## 2024-06-03T18:18:53.727343
 
 ## `org:cisagov archived:false`
 
@@ -28,7 +28,7 @@
 | cisagov/ScubaGear |  No workflow |  |  |
 | cisagov/ScubaGoggles |  No workflow |  |  |
 | cisagov/Sogu |  No workflow |  |  |
-| cisagov/XFD | [![GitHub Build Status](https://github.com/cisagov/XFD/workflows/build/badge.svg)](https://github.com/cisagov/XFD/actions)  | 8 minutes | False |
+| cisagov/XFD | [![GitHub Build Status](https://github.com/cisagov/XFD/workflows/build/badge.svg)](https://github.com/cisagov/XFD/actions)  | 12 minutes | False |
 | cisagov/abide-terraform | [![GitHub Build Status](https://github.com/cisagov/abide-terraform/workflows/build/badge.svg)](https://github.com/cisagov/abide-terraform/actions)  | 8 months | True |
 | cisagov/action-apb | [![GitHub Build Status](https://github.com/cisagov/action-apb/workflows/build/badge.svg)](https://github.com/cisagov/action-apb/actions)  | 5 days | False |
 | cisagov/action-apb-dashboard | [![GitHub Build Status](https://github.com/cisagov/action-apb-dashboard/workflows/build/badge.svg)](https://github.com/cisagov/action-apb-dashboard/actions)  | 4 days | False |
@@ -335,13 +335,13 @@
 | cisagov/user-group-mod-alert-tf-module | [![GitHub Build Status](https://github.com/cisagov/user-group-mod-alert-tf-module/workflows/build/badge.svg)](https://github.com/cisagov/user-group-mod-alert-tf-module/actions)  | 1 week | False |
 | cisagov/vdp-in-fceb |  No workflow |  |  |
 | cisagov/vdp-reporting-docker | [![GitHub Build Status](https://github.com/cisagov/vdp-reporting-docker/workflows/build/badge.svg)](https://github.com/cisagov/vdp-reporting-docker/actions)  | 5 days | False |
-| cisagov/vdp-scanner-docker | [![GitHub Build Status](https://github.com/cisagov/vdp-scanner-docker/workflows/build/badge.svg)](https://github.com/cisagov/vdp-scanner-docker/actions)  | 3 hours | False |
+| cisagov/vdp-scanner-docker | [![GitHub Build Status](https://github.com/cisagov/vdp-scanner-docker/workflows/build/badge.svg)](https://github.com/cisagov/vdp-scanner-docker/actions)  | 4 hours | False |
 | cisagov/vdp-scanner-lambda |  No workflow |  |  |
 | cisagov/vpn-config-gen | [![GitHub Build Status](https://github.com/cisagov/vpn-config-gen/workflows/build/badge.svg)](https://github.com/cisagov/vpn-config-gen/actions)  | 4 days | False |
 | cisagov/vulnerabilities |  No workflow |  |  |
 | cisagov/vulnerability-age-data | [![GitHub Build Status](https://github.com/cisagov/vulnerability-age-data/workflows/build/badge.svg)](https://github.com/cisagov/vulnerability-age-data/actions)  | 5 days | False |
 | cisagov/vulnerable-instances |  No workflow |  |  |
 | cisagov/vulnrichment |  No workflow |  |  |
-| cisagov/windows-commando-vm-packer | [![GitHub Build Status](https://github.com/cisagov/windows-commando-vm-packer/workflows/build/badge.svg)](https://github.com/cisagov/windows-commando-vm-packer/actions)  | 6 days | False |
+| cisagov/windows-commando-vm-packer | [![GitHub Build Status](https://github.com/cisagov/windows-commando-vm-packer/workflows/build/badge.svg)](https://github.com/cisagov/windows-commando-vm-packer/actions)  | 1 week | False |
 | cisagov/windows-server-packer | [![GitHub Build Status](https://github.com/cisagov/windows-server-packer/workflows/build/badge.svg)](https://github.com/cisagov/windows-server-packer/actions)  | 1 week | False |
 | cisagov/windows-vm2ami-prep | [![GitHub Build Status](https://github.com/cisagov/windows-vm2ami-prep/workflows/build/badge.svg)](https://github.com/cisagov/windows-vm2ami-prep/actions)  | 5 days | False |
