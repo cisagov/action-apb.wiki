@@ -1,7 +1,7 @@
 
 # APB Status
 
-## 2024-11-27T00:58:05.827339
+## 2024-11-27T01:00:26.568437
 
 ## `org:cisagov archived:false`
 
@@ -110,7 +110,7 @@
 | cisagov/ansible-role-user-with-ssh-access | [![GitHub Build Status](https://github.com/cisagov/ansible-role-user-with-ssh-access/workflows/build/badge.svg)](https://github.com/cisagov/ansible-role-user-with-ssh-access/actions)  | 4 days | False |
 | cisagov/ansible-role-vdp-scanner | [![GitHub Build Status](https://github.com/cisagov/ansible-role-vdp-scanner/workflows/build/badge.svg)](https://github.com/cisagov/ansible-role-vdp-scanner/actions)  | 4 days | False |
 | cisagov/ansible-role-vnc-server | [![GitHub Build Status](https://github.com/cisagov/ansible-role-vnc-server/workflows/build/badge.svg)](https://github.com/cisagov/ansible-role-vnc-server/actions)  | 4 days | False |
-| cisagov/ansible-role-xfce | [![GitHub Build Status](https://github.com/cisagov/ansible-role-xfce/workflows/build/badge.svg)](https://github.com/cisagov/ansible-role-xfce/actions)  | 6 hours | False |
+| cisagov/ansible-role-xfce | [![GitHub Build Status](https://github.com/cisagov/ansible-role-xfce/workflows/build/badge.svg)](https://github.com/cisagov/ansible-role-xfce/actions)  | 7 hours | False |
 | cisagov/ansible-role-xfce-cool | [![GitHub Build Status](https://github.com/cisagov/ansible-role-xfce-cool/workflows/build/badge.svg)](https://github.com/cisagov/ansible-role-xfce-cool/actions)  | 4 days | False |
 | cisagov/ansible-role-xfs | [![GitHub Build Status](https://github.com/cisagov/ansible-role-xfs/workflows/build/badge.svg)](https://github.com/cisagov/ansible-role-xfs/actions)  | 10 hours | False |
 | cisagov/assessment-data-import-terraform | [![GitHub Build Status](https://github.com/cisagov/assessment-data-import-terraform/workflows/build/badge.svg)](https://github.com/cisagov/assessment-data-import-terraform/actions)  | 1 week | False |
