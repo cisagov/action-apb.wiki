@@ -1,7 +1,7 @@
 
 # APB Status
 
-## 2024-11-29T21:42:26.792415
+## 2024-11-29T21:45:27.858798
 
 ## `org:cisagov archived:false`
 
@@ -191,7 +191,7 @@
 | cisagov/cyhy-db | [![GitHub Build Status](https://github.com/cisagov/cyhy-db/workflows/build/badge.svg)](https://github.com/cisagov/cyhy-db/actions)  | 4 days | False |
 | cisagov/cyhy-feeds | [![GitHub Build Status](https://github.com/cisagov/cyhy-feeds/workflows/build/badge.svg)](https://github.com/cisagov/cyhy-feeds/actions)  | 1 week | False |
 | cisagov/cyhy-kevsync | [![GitHub Build Status](https://github.com/cisagov/cyhy-kevsync/workflows/build/badge.svg)](https://github.com/cisagov/cyhy-kevsync/actions)  | 4 days | False |
-| cisagov/cyhy-kevsync-lambda | [![GitHub Build Status](https://github.com/cisagov/cyhy-kevsync-lambda/workflows/build/badge.svg)](https://github.com/cisagov/cyhy-kevsync-lambda/actions)  | 7 minutes | False |
+| cisagov/cyhy-kevsync-lambda | [![GitHub Build Status](https://github.com/cisagov/cyhy-kevsync-lambda/workflows/build/badge.svg)](https://github.com/cisagov/cyhy-kevsync-lambda/actions)  | 10 minutes | False |
 | cisagov/cyhy-lambda-bucket-terraform | [![GitHub Build Status](https://github.com/cisagov/cyhy-lambda-bucket-terraform/workflows/build/badge.svg)](https://github.com/cisagov/cyhy-lambda-bucket-terraform/actions)  | 2 days | False |
 | cisagov/cyhy-logging | [![GitHub Build Status](https://github.com/cisagov/cyhy-logging/workflows/build/badge.svg)](https://github.com/cisagov/cyhy-logging/actions)  | 4 days | False |
 | cisagov/cyhy-mailer |  No workflow |  |  |
@@ -203,7 +203,7 @@
 | cisagov/cyhy-tf-root | [![GitHub Build Status](https://github.com/cisagov/cyhy-tf-root/workflows/build/badge.svg)](https://github.com/cisagov/cyhy-tf-root/actions)  | 4 days | False |
 | cisagov/cyhy-tfvars |  No workflow |  |  |
 | cisagov/cyhy-users-non-admin | [![GitHub Build Status](https://github.com/cisagov/cyhy-users-non-admin/workflows/build/badge.svg)](https://github.com/cisagov/cyhy-users-non-admin/actions)  | 2 days | False |
-| cisagov/cyhy_amis | [![GitHub Build Status](https://github.com/cisagov/cyhy_amis/workflows/build/badge.svg)](https://github.com/cisagov/cyhy_amis/actions)  | 10 minutes | False |
+| cisagov/cyhy_amis | [![GitHub Build Status](https://github.com/cisagov/cyhy_amis/workflows/build/badge.svg)](https://github.com/cisagov/cyhy_amis/actions)  | 13 minutes | False |
 | cisagov/debian-packer | [![GitHub Build Status](https://github.com/cisagov/debian-packer/workflows/build/badge.svg)](https://github.com/cisagov/debian-packer/actions)  | 1 week | False |
 | cisagov/decider |  No workflow |  |  |
 | cisagov/development-guide | [![GitHub Build Status](https://github.com/cisagov/development-guide/workflows/build/badge.svg)](https://github.com/cisagov/development-guide/actions)  | 2 days | False |
