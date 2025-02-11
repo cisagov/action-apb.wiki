@@ -1,7 +1,7 @@
 
 # APB Status
 
-## 2025-02-11T03:13:19.444649
+## 2025-02-11T03:14:26.803696
 
 ## `org:cisagov archived:false`
 
@@ -27,7 +27,7 @@
 | cisagov/ScubaGear |  No workflow |  |  |
 | cisagov/ScubaGoggles |  No workflow |  |  |
 | cisagov/Sogu |  No workflow |  |  |
-| cisagov/XFD | [![GitHub Build Status](https://github.com/cisagov/XFD/workflows/build/badge.svg)](https://github.com/cisagov/XFD/actions)  | 5 hours | False |
+| cisagov/XFD | [![GitHub Build Status](https://github.com/cisagov/XFD/workflows/build/badge.svg)](https://github.com/cisagov/XFD/actions)  | 6 hours | False |
 | cisagov/abide-terraform |  No workflow |  |  |
 | cisagov/action-apb | [![GitHub Build Status](https://github.com/cisagov/action-apb/workflows/build/badge.svg)](https://github.com/cisagov/action-apb/actions)  | 9 hours | False |
 | cisagov/action-apb-dashboard | [![GitHub Build Status](https://github.com/cisagov/action-apb-dashboard/workflows/build/badge.svg)](https://github.com/cisagov/action-apb-dashboard/actions)  | 3 days | False |
