@@ -1,7 +1,7 @@
 
 # APB Status
 
-## 2025-06-01T03:36:40.050868
+## 2025-06-01T04:18:34.348656
 
 ## `org:cisagov archived:false`
 
@@ -80,7 +80,7 @@
 | cisagov/ansible-role-logrotate | [![GitHub Build Status](https://github.com/cisagov/ansible-role-logrotate/workflows/build/badge.svg)](https://github.com/cisagov/ansible-role-logrotate/actions)  | 2 days | False |
 | cisagov/ansible-role-manage-thp | [![GitHub Build Status](https://github.com/cisagov/ansible-role-manage-thp/workflows/build/badge.svg)](https://github.com/cisagov/ansible-role-manage-thp/actions)  | 2 days | False |
 | cisagov/ansible-role-metasploit | [![GitHub Build Status](https://github.com/cisagov/ansible-role-metasploit/workflows/build/badge.svg)](https://github.com/cisagov/ansible-role-metasploit/actions)  | 1 day | False |
-| cisagov/ansible-role-mongo | [![GitHub Build Status](https://github.com/cisagov/ansible-role-mongo/workflows/build/badge.svg)](https://github.com/cisagov/ansible-role-mongo/actions)  | 2 days | False |
+| cisagov/ansible-role-mongo | [![GitHub Build Status](https://github.com/cisagov/ansible-role-mongo/workflows/build/badge.svg)](https://github.com/cisagov/ansible-role-mongo/actions)  | 3 days | False |
 | cisagov/ansible-role-mongo-logrotate | [![GitHub Build Status](https://github.com/cisagov/ansible-role-mongo-logrotate/workflows/build/badge.svg)](https://github.com/cisagov/ansible-role-mongo-logrotate/actions)  | 4 days | False |
 | cisagov/ansible-role-more-ephemeral-ports | [![GitHub Build Status](https://github.com/cisagov/ansible-role-more-ephemeral-ports/workflows/build/badge.svg)](https://github.com/cisagov/ansible-role-more-ephemeral-ports/actions)  | 2 days | False |
 | cisagov/ansible-role-ncats-webd | [![GitHub Build Status](https://github.com/cisagov/ansible-role-ncats-webd/workflows/build/badge.svg)](https://github.com/cisagov/ansible-role-ncats-webd/actions)  | 3 days | False |
@@ -196,7 +196,7 @@
 | cisagov/cyhy-tf-root | [![GitHub Build Status](https://github.com/cisagov/cyhy-tf-root/workflows/build/badge.svg)](https://github.com/cisagov/cyhy-tf-root/actions)  | 1 week | False |
 | cisagov/cyhy-tfvars |  No workflow |  |  |
 | cisagov/cyhy-users-non-admin | [![GitHub Build Status](https://github.com/cisagov/cyhy-users-non-admin/workflows/build/badge.svg)](https://github.com/cisagov/cyhy-users-non-admin/actions)  | 5 days | False |
-| cisagov/cyhy_amis | [![GitHub Build Status](https://github.com/cisagov/cyhy_amis/workflows/build/badge.svg)](https://github.com/cisagov/cyhy_amis/actions)  | 2 days | False |
+| cisagov/cyhy_amis | [![GitHub Build Status](https://github.com/cisagov/cyhy_amis/workflows/build/badge.svg)](https://github.com/cisagov/cyhy_amis/actions)  | 3 days | False |
 | cisagov/debian-packer | [![GitHub Build Status](https://github.com/cisagov/debian-packer/workflows/build/badge.svg)](https://github.com/cisagov/debian-packer/actions)  | 2 days | False |
 | cisagov/decider |  No workflow |  |  |
 | cisagov/dependabot-automerge-test | [![GitHub Build Status](https://github.com/cisagov/dependabot-automerge-test/workflows/build/badge.svg)](https://github.com/cisagov/dependabot-automerge-test/actions)  | 4 days | False |
@@ -207,8 +207,8 @@
 | cisagov/dmarc-import |  No workflow |  |  |
 | cisagov/dmarc-import-lambda |  No workflow |  |  |
 | cisagov/dmarc-import-tf-module | [![GitHub Build Status](https://github.com/cisagov/dmarc-import-tf-module/workflows/build/badge.svg)](https://github.com/cisagov/dmarc-import-tf-module/actions)  | 5 days | False |
-| cisagov/docker-debian13-ansible | [![GitHub Build Status](https://github.com/cisagov/docker-debian13-ansible/workflows/build/badge.svg)](https://github.com/cisagov/docker-debian13-ansible/actions)  | 2 hours | False |
-| cisagov/docker-kali-ansible | [![GitHub Build Status](https://github.com/cisagov/docker-kali-ansible/workflows/build/badge.svg)](https://github.com/cisagov/docker-kali-ansible/actions)  | 2 hours | False |
+| cisagov/docker-debian13-ansible | [![GitHub Build Status](https://github.com/cisagov/docker-debian13-ansible/workflows/build/badge.svg)](https://github.com/cisagov/docker-debian13-ansible/actions)  | 3 hours | False |
+| cisagov/docker-kali-ansible | [![GitHub Build Status](https://github.com/cisagov/docker-kali-ansible/workflows/build/badge.svg)](https://github.com/cisagov/docker-kali-ansible/actions)  | 3 hours | False |
 | cisagov/docker-packer | [![GitHub Build Status](https://github.com/cisagov/docker-packer/workflows/build/badge.svg)](https://github.com/cisagov/docker-packer/actions)  | 2 days | False |
 | cisagov/dotgov-data |  No workflow |  |  |
 | cisagov/egress-assess-packer | [![GitHub Build Status](https://github.com/cisagov/egress-assess-packer/workflows/build/badge.svg)](https://github.com/cisagov/egress-assess-packer/actions)  | 2 days | False |
@@ -332,7 +332,7 @@
 | cisagov/tpt-reports | [![GitHub Build Status](https://github.com/cisagov/tpt-reports/workflows/build/badge.svg)](https://github.com/cisagov/tpt-reports/actions)  | 4 days | False |
 | cisagov/trustymail | [![GitHub Build Status](https://github.com/cisagov/trustymail/workflows/build/badge.svg)](https://github.com/cisagov/trustymail/actions)  | 1 day | False |
 | cisagov/trustymail-lambda |  No workflow |  |  |
-| cisagov/trustymail_reporter | [![GitHub Build Status](https://github.com/cisagov/trustymail_reporter/workflows/build/badge.svg)](https://github.com/cisagov/trustymail_reporter/actions)  | 17 hours | False |
+| cisagov/trustymail_reporter | [![GitHub Build Status](https://github.com/cisagov/trustymail_reporter/workflows/build/badge.svg)](https://github.com/cisagov/trustymail_reporter/actions)  | 18 hours | False |
 | cisagov/ubuntu-server-packer | [![GitHub Build Status](https://github.com/cisagov/ubuntu-server-packer/workflows/build/badge.svg)](https://github.com/cisagov/ubuntu-server-packer/actions)  | 2 days | False |
 | cisagov/ultimate-showdown |  No workflow |  |  |
 | cisagov/unite-framework |  No workflow |  |  |
