@@ -1,7 +1,7 @@
 
 # APB Status
 
-## 2025-08-30T02:46:54.783273
+## 2025-08-30T03:18:56.163127
 
 ## `org:cisagov archived:false`
 
@@ -29,16 +29,16 @@
 | cisagov/ScubaGear |  No workflow |  |  |
 | cisagov/ScubaGoggles |  No workflow |  |  |
 | cisagov/Sogu |  No workflow |  |  |
-| cisagov/XFD | [![GitHub Build Status](https://github.com/cisagov/XFD/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/XFD/actions)  | 7 hours | False |
+| cisagov/XFD | [![GitHub Build Status](https://github.com/cisagov/XFD/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/XFD/actions)  | 8 hours | False |
 | cisagov/action-apb | [![GitHub Build Status](https://github.com/cisagov/action-apb/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/action-apb/actions)  | 1 day | False |
 | cisagov/action-apb-dashboard | [![GitHub Build Status](https://github.com/cisagov/action-apb-dashboard/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/action-apb-dashboard/actions)  | 3 days | False |
-| cisagov/action-disable-apparmor | [![GitHub Build Status](https://github.com/cisagov/action-disable-apparmor/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/action-disable-apparmor/actions)  | 1 week | True |
-| cisagov/action-job-preamble | [![GitHub Build Status](https://github.com/cisagov/action-job-preamble/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/action-job-preamble/actions)  | 1 week | False |
+| cisagov/action-disable-apparmor | [![GitHub Build Status](https://github.com/cisagov/action-disable-apparmor/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/action-disable-apparmor/actions)  | 27 minutes | False |
+| cisagov/action-job-preamble | [![GitHub Build Status](https://github.com/cisagov/action-job-preamble/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/action-job-preamble/actions)  | 1 week | True |
 | cisagov/action-lineage | [![GitHub Build Status](https://github.com/cisagov/action-lineage/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/action-lineage/actions)  | 3 days | False |
 | cisagov/admiral | [![GitHub Build Status](https://github.com/cisagov/admiral/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/admiral/actions)  | 4 days | False |
 | cisagov/admiral-docker | [![GitHub Build Status](https://github.com/cisagov/admiral-docker/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/admiral-docker/actions)  | 17 hours | False |
 | cisagov/ami-build-iam-user-tf-module | [![GitHub Build Status](https://github.com/cisagov/ami-build-iam-user-tf-module/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/ami-build-iam-user-tf-module/actions)  | 2 days | False |
-| cisagov/ami-launch-permission-tf-module | [![GitHub Build Status](https://github.com/cisagov/ami-launch-permission-tf-module/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/ami-launch-permission-tf-module/actions)  | 1 day | False |
+| cisagov/ami-launch-permission-tf-module | [![GitHub Build Status](https://github.com/cisagov/ami-launch-permission-tf-module/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/ami-launch-permission-tf-module/actions)  | 2 days | False |
 | cisagov/ansible-manage-user | [![GitHub Build Status](https://github.com/cisagov/ansible-manage-user/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/ansible-manage-user/actions)  | 2 days | False |
 | cisagov/ansible-role-admiral | [![GitHub Build Status](https://github.com/cisagov/ansible-role-admiral/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/ansible-role-admiral/actions)  | 3 days | False |
 | cisagov/ansible-role-amazon-efs-utils | [![GitHub Build Status](https://github.com/cisagov/ansible-role-amazon-efs-utils/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/ansible-role-amazon-efs-utils/actions)  | 4 days | False |
@@ -76,7 +76,7 @@
 | cisagov/ansible-role-freeipa-server | [![GitHub Build Status](https://github.com/cisagov/ansible-role-freeipa-server/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/ansible-role-freeipa-server/actions)  | 4 days | False |
 | cisagov/ansible-role-geoip2 | [![GitHub Build Status](https://github.com/cisagov/ansible-role-geoip2/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/ansible-role-geoip2/actions)  | 2 days | False |
 | cisagov/ansible-role-guacamole | [![GitHub Build Status](https://github.com/cisagov/ansible-role-guacamole/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/ansible-role-guacamole/actions)  | 2 days | False |
-| cisagov/ansible-role-htop | [![GitHub Build Status](https://github.com/cisagov/ansible-role-htop/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/ansible-role-htop/actions)  | 1 week | True |
+| cisagov/ansible-role-htop | [![GitHub Build Status](https://github.com/cisagov/ansible-role-htop/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/ansible-role-htop/actions)  | 30 minutes | False |
 | cisagov/ansible-role-httpd | [![GitHub Build Status](https://github.com/cisagov/ansible-role-httpd/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/ansible-role-httpd/actions)  | 3 days | False |
 | cisagov/ansible-role-joiner-user | [![GitHub Build Status](https://github.com/cisagov/ansible-role-joiner-user/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/ansible-role-joiner-user/actions)  | 2 days | False |
 | cisagov/ansible-role-libselinux-python | [![GitHub Build Status](https://github.com/cisagov/ansible-role-libselinux-python/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/ansible-role-libselinux-python/actions)  | 3 days | False |
@@ -91,7 +91,7 @@
 | cisagov/ansible-role-nessus | [![GitHub Build Status](https://github.com/cisagov/ansible-role-nessus/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/ansible-role-nessus/actions)  | 2 days | False |
 | cisagov/ansible-role-nmap | [![GitHub Build Status](https://github.com/cisagov/ansible-role-nmap/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/ansible-role-nmap/actions)  | 4 days | False |
 | cisagov/ansible-role-numactl | [![GitHub Build Status](https://github.com/cisagov/ansible-role-numactl/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/ansible-role-numactl/actions)  | 3 days | False |
-| cisagov/ansible-role-nvme | [![GitHub Build Status](https://github.com/cisagov/ansible-role-nvme/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/ansible-role-nvme/actions)  | 1 week | True |
+| cisagov/ansible-role-nvme | [![GitHub Build Status](https://github.com/cisagov/ansible-role-nvme/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/ansible-role-nvme/actions)  | 29 minutes | False |
 | cisagov/ansible-role-okta-asa-server-agent | [![GitHub Build Status](https://github.com/cisagov/ansible-role-okta-asa-server-agent/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/ansible-role-okta-asa-server-agent/actions)  | 3 days | False |
 | cisagov/ansible-role-openjdk | [![GitHub Build Status](https://github.com/cisagov/ansible-role-openjdk/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/ansible-role-openjdk/actions)  | 4 days | False |
 | cisagov/ansible-role-openvpn | [![GitHub Build Status](https://github.com/cisagov/ansible-role-openvpn/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/ansible-role-openvpn/actions)  | 4 days | False |
@@ -101,13 +101,13 @@
 | cisagov/ansible-role-persist-journald | [![GitHub Build Status](https://github.com/cisagov/ansible-role-persist-journald/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/ansible-role-persist-journald/actions)  | 3 days | False |
 | cisagov/ansible-role-pip | [![GitHub Build Status](https://github.com/cisagov/ansible-role-pip/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/ansible-role-pip/actions)  | 1 day | False |
 | cisagov/ansible-role-python | [![GitHub Build Status](https://github.com/cisagov/ansible-role-python/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/ansible-role-python/actions)  | 1 day | False |
-| cisagov/ansible-role-remove-python2 | [![GitHub Build Status](https://github.com/cisagov/ansible-role-remove-python2/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/ansible-role-remove-python2/actions)  | 1 week | True |
+| cisagov/ansible-role-remove-python2 | [![GitHub Build Status](https://github.com/cisagov/ansible-role-remove-python2/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/ansible-role-remove-python2/actions)  | 29 minutes | False |
 | cisagov/ansible-role-samba | [![GitHub Build Status](https://github.com/cisagov/ansible-role-samba/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/ansible-role-samba/actions)  | 1 day | False |
 | cisagov/ansible-role-server-setup | [![GitHub Build Status](https://github.com/cisagov/ansible-role-server-setup/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/ansible-role-server-setup/actions)  | 4 days | False |
 | cisagov/ansible-role-sshd-allow-rsa | [![GitHub Build Status](https://github.com/cisagov/ansible-role-sshd-allow-rsa/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/ansible-role-sshd-allow-rsa/actions)  | 3 days | False |
 | cisagov/ansible-role-systemd-resolved | [![GitHub Build Status](https://github.com/cisagov/ansible-role-systemd-resolved/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/ansible-role-systemd-resolved/actions)  | 3 days | False |
 | cisagov/ansible-role-systemd-timesyncd | [![GitHub Build Status](https://github.com/cisagov/ansible-role-systemd-timesyncd/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/ansible-role-systemd-timesyncd/actions)  | 3 days | False |
-| cisagov/ansible-role-systemd-timesyncd-aws | [![GitHub Build Status](https://github.com/cisagov/ansible-role-systemd-timesyncd-aws/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/ansible-role-systemd-timesyncd-aws/actions)  | 1 week | False |
+| cisagov/ansible-role-systemd-timesyncd-aws | [![GitHub Build Status](https://github.com/cisagov/ansible-role-systemd-timesyncd-aws/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/ansible-role-systemd-timesyncd-aws/actions)  | 1 week | True |
 | cisagov/ansible-role-terraform | [![GitHub Build Status](https://github.com/cisagov/ansible-role-terraform/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/ansible-role-terraform/actions)  | 3 days | False |
 | cisagov/ansible-role-ufw | [![GitHub Build Status](https://github.com/cisagov/ansible-role-ufw/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/ansible-role-ufw/actions)  | 4 days | False |
 | cisagov/ansible-role-upgrade | [![GitHub Build Status](https://github.com/cisagov/ansible-role-upgrade/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/ansible-role-upgrade/actions)  | 1 day | False |
@@ -185,12 +185,12 @@
 | cisagov/cyhy-commander-pre-config-file |  No workflow |  |  |
 | cisagov/cyhy-config | [![GitHub Build Status](https://github.com/cisagov/cyhy-config/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/cyhy-config/actions)  | 3 days | False |
 | cisagov/cyhy-core |  No workflow |  |  |
-| cisagov/cyhy-cvesync | [![GitHub Build Status](https://github.com/cisagov/cyhy-cvesync/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/cyhy-cvesync/actions)  | 1 week | True |
-| cisagov/cyhy-cvesync-lambda | [![GitHub Build Status](https://github.com/cisagov/cyhy-cvesync-lambda/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/cyhy-cvesync-lambda/actions)  | 1 week | True |
+| cisagov/cyhy-cvesync | [![GitHub Build Status](https://github.com/cisagov/cyhy-cvesync/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/cyhy-cvesync/actions)  | 28 minutes | False |
+| cisagov/cyhy-cvesync-lambda | [![GitHub Build Status](https://github.com/cisagov/cyhy-cvesync-lambda/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/cyhy-cvesync-lambda/actions)  | 29 minutes | False |
 | cisagov/cyhy-db | [![GitHub Build Status](https://github.com/cisagov/cyhy-db/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/cyhy-db/actions)  | 1 day | False |
 | cisagov/cyhy-feeds | [![GitHub Build Status](https://github.com/cisagov/cyhy-feeds/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/cyhy-feeds/actions)  | 1 day | False |
 | cisagov/cyhy-kevsync | [![GitHub Build Status](https://github.com/cisagov/cyhy-kevsync/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/cyhy-kevsync/actions)  | 1 day | False |
-| cisagov/cyhy-kevsync-lambda | [![GitHub Build Status](https://github.com/cisagov/cyhy-kevsync-lambda/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/cyhy-kevsync-lambda/actions)  | 1 week | True |
+| cisagov/cyhy-kevsync-lambda | [![GitHub Build Status](https://github.com/cisagov/cyhy-kevsync-lambda/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/cyhy-kevsync-lambda/actions)  | 30 minutes | False |
 | cisagov/cyhy-lambda-bucket-terraform | [![GitHub Build Status](https://github.com/cisagov/cyhy-lambda-bucket-terraform/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/cyhy-lambda-bucket-terraform/actions)  | 1 week | False |
 | cisagov/cyhy-logging | [![GitHub Build Status](https://github.com/cisagov/cyhy-logging/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/cyhy-logging/actions)  | 3 days | False |
 | cisagov/cyhy-mailer |  No workflow |  |  |
@@ -206,7 +206,7 @@
 | cisagov/decider |  No workflow |  |  |
 | cisagov/dependabot-automerge-test | [![GitHub Build Status](https://github.com/cisagov/dependabot-automerge-test/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/dependabot-automerge-test/actions)  | 1 day | False |
 | cisagov/development-guide | [![GitHub Build Status](https://github.com/cisagov/development-guide/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/development-guide/actions)  | 2 days | False |
-| cisagov/disable-inactive-iam-users-lambda | [![GitHub Build Status](https://github.com/cisagov/disable-inactive-iam-users-lambda/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/disable-inactive-iam-users-lambda/actions)  | 1 week | False |
+| cisagov/disable-inactive-iam-users-lambda | [![GitHub Build Status](https://github.com/cisagov/disable-inactive-iam-users-lambda/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/disable-inactive-iam-users-lambda/actions)  | 1 week | True |
 | cisagov/disable-inactive-iam-users-tf-module | [![GitHub Build Status](https://github.com/cisagov/disable-inactive-iam-users-tf-module/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/disable-inactive-iam-users-tf-module/actions)  | 2 days | False |
 | cisagov/distributed-subnets-tf-module | [![GitHub Build Status](https://github.com/cisagov/distributed-subnets-tf-module/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/distributed-subnets-tf-module/actions)  | 1 day | False |
 | cisagov/dmarc-import |  No workflow |  |  |
@@ -216,7 +216,7 @@
 | cisagov/docker-kali-ansible | [![GitHub Build Status](https://github.com/cisagov/docker-kali-ansible/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/docker-kali-ansible/actions)  | 1 week | False |
 | cisagov/docker-packer | [![GitHub Build Status](https://github.com/cisagov/docker-packer/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/docker-packer/actions)  | 3 days | False |
 | cisagov/dotgov-data |  No workflow |  |  |
-| cisagov/egress-assess-packer | [![GitHub Build Status](https://github.com/cisagov/egress-assess-packer/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/egress-assess-packer/actions)  | 1 week | True |
+| cisagov/egress-assess-packer | [![GitHub Build Status](https://github.com/cisagov/egress-assess-packer/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/egress-assess-packer/actions)  | 29 minutes | False |
 | cisagov/elastic-ips-terraform |  No workflow |  |  |
 | cisagov/eleVADR |  No workflow |  |  |
 | cisagov/epplib |  No workflow |  |  |
@@ -240,7 +240,7 @@
 | cisagov/gophish-tools | [![GitHub Build Status](https://github.com/cisagov/gophish-tools/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/gophish-tools/actions)  | 3 days | False |
 | cisagov/guacamole-composition | [![GitHub Build Status](https://github.com/cisagov/guacamole-composition/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/guacamole-composition/actions)  | 17 hours | False |
 | cisagov/guacamole-packer | [![GitHub Build Status](https://github.com/cisagov/guacamole-packer/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/guacamole-packer/actions)  | 3 days | False |
-| cisagov/guacscanner | [![GitHub Build Status](https://github.com/cisagov/guacscanner/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/guacscanner/actions)  | 1 week | True |
+| cisagov/guacscanner | [![GitHub Build Status](https://github.com/cisagov/guacscanner/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/guacscanner/actions)  | 30 minutes | False |
 | cisagov/guacscanner-docker | [![GitHub Build Status](https://github.com/cisagov/guacscanner-docker/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/guacscanner-docker/actions)  | 17 hours | False |
 | cisagov/hash-http-content | [![GitHub Build Status](https://github.com/cisagov/hash-http-content/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/hash-http-content/actions)  | 5 days | False |
 | cisagov/icsnpp-bacnet |  No workflow |  |  |
@@ -260,7 +260,7 @@
 | cisagov/icsnpp-s7comm |  No workflow |  |  |
 | cisagov/icsnpp-synchrophasor |  No workflow |  |  |
 | cisagov/instance-cw-alarms-tf-module | [![GitHub Build Status](https://github.com/cisagov/instance-cw-alarms-tf-module/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/instance-cw-alarms-tf-module/actions)  | 2 days | False |
-| cisagov/ioc-scanner | [![GitHub Build Status](https://github.com/cisagov/ioc-scanner/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/ioc-scanner/actions)  | 1 week | True |
+| cisagov/ioc-scanner | [![GitHub Build Status](https://github.com/cisagov/ioc-scanner/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/ioc-scanner/actions)  | 32 minutes | False |
 | cisagov/ipsec-tunnel-tf-module | [![GitHub Build Status](https://github.com/cisagov/ipsec-tunnel-tf-module/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/ipsec-tunnel-tf-module/actions)  | 2 days | False |
 | cisagov/javaTAXII2 |  No workflow |  |  |
 | cisagov/kali-packer | [![GitHub Build Status](https://github.com/cisagov/kali-packer/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/kali-packer/actions)  | 1 day | False |
@@ -300,12 +300,12 @@
 | cisagov/prescup-web |  No workflow |  |  |
 | cisagov/provision-aws-account | [![GitHub Build Status](https://github.com/cisagov/provision-aws-account/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/provision-aws-account/actions)  | 1 day | False |
 | cisagov/provisionaccount-role-tf-module | [![GitHub Build Status](https://github.com/cisagov/provisionaccount-role-tf-module/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/provisionaccount-role-tf-module/actions)  | 1 day | False |
-| cisagov/pshtt | [![GitHub Build Status](https://github.com/cisagov/pshtt/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/pshtt/actions)  | 1 week | True |
+| cisagov/pshtt | [![GitHub Build Status](https://github.com/cisagov/pshtt/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/pshtt/actions)  | 32 minutes | False |
 | cisagov/pshtt_reporter | [![GitHub Build Status](https://github.com/cisagov/pshtt_reporter/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/pshtt_reporter/actions)  | 17 hours | False |
 | cisagov/publish-egress-ip-lambda | [![GitHub Build Status](https://github.com/cisagov/publish-egress-ip-lambda/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/publish-egress-ip-lambda/actions)  | 2 days | False |
 | cisagov/publish-egress-ip-terraform | [![GitHub Build Status](https://github.com/cisagov/publish-egress-ip-terraform/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/publish-egress-ip-terraform/actions)  | 2 days | False |
 | cisagov/qualys-wasreport-generator |  No workflow |  |  |
-| cisagov/s3-read-role-tf-module | [![GitHub Build Status](https://github.com/cisagov/s3-read-role-tf-module/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/s3-read-role-tf-module/actions)  | 5 hours | False |
+| cisagov/s3-read-role-tf-module | [![GitHub Build Status](https://github.com/cisagov/s3-read-role-tf-module/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/s3-read-role-tf-module/actions)  | 6 hours | False |
 | cisagov/samba-packer | [![GitHub Build Status](https://github.com/cisagov/samba-packer/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/samba-packer/actions)  | 3 days | False |
 | cisagov/saver | [![GitHub Build Status](https://github.com/cisagov/saver/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/saver/actions)  | 17 hours | False |
 | cisagov/scan-target-data | [![GitHub Build Status](https://github.com/cisagov/scan-target-data/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/scan-target-data/actions)  | 2 days | False |
@@ -314,7 +314,7 @@
 | cisagov/sensitive-data-scanner | [![GitHub Build Status](https://github.com/cisagov/sensitive-data-scanner/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/sensitive-data-scanner/actions)  | 1 day | False |
 | cisagov/session-manager-tf-module | [![GitHub Build Status](https://github.com/cisagov/session-manager-tf-module/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/session-manager-tf-module/actions)  | 1 day | False |
 | cisagov/setup-env-github-action | [![GitHub Build Status](https://github.com/cisagov/setup-env-github-action/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/setup-env-github-action/actions)  | 1 day | False |
-| cisagov/setup-go-package | [![GitHub Build Status](https://github.com/cisagov/setup-go-package/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/setup-go-package/actions)  | 1 week | True |
+| cisagov/setup-go-package | [![GitHub Build Status](https://github.com/cisagov/setup-go-package/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/setup-go-package/actions)  | 29 minutes | False |
 | cisagov/shareable-soar-workflows |  No workflow |  |  |
 | cisagov/skeleton-action-composite | [![GitHub Build Status](https://github.com/cisagov/skeleton-action-composite/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/skeleton-action-composite/actions)  | 1 day | False |
 | cisagov/skeleton-ansible-role | [![GitHub Build Status](https://github.com/cisagov/skeleton-ansible-role/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/skeleton-ansible-role/actions)  | 3 days | False |
@@ -332,7 +332,7 @@
 | cisagov/sslyze-lambda |  No workflow |  |  |
 | cisagov/ssm-read-role-tf-module | [![GitHub Build Status](https://github.com/cisagov/ssm-read-role-tf-module/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/ssm-read-role-tf-module/actions)  | 1 day | False |
 | cisagov/stix-editor |  No workflow |  |  |
-| cisagov/teamserver-packer | [![GitHub Build Status](https://github.com/cisagov/teamserver-packer/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/teamserver-packer/actions)  | 1 week | True |
+| cisagov/teamserver-packer | [![GitHub Build Status](https://github.com/cisagov/teamserver-packer/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/teamserver-packer/actions)  | 31 minutes | False |
 | cisagov/terraform-state-read-role-tf-module | [![GitHub Build Status](https://github.com/cisagov/terraform-state-read-role-tf-module/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/terraform-state-read-role-tf-module/actions)  | 2 days | False |
 | cisagov/terraform-to-secrets | [![GitHub Build Status](https://github.com/cisagov/terraform-to-secrets/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/terraform-to-secrets/actions)  | 3 days | False |
 | cisagov/terraformer-packer | [![GitHub Build Status](https://github.com/cisagov/terraformer-packer/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/terraformer-packer/actions)  | 3 days | False |
