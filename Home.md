@@ -1,7 +1,7 @@
 
 # APB Status
 
-## 2025-11-08T03:08:43.425237
+## 2025-11-08T03:22:33.226867
 
 ## `org:cisagov archived:false`
 
@@ -113,20 +113,20 @@
 | cisagov/ansible-role-ufw | [![GitHub Build Status](https://github.com/cisagov/ansible-role-ufw/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/ansible-role-ufw/actions)  | 2 days | False |
 | cisagov/ansible-role-upgrade | [![GitHub Build Status](https://github.com/cisagov/ansible-role-upgrade/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/ansible-role-upgrade/actions)  | 2 days | False |
 | cisagov/ansible-role-user-with-ssh-access | [![GitHub Build Status](https://github.com/cisagov/ansible-role-user-with-ssh-access/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/ansible-role-user-with-ssh-access/actions)  | 3 days | False |
-| cisagov/ansible-role-valkey-cli | [![GitHub Build Status](https://github.com/cisagov/ansible-role-valkey-cli/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/ansible-role-valkey-cli/actions)  | 1 hour | False |
+| cisagov/ansible-role-valkey-cli | [![GitHub Build Status](https://github.com/cisagov/ansible-role-valkey-cli/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/ansible-role-valkey-cli/actions)  | 2 hours | False |
 | cisagov/ansible-role-vdp-scanner | [![GitHub Build Status](https://github.com/cisagov/ansible-role-vdp-scanner/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/ansible-role-vdp-scanner/actions)  | 3 days | False |
 | cisagov/ansible-role-vnc-server | [![GitHub Build Status](https://github.com/cisagov/ansible-role-vnc-server/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/ansible-role-vnc-server/actions)  | 1 day | False |
 | cisagov/ansible-role-xfce | [![GitHub Build Status](https://github.com/cisagov/ansible-role-xfce/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/ansible-role-xfce/actions)  | 1 day | False |
 | cisagov/ansible-role-xfce-cool | [![GitHub Build Status](https://github.com/cisagov/ansible-role-xfce-cool/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/ansible-role-xfce-cool/actions)  | 1 day | False |
 | cisagov/ansible-role-xfs | [![GitHub Build Status](https://github.com/cisagov/ansible-role-xfs/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/ansible-role-xfs/actions)  | 3 days | False |
-| cisagov/assessment-data-import-terraform | [![GitHub Build Status](https://github.com/cisagov/assessment-data-import-terraform/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/assessment-data-import-terraform/actions)  | 1 week | False |
+| cisagov/assessment-data-import-terraform | [![GitHub Build Status](https://github.com/cisagov/assessment-data-import-terraform/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/assessment-data-import-terraform/actions)  | 1 week | True |
 | cisagov/aws-lambda-with-cloudwatch-trigger-tf-module | [![GitHub Build Status](https://github.com/cisagov/aws-lambda-with-cloudwatch-trigger-tf-module/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/aws-lambda-with-cloudwatch-trigger-tf-module/actions)  | 2 days | False |
 | cisagov/aws-profile-sync | [![GitHub Build Status](https://github.com/cisagov/aws-profile-sync/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/aws-profile-sync/actions)  | 1 day | False |
 | cisagov/awssh | [![GitHub Build Status](https://github.com/cisagov/awssh/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/awssh/actions)  | 1 day | False |
 | cisagov/bad-practices | [![GitHub Build Status](https://github.com/cisagov/bad-practices/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/bad-practices/actions)  | 2 days | False |
 | cisagov/beyond-dev |  No workflow |  |  |
 | cisagov/bod-18-01-celery |  No workflow |  |  |
-| cisagov/bod-18-01-cloudwatch-users | [![GitHub Build Status](https://github.com/cisagov/bod-18-01-cloudwatch-users/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/bod-18-01-cloudwatch-users/actions)  | 1 week | False |
+| cisagov/bod-18-01-cloudwatch-users | [![GitHub Build Status](https://github.com/cisagov/bod-18-01-cloudwatch-users/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/bod-18-01-cloudwatch-users/actions)  | 1 week | True |
 | cisagov/bod-18-01-terraform |  No workflow |  |  |
 | cisagov/cert-read-role-tf-module | [![GitHub Build Status](https://github.com/cisagov/cert-read-role-tf-module/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/cert-read-role-tf-module/actions)  | 3 days | False |
 | cisagov/certboto-docker | [![GitHub Build Status](https://github.com/cisagov/certboto-docker/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/certboto-docker/actions)  | 17 hours | False |
@@ -135,41 +135,41 @@
 | cisagov/clamav-report | [![GitHub Build Status](https://github.com/cisagov/clamav-report/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/clamav-report/actions)  | 4 days | False |
 | cisagov/code-gov-update | [![GitHub Build Status](https://github.com/cisagov/code-gov-update/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/code-gov-update/actions)  | 17 hours | False |
 | cisagov/cool-accounts | [![GitHub Build Status](https://github.com/cisagov/cool-accounts/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/cool-accounts/actions)  | 1 day | False |
-| cisagov/cool-accounts-cyhy-tf-root | [![GitHub Build Status](https://github.com/cisagov/cool-accounts-cyhy-tf-root/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/cool-accounts-cyhy-tf-root/actions)  | 1 week | False |
-| cisagov/cool-accounts-userservices | [![GitHub Build Status](https://github.com/cisagov/cool-accounts-userservices/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/cool-accounts-userservices/actions)  | 1 week | True |
-| cisagov/cool-admin-provisioner-iam | [![GitHub Build Status](https://github.com/cisagov/cool-admin-provisioner-iam/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/cool-admin-provisioner-iam/actions)  | 1 week | True |
-| cisagov/cool-assessment-images-manager-iam | [![GitHub Build Status](https://github.com/cisagov/cool-assessment-images-manager-iam/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/cool-assessment-images-manager-iam/actions)  | 1 week | True |
-| cisagov/cool-assessment-provisioner-iam | [![GitHub Build Status](https://github.com/cisagov/cool-assessment-provisioner-iam/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/cool-assessment-provisioner-iam/actions)  | 1 week | True |
+| cisagov/cool-accounts-cyhy-tf-root | [![GitHub Build Status](https://github.com/cisagov/cool-accounts-cyhy-tf-root/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/cool-accounts-cyhy-tf-root/actions)  | 1 week | True |
+| cisagov/cool-accounts-userservices | [![GitHub Build Status](https://github.com/cisagov/cool-accounts-userservices/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/cool-accounts-userservices/actions)  | 11 minutes | False |
+| cisagov/cool-admin-provisioner-iam | [![GitHub Build Status](https://github.com/cisagov/cool-admin-provisioner-iam/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/cool-admin-provisioner-iam/actions)  | 12 minutes | False |
+| cisagov/cool-assessment-images-manager-iam | [![GitHub Build Status](https://github.com/cisagov/cool-assessment-images-manager-iam/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/cool-assessment-images-manager-iam/actions)  | 11 minutes | False |
+| cisagov/cool-assessment-provisioner-iam | [![GitHub Build Status](https://github.com/cisagov/cool-assessment-provisioner-iam/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/cool-assessment-provisioner-iam/actions)  | 11 minutes | False |
 | cisagov/cool-assessment-terraform | [![GitHub Build Status](https://github.com/cisagov/cool-assessment-terraform/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/cool-assessment-terraform/actions)  | 3 days | False |
 | cisagov/cool-assessment-tfvars |  No workflow |  |  |
-| cisagov/cool-auditor-iam | [![GitHub Build Status](https://github.com/cisagov/cool-auditor-iam/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/cool-auditor-iam/actions)  | 1 week | False |
+| cisagov/cool-auditor-iam | [![GitHub Build Status](https://github.com/cisagov/cool-auditor-iam/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/cool-auditor-iam/actions)  | 1 week | True |
 | cisagov/cool-aws-profiles |  No workflow |  |  |
 | cisagov/cool-cdm-cloudtrail-tf-module | [![GitHub Build Status](https://github.com/cisagov/cool-cdm-cloudtrail-tf-module/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/cool-cdm-cloudtrail-tf-module/actions)  | 3 days | False |
 | cisagov/cool-certificate-manager-iam | [![GitHub Build Status](https://github.com/cisagov/cool-certificate-manager-iam/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/cool-certificate-manager-iam/actions)  | 4 days | False |
-| cisagov/cool-configure-aws-account | [![GitHub Build Status](https://github.com/cisagov/cool-configure-aws-account/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/cool-configure-aws-account/actions)  | 1 week | True |
-| cisagov/cool-dns-57.69.64.in-addr.arpa | [![GitHub Build Status](https://github.com/cisagov/cool-dns-57.69.64.in-addr.arpa/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/cool-dns-57.69.64.in-addr.arpa/actions)  | 1 week | True |
-| cisagov/cool-dns-certboto | [![GitHub Build Status](https://github.com/cisagov/cool-dns-certboto/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/cool-dns-certboto/actions)  | 1 week | True |
-| cisagov/cool-dns-cyber.dhs.gov | [![GitHub Build Status](https://github.com/cisagov/cool-dns-cyber.dhs.gov/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/cool-dns-cyber.dhs.gov/actions)  | 1 week | True |
-| cisagov/cool-dns-dmarc-import | [![GitHub Build Status](https://github.com/cisagov/cool-dns-dmarc-import/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/cool-dns-dmarc-import/actions)  | 1 week | True |
+| cisagov/cool-configure-aws-account | [![GitHub Build Status](https://github.com/cisagov/cool-configure-aws-account/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/cool-configure-aws-account/actions)  | 11 minutes | False |
+| cisagov/cool-dns-57.69.64.in-addr.arpa | [![GitHub Build Status](https://github.com/cisagov/cool-dns-57.69.64.in-addr.arpa/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/cool-dns-57.69.64.in-addr.arpa/actions)  | 11 minutes | False |
+| cisagov/cool-dns-certboto | [![GitHub Build Status](https://github.com/cisagov/cool-dns-certboto/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/cool-dns-certboto/actions)  | 11 minutes | False |
+| cisagov/cool-dns-cyber.dhs.gov | [![GitHub Build Status](https://github.com/cisagov/cool-dns-cyber.dhs.gov/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/cool-dns-cyber.dhs.gov/actions)  | 11 minutes | False |
+| cisagov/cool-dns-dmarc-import | [![GitHub Build Status](https://github.com/cisagov/cool-dns-dmarc-import/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/cool-dns-dmarc-import/actions)  | 10 minutes | False |
 | cisagov/cool-iam-user-group-manager-iam | [![GitHub Build Status](https://github.com/cisagov/cool-iam-user-group-manager-iam/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/cool-iam-user-group-manager-iam/actions)  | 1 week | False |
-| cisagov/cool-images-assessment-images | [![GitHub Build Status](https://github.com/cisagov/cool-images-assessment-images/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/cool-images-assessment-images/actions)  | 1 week | True |
-| cisagov/cool-images-parameterstore | [![GitHub Build Status](https://github.com/cisagov/cool-images-parameterstore/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/cool-images-parameterstore/actions)  | 1 week | False |
-| cisagov/cool-images-vmimport | [![GitHub Build Status](https://github.com/cisagov/cool-images-vmimport/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/cool-images-vmimport/actions)  | 1 week | True |
-| cisagov/cool-ses-send-email-iam | [![GitHub Build Status](https://github.com/cisagov/cool-ses-send-email-iam/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/cool-ses-send-email-iam/actions)  | 1 week | False |
+| cisagov/cool-images-assessment-images | [![GitHub Build Status](https://github.com/cisagov/cool-images-assessment-images/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/cool-images-assessment-images/actions)  | 10 minutes | False |
+| cisagov/cool-images-parameterstore | [![GitHub Build Status](https://github.com/cisagov/cool-images-parameterstore/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/cool-images-parameterstore/actions)  | 1 week | True |
+| cisagov/cool-images-vmimport | [![GitHub Build Status](https://github.com/cisagov/cool-images-vmimport/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/cool-images-vmimport/actions)  | 10 minutes | False |
+| cisagov/cool-ses-send-email-iam | [![GitHub Build Status](https://github.com/cisagov/cool-ses-send-email-iam/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/cool-ses-send-email-iam/actions)  | 1 week | True |
 | cisagov/cool-sharedservices-cdm | [![GitHub Build Status](https://github.com/cisagov/cool-sharedservices-cdm/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/cool-sharedservices-cdm/actions)  | 4 days | False |
-| cisagov/cool-sharedservices-freeipa | [![GitHub Build Status](https://github.com/cisagov/cool-sharedservices-freeipa/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/cool-sharedservices-freeipa/actions)  | 1 week | True |
-| cisagov/cool-sharedservices-networking | [![GitHub Build Status](https://github.com/cisagov/cool-sharedservices-networking/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/cool-sharedservices-networking/actions)  | 1 week | True |
+| cisagov/cool-sharedservices-freeipa | [![GitHub Build Status](https://github.com/cisagov/cool-sharedservices-freeipa/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/cool-sharedservices-freeipa/actions)  | 12 minutes | False |
+| cisagov/cool-sharedservices-networking | [![GitHub Build Status](https://github.com/cisagov/cool-sharedservices-networking/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/cool-sharedservices-networking/actions)  | 11 minutes | False |
 | cisagov/cool-sharedservices-openvpn | [![GitHub Build Status](https://github.com/cisagov/cool-sharedservices-openvpn/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/cool-sharedservices-openvpn/actions)  | 2 hours | False |
 | cisagov/cool-system | [![GitHub Build Status](https://github.com/cisagov/cool-system/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/cool-system/actions)  | 3 days | False |
 | cisagov/cool-system-internal |  No workflow |  |  |
 | cisagov/cool-tfvars |  No workflow |  |  |
 | cisagov/cool-users |  No workflow |  |  |
-| cisagov/cool-users-non-admin | [![GitHub Build Status](https://github.com/cisagov/cool-users-non-admin/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/cool-users-non-admin/actions)  | 1 week | True |
-| cisagov/cool-userservices-dns | [![GitHub Build Status](https://github.com/cisagov/cool-userservices-dns/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/cool-userservices-dns/actions)  | 1 week | False |
-| cisagov/cool-userservices-networking | [![GitHub Build Status](https://github.com/cisagov/cool-userservices-networking/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/cool-userservices-networking/actions)  | 1 week | True |
-| cisagov/cool-userservices-was-db | [![GitHub Build Status](https://github.com/cisagov/cool-userservices-was-db/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/cool-userservices-was-db/actions)  | 1 week | True |
-| cisagov/cool-was-db-iam | [![GitHub Build Status](https://github.com/cisagov/cool-was-db-iam/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/cool-was-db-iam/actions)  | 1 week | True |
-| cisagov/cool-windows-ami-sharing | [![GitHub Build Status](https://github.com/cisagov/cool-windows-ami-sharing/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/cool-windows-ami-sharing/actions)  | 1 week | True |
+| cisagov/cool-users-non-admin | [![GitHub Build Status](https://github.com/cisagov/cool-users-non-admin/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/cool-users-non-admin/actions)  | 10 minutes | False |
+| cisagov/cool-userservices-dns | [![GitHub Build Status](https://github.com/cisagov/cool-userservices-dns/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/cool-userservices-dns/actions)  | 1 week | True |
+| cisagov/cool-userservices-networking | [![GitHub Build Status](https://github.com/cisagov/cool-userservices-networking/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/cool-userservices-networking/actions)  | 10 minutes | False |
+| cisagov/cool-userservices-was-db | [![GitHub Build Status](https://github.com/cisagov/cool-userservices-was-db/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/cool-userservices-was-db/actions)  | 10 minutes | False |
+| cisagov/cool-was-db-iam | [![GitHub Build Status](https://github.com/cisagov/cool-was-db-iam/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/cool-was-db-iam/actions)  | 10 minutes | False |
+| cisagov/cool-windows-ami-sharing | [![GitHub Build Status](https://github.com/cisagov/cool-windows-ami-sharing/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/cool-windows-ami-sharing/actions)  | 12 minutes | False |
 | cisagov/coun7er |  No workflow |  |  |
 | cisagov/crossfeed |  No workflow |  |  |
 | cisagov/cset |  No workflow |  |  |
@@ -202,7 +202,7 @@
 | cisagov/cyhy-system | [![GitHub Build Status](https://github.com/cisagov/cyhy-system/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/cyhy-system/actions)  | 2 days | False |
 | cisagov/cyhy-tf-root | [![GitHub Build Status](https://github.com/cisagov/cyhy-tf-root/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/cyhy-tf-root/actions)  | 4 days | False |
 | cisagov/cyhy-tfvars |  No workflow |  |  |
-| cisagov/cyhy-users-non-admin | [![GitHub Build Status](https://github.com/cisagov/cyhy-users-non-admin/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/cyhy-users-non-admin/actions)  | 1 week | False |
+| cisagov/cyhy-users-non-admin | [![GitHub Build Status](https://github.com/cisagov/cyhy-users-non-admin/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/cyhy-users-non-admin/actions)  | 1 week | True |
 | cisagov/cyhy_amis | [![GitHub Build Status](https://github.com/cisagov/cyhy_amis/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/cyhy_amis/actions)  | 2 days | False |
 | cisagov/debian-packer | [![GitHub Build Status](https://github.com/cisagov/debian-packer/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/debian-packer/actions)  | 2 days | False |
 | cisagov/decider |  No workflow |  |  |
@@ -225,8 +225,8 @@
 | cisagov/fargate-browserless-tf-module |  No workflow |  |  |
 | cisagov/fast-ansible |  No workflow |  |  |
 | cisagov/findcdn | [![GitHub Build Status](https://github.com/cisagov/findcdn/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/findcdn/actions)  | 4 days | False |
-| cisagov/findings-data-import-terraform | [![GitHub Build Status](https://github.com/cisagov/findings-data-import-terraform/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/findings-data-import-terraform/actions)  | 1 week | False |
-| cisagov/findings-data-s3-users | [![GitHub Build Status](https://github.com/cisagov/findings-data-s3-users/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/findings-data-s3-users/actions)  | 1 week | True |
+| cisagov/findings-data-import-terraform | [![GitHub Build Status](https://github.com/cisagov/findings-data-import-terraform/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/findings-data-import-terraform/actions)  | 1 week | True |
+| cisagov/findings-data-s3-users | [![GitHub Build Status](https://github.com/cisagov/findings-data-s3-users/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/findings-data-s3-users/actions)  | 10 minutes | False |
 | cisagov/flare-misp-service |  No workflow |  |  |
 | cisagov/flat-tribal-leaders |  No workflow |  |  |
 | cisagov/freeipa-server-packer | [![GitHub Build Status](https://github.com/cisagov/freeipa-server-packer/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/freeipa-server-packer/actions)  | 2 days | False |
@@ -261,7 +261,7 @@
 | cisagov/icsnpp-roc-plus |  No workflow |  |  |
 | cisagov/icsnpp-s7comm |  No workflow |  |  |
 | cisagov/icsnpp-synchrophasor |  No workflow |  |  |
-| cisagov/instance-cw-alarms-tf-module | [![GitHub Build Status](https://github.com/cisagov/instance-cw-alarms-tf-module/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/instance-cw-alarms-tf-module/actions)  | 1 week | True |
+| cisagov/instance-cw-alarms-tf-module | [![GitHub Build Status](https://github.com/cisagov/instance-cw-alarms-tf-module/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/instance-cw-alarms-tf-module/actions)  | 10 minutes | False |
 | cisagov/ioc-scanner | [![GitHub Build Status](https://github.com/cisagov/ioc-scanner/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/ioc-scanner/actions)  | 1 day | False |
 | cisagov/ipsec-tunnel-tf-module | [![GitHub Build Status](https://github.com/cisagov/ipsec-tunnel-tf-module/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/ipsec-tunnel-tf-module/actions)  | 3 days | False |
 | cisagov/javaTAXII2 |  No workflow |  |  |
@@ -275,7 +275,7 @@
 | cisagov/manage-cyhy-ops-iam | [![GitHub Build Status](https://github.com/cisagov/manage-cyhy-ops-iam/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/manage-cyhy-ops-iam/actions)  | 3 days | False |
 | cisagov/manage.get.gov |  No workflow |  |  |
 | cisagov/mcdonnnj-testing |  No workflow |  |  |
-| cisagov/mcdonnnj-testing-web | [![GitHub Build Status](https://github.com/cisagov/mcdonnnj-testing-web/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/mcdonnnj-testing-web/actions)  | 9 months | False |
+| cisagov/mcdonnnj-testing-web | [![GitHub Build Status](https://github.com/cisagov/mcdonnnj-testing-web/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/mcdonnnj-testing-web/actions)  | 9 months | True |
 | cisagov/mesa-gui |  No workflow |  |  |
 | cisagov/mesa-packer |  No workflow |  |  |
 | cisagov/mesa-toolkit |  No workflow |  |  |
@@ -355,7 +355,7 @@
 | cisagov/vulnerability-age-data | [![GitHub Build Status](https://github.com/cisagov/vulnerability-age-data/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/vulnerability-age-data/actions)  | 2 days | False |
 | cisagov/vulnerable-instances |  No workflow |  |  |
 | cisagov/vulnrichment |  No workflow |  |  |
-| cisagov/was_report | [![GitHub Build Status](https://github.com/cisagov/was_report/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/was_report/actions)  | 9 months | False |
+| cisagov/was_report | [![GitHub Build Status](https://github.com/cisagov/was_report/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/was_report/actions)  | 9 months | True |
 | cisagov/windows-commando-vm-packer | [![GitHub Build Status](https://github.com/cisagov/windows-commando-vm-packer/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/windows-commando-vm-packer/actions)  | 2 days | False |
 | cisagov/windows-server-packer | [![GitHub Build Status](https://github.com/cisagov/windows-server-packer/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/windows-server-packer/actions)  | 2 days | False |
 | cisagov/windows-vm2ami-prep | [![GitHub Build Status](https://github.com/cisagov/windows-vm2ami-prep/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/windows-vm2ami-prep/actions)  | 2 hours | False |
