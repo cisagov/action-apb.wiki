@@ -1,7 +1,7 @@
 
 # APB Status
 
-## 2025-11-24T03:35:52.328666
+## 2025-11-24T04:17:58.706792
 
 ## `org:cisagov archived:false`
 
@@ -184,7 +184,7 @@
 | cisagov/cyhy-account | [![GitHub Build Status](https://github.com/cisagov/cyhy-account/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/cyhy-account/actions)  | 2 days | False |
 | cisagov/cyhy-auditor-iam | [![GitHub Build Status](https://github.com/cisagov/cyhy-auditor-iam/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/cyhy-auditor-iam/actions)  | 4 days | False |
 | cisagov/cyhy-commander |  No workflow |  |  |
-| cisagov/cyhy-commander-docker | [![GitHub Build Status](https://github.com/cisagov/cyhy-commander-docker/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/cyhy-commander-docker/actions)  | 1 week | True |
+| cisagov/cyhy-commander-docker | [![GitHub Build Status](https://github.com/cisagov/cyhy-commander-docker/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/cyhy-commander-docker/actions)  | 39 minutes | False |
 | cisagov/cyhy-commander-pre-config-file |  No workflow |  |  |
 | cisagov/cyhy-config | [![GitHub Build Status](https://github.com/cisagov/cyhy-config/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/cyhy-config/actions)  | 1 day | False |
 | cisagov/cyhy-core |  No workflow |  |  |
@@ -303,8 +303,8 @@
 | cisagov/provision-aws-account | [![GitHub Build Status](https://github.com/cisagov/provision-aws-account/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/provision-aws-account/actions)  | 2 days | False |
 | cisagov/provisionaccount-role-tf-module | [![GitHub Build Status](https://github.com/cisagov/provisionaccount-role-tf-module/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/provisionaccount-role-tf-module/actions)  | 4 days | False |
 | cisagov/pshtt | [![GitHub Build Status](https://github.com/cisagov/pshtt/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/pshtt/actions)  | 2 days | False |
-| cisagov/pshtt_reporter | [![GitHub Build Status](https://github.com/cisagov/pshtt_reporter/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/pshtt_reporter/actions)  | 7 hours | False |
-| cisagov/publish-egress-ip-lambda | [![GitHub Build Status](https://github.com/cisagov/publish-egress-ip-lambda/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/publish-egress-ip-lambda/actions)  | 1 week | True |
+| cisagov/pshtt_reporter | [![GitHub Build Status](https://github.com/cisagov/pshtt_reporter/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/pshtt_reporter/actions)  | 8 hours | False |
+| cisagov/publish-egress-ip-lambda | [![GitHub Build Status](https://github.com/cisagov/publish-egress-ip-lambda/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/publish-egress-ip-lambda/actions)  | 40 minutes | False |
 | cisagov/publish-egress-ip-terraform | [![GitHub Build Status](https://github.com/cisagov/publish-egress-ip-terraform/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/publish-egress-ip-terraform/actions)  | 1 week | False |
 | cisagov/qualys-wasreport-generator |  No workflow |  |  |
 | cisagov/s3-read-role-tf-module | [![GitHub Build Status](https://github.com/cisagov/s3-read-role-tf-module/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/s3-read-role-tf-module/actions)  | 3 days | False |
@@ -342,7 +342,7 @@
 | cisagov/tpt-reports | [![GitHub Build Status](https://github.com/cisagov/tpt-reports/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/tpt-reports/actions)  | 2 days | False |
 | cisagov/trustymail | [![GitHub Build Status](https://github.com/cisagov/trustymail/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/trustymail/actions)  | 2 days | False |
 | cisagov/trustymail-lambda |  No workflow |  |  |
-| cisagov/trustymail_reporter | [![GitHub Build Status](https://github.com/cisagov/trustymail_reporter/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/trustymail_reporter/actions)  | 7 hours | False |
+| cisagov/trustymail_reporter | [![GitHub Build Status](https://github.com/cisagov/trustymail_reporter/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/trustymail_reporter/actions)  | 8 hours | False |
 | cisagov/ubuntu-server-packer | [![GitHub Build Status](https://github.com/cisagov/ubuntu-server-packer/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/ubuntu-server-packer/actions)  | 3 days | False |
 | cisagov/ultimate-showdown |  No workflow |  |  |
 | cisagov/unite-framework |  No workflow |  |  |
