@@ -1,7 +1,7 @@
 
 # APB Status
 
-## 2025-12-01T03:40:31.556165
+## 2025-12-01T04:27:48.266495
 
 ## `org:cisagov archived:false`
 
@@ -184,7 +184,7 @@
 | cisagov/cyhy-account | [![GitHub Build Status](https://github.com/cisagov/cyhy-account/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/cyhy-account/actions)  | 2 days | False |
 | cisagov/cyhy-auditor-iam | [![GitHub Build Status](https://github.com/cisagov/cyhy-auditor-iam/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/cyhy-auditor-iam/actions)  | 4 days | False |
 | cisagov/cyhy-commander |  No workflow |  |  |
-| cisagov/cyhy-commander-docker | [![GitHub Build Status](https://github.com/cisagov/cyhy-commander-docker/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/cyhy-commander-docker/actions)  | 1 week | True |
+| cisagov/cyhy-commander-docker | [![GitHub Build Status](https://github.com/cisagov/cyhy-commander-docker/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/cyhy-commander-docker/actions)  | 44 minutes | False |
 | cisagov/cyhy-commander-pre-config-file |  No workflow |  |  |
 | cisagov/cyhy-config | [![GitHub Build Status](https://github.com/cisagov/cyhy-config/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/cyhy-config/actions)  | 1 day | False |
 | cisagov/cyhy-core |  No workflow |  |  |
@@ -304,7 +304,7 @@
 | cisagov/provisionaccount-role-tf-module | [![GitHub Build Status](https://github.com/cisagov/provisionaccount-role-tf-module/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/provisionaccount-role-tf-module/actions)  | 4 days | False |
 | cisagov/pshtt | [![GitHub Build Status](https://github.com/cisagov/pshtt/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/pshtt/actions)  | 2 days | False |
 | cisagov/pshtt_reporter | [![GitHub Build Status](https://github.com/cisagov/pshtt_reporter/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/pshtt_reporter/actions)  | 18 hours | False |
-| cisagov/publish-egress-ip-lambda | [![GitHub Build Status](https://github.com/cisagov/publish-egress-ip-lambda/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/publish-egress-ip-lambda/actions)  | 1 week | True |
+| cisagov/publish-egress-ip-lambda | [![GitHub Build Status](https://github.com/cisagov/publish-egress-ip-lambda/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/publish-egress-ip-lambda/actions)  | 45 minutes | False |
 | cisagov/publish-egress-ip-terraform | [![GitHub Build Status](https://github.com/cisagov/publish-egress-ip-terraform/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/publish-egress-ip-terraform/actions)  | 1 week | False |
 | cisagov/qualys-wasreport-generator |  No workflow |  |  |
 | cisagov/s3-read-role-tf-module | [![GitHub Build Status](https://github.com/cisagov/s3-read-role-tf-module/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/s3-read-role-tf-module/actions)  | 3 days | False |
