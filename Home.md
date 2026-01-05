@@ -1,7 +1,7 @@
 
 # APB Status
 
-## 2026-01-05T03:42:03.450479
+## 2026-01-05T04:31:35.961279
 
 ## `org:cisagov archived:false`
 
@@ -38,7 +38,7 @@
 | cisagov/action-job-preamble | [![GitHub Build Status](https://github.com/cisagov/action-job-preamble/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/action-job-preamble/actions)  | 5 days | False |
 | cisagov/action-lineage | [![GitHub Build Status](https://github.com/cisagov/action-lineage/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/action-lineage/actions)  | 5 days | False |
 | cisagov/admiral | [![GitHub Build Status](https://github.com/cisagov/admiral/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/admiral/actions)  | 5 days | False |
-| cisagov/admiral-docker | [![GitHub Build Status](https://github.com/cisagov/admiral-docker/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/admiral-docker/actions)  | 18 hours | False |
+| cisagov/admiral-docker | [![GitHub Build Status](https://github.com/cisagov/admiral-docker/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/admiral-docker/actions)  | 19 hours | False |
 | cisagov/ami-build-iam-user-tf-module | [![GitHub Build Status](https://github.com/cisagov/ami-build-iam-user-tf-module/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/ami-build-iam-user-tf-module/actions)  | 4 days | False |
 | cisagov/ami-launch-permission-tf-module | [![GitHub Build Status](https://github.com/cisagov/ami-launch-permission-tf-module/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/ami-launch-permission-tf-module/actions)  | 5 days | False |
 | cisagov/ansible-manage-user | [![GitHub Build Status](https://github.com/cisagov/ansible-manage-user/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/ansible-manage-user/actions)  | 4 days | False |
