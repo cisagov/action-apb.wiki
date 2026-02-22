@@ -1,7 +1,7 @@
 
 # APB Status
 
-## 2026-02-22T07:17:11.539596
+## 2026-02-22T08:07:17.759027
 
 ## `org:cisagov archived:false`
 
@@ -31,12 +31,12 @@
 | cisagov/ScubaGoggles |  No workflow |  |  |
 | cisagov/Sogu |  No workflow |  |  |
 | cisagov/XFD |  No workflow |  |  |
-| cisagov/action-apb | [![GitHub Build Status](https://github.com/cisagov/action-apb/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/action-apb/actions)  | 4 days | False |
+| cisagov/action-apb | [![GitHub Build Status](https://github.com/cisagov/action-apb/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/action-apb/actions)  | 5 days | False |
 | cisagov/action-apb-dashboard | [![GitHub Build Status](https://github.com/cisagov/action-apb-dashboard/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/action-apb-dashboard/actions)  | 3 days | False |
 | cisagov/action-blacken-python2 | [![GitHub Build Status](https://github.com/cisagov/action-blacken-python2/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/action-blacken-python2/actions)  | 2 days | False |
 | cisagov/action-disable-apparmor | [![GitHub Build Status](https://github.com/cisagov/action-disable-apparmor/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/action-disable-apparmor/actions)  | 2 days | False |
 | cisagov/action-job-preamble | [![GitHub Build Status](https://github.com/cisagov/action-job-preamble/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/action-job-preamble/actions)  | 2 days | False |
-| cisagov/action-lineage | [![GitHub Build Status](https://github.com/cisagov/action-lineage/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/action-lineage/actions)  | 4 days | False |
+| cisagov/action-lineage | [![GitHub Build Status](https://github.com/cisagov/action-lineage/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/action-lineage/actions)  | 5 days | False |
 | cisagov/admiral | [![GitHub Build Status](https://github.com/cisagov/admiral/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/admiral/actions)  | 4 days | False |
 | cisagov/admiral-docker | [![GitHub Build Status](https://github.com/cisagov/admiral-docker/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/admiral-docker/actions)  | 1 day | False |
 | cisagov/ami-build-iam-user-tf-module | [![GitHub Build Status](https://github.com/cisagov/ami-build-iam-user-tf-module/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/ami-build-iam-user-tf-module/actions)  | 4 days | False |
@@ -46,7 +46,7 @@
 | cisagov/ansible-role-amazon-efs-utils | [![GitHub Build Status](https://github.com/cisagov/ansible-role-amazon-efs-utils/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/ansible-role-amazon-efs-utils/actions)  | 2 days | False |
 | cisagov/ansible-role-amazon-ssm-agent | [![GitHub Build Status](https://github.com/cisagov/ansible-role-amazon-ssm-agent/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/ansible-role-amazon-ssm-agent/actions)  | 5 days | False |
 | cisagov/ansible-role-apt-over-https | [![GitHub Build Status](https://github.com/cisagov/ansible-role-apt-over-https/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/ansible-role-apt-over-https/actions)  | 4 days | False |
-| cisagov/ansible-role-assessment-tool | [![GitHub Build Status](https://github.com/cisagov/ansible-role-assessment-tool/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/ansible-role-assessment-tool/actions)  | 2 days | False |
+| cisagov/ansible-role-assessment-tool | [![GitHub Build Status](https://github.com/cisagov/ansible-role-assessment-tool/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/ansible-role-assessment-tool/actions)  | 3 days | False |
 | cisagov/ansible-role-automated-security-updates | [![GitHub Build Status](https://github.com/cisagov/ansible-role-automated-security-updates/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/ansible-role-automated-security-updates/actions)  | 4 days | False |
 | cisagov/ansible-role-backports | [![GitHub Build Status](https://github.com/cisagov/ansible-role-backports/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/ansible-role-backports/actions)  | 4 days | False |
 | cisagov/ansible-role-banner | [![GitHub Build Status](https://github.com/cisagov/ansible-role-banner/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/ansible-role-banner/actions)  | 5 days | False |
@@ -218,7 +218,7 @@
 | cisagov/dmarc-import-lambda |  No workflow |  |  |
 | cisagov/dmarc-import-tf-module | [![GitHub Build Status](https://github.com/cisagov/dmarc-import-tf-module/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/dmarc-import-tf-module/actions)  | 5 days | False |
 | cisagov/docker-debian14-ansible | [![GitHub Build Status](https://github.com/cisagov/docker-debian14-ansible/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/docker-debian14-ansible/actions)  | 6 hours | False |
-| cisagov/docker-kali-ansible | [![GitHub Build Status](https://github.com/cisagov/docker-kali-ansible/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/docker-kali-ansible/actions)  | 5 hours | False |
+| cisagov/docker-kali-ansible | [![GitHub Build Status](https://github.com/cisagov/docker-kali-ansible/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/docker-kali-ansible/actions)  | 6 hours | False |
 | cisagov/docker-packer | [![GitHub Build Status](https://github.com/cisagov/docker-packer/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/docker-packer/actions)  | 4 days | False |
 | cisagov/dotgov-data |  No workflow |  |  |
 | cisagov/egress-assess-packer | [![GitHub Build Status](https://github.com/cisagov/egress-assess-packer/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/egress-assess-packer/actions)  | 4 days | False |
