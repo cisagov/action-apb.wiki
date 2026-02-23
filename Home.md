@@ -1,7 +1,7 @@
 
 # APB Status
 
-## 2026-02-23T07:25:49.130365
+## 2026-02-23T08:14:58.313365
 
 ## `org:cisagov archived:false`
 
@@ -46,7 +46,7 @@
 | cisagov/ansible-role-amazon-efs-utils | [![GitHub Build Status](https://github.com/cisagov/ansible-role-amazon-efs-utils/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/ansible-role-amazon-efs-utils/actions)  | 3 days | False |
 | cisagov/ansible-role-amazon-ssm-agent | [![GitHub Build Status](https://github.com/cisagov/ansible-role-amazon-ssm-agent/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/ansible-role-amazon-ssm-agent/actions)  | 1 week | False |
 | cisagov/ansible-role-apt-over-https | [![GitHub Build Status](https://github.com/cisagov/ansible-role-apt-over-https/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/ansible-role-apt-over-https/actions)  | 5 days | False |
-| cisagov/ansible-role-assessment-tool | [![GitHub Build Status](https://github.com/cisagov/ansible-role-assessment-tool/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/ansible-role-assessment-tool/actions)  | 3 days | False |
+| cisagov/ansible-role-assessment-tool | [![GitHub Build Status](https://github.com/cisagov/ansible-role-assessment-tool/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/ansible-role-assessment-tool/actions)  | 4 days | False |
 | cisagov/ansible-role-automated-security-updates | [![GitHub Build Status](https://github.com/cisagov/ansible-role-automated-security-updates/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/ansible-role-automated-security-updates/actions)  | 5 days | False |
 | cisagov/ansible-role-backports | [![GitHub Build Status](https://github.com/cisagov/ansible-role-backports/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/ansible-role-backports/actions)  | 5 days | False |
 | cisagov/ansible-role-banner | [![GitHub Build Status](https://github.com/cisagov/ansible-role-banner/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/ansible-role-banner/actions)  | 1 week | False |
