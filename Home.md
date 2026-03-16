@@ -1,7 +1,7 @@
 
 # APB Status
 
-## 2026-03-16T08:26:43.651635
+## 2026-03-16T09:27:42.241610
 
 ## `org:cisagov archived:false`
 
@@ -360,5 +360,5 @@
 | cisagov/vulnrichment |  No workflow |  |  |
 | cisagov/was_report | [![GitHub Build Status](https://github.com/cisagov/was_report/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/was_report/actions)  | 1 year | True |
 | cisagov/windows-commando-vm-packer | [![GitHub Build Status](https://github.com/cisagov/windows-commando-vm-packer/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/windows-commando-vm-packer/actions)  | 5 days | False |
-| cisagov/windows-server-packer | [![GitHub Build Status](https://github.com/cisagov/windows-server-packer/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/windows-server-packer/actions)  | 2 days | False |
+| cisagov/windows-server-packer | [![GitHub Build Status](https://github.com/cisagov/windows-server-packer/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/windows-server-packer/actions)  | 3 days | False |
 | cisagov/windows-vm2ami-prep | [![GitHub Build Status](https://github.com/cisagov/windows-vm2ami-prep/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/windows-vm2ami-prep/actions)  | 4 days | False |
