@@ -1,7 +1,7 @@
 
 # APB Status
 
-## 2026-04-05T07:27:35.038627
+## 2026-04-05T08:14:21.280926
 
 ## `org:cisagov archived:false`
 
@@ -57,7 +57,7 @@
 | cisagov/ansible-role-clamav | [![GitHub Build Status](https://github.com/cisagov/ansible-role-clamav/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/ansible-role-clamav/actions)  | 5 days | False |
 | cisagov/ansible-role-cloudwatch-agent | [![GitHub Build Status](https://github.com/cisagov/ansible-role-cloudwatch-agent/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/ansible-role-cloudwatch-agent/actions)  | 5 days | False |
 | cisagov/ansible-role-cobalt-strike | [![GitHub Build Status](https://github.com/cisagov/ansible-role-cobalt-strike/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/ansible-role-cobalt-strike/actions)  | 1 day | False |
-| cisagov/ansible-role-code-gov-update | [![GitHub Build Status](https://github.com/cisagov/ansible-role-code-gov-update/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/ansible-role-code-gov-update/actions)  | 1 hour | False |
+| cisagov/ansible-role-code-gov-update | [![GitHub Build Status](https://github.com/cisagov/ansible-role-code-gov-update/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/ansible-role-code-gov-update/actions)  | 2 hours | False |
 | cisagov/ansible-role-crowdstrike | [![GitHub Build Status](https://github.com/cisagov/ansible-role-crowdstrike/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/ansible-role-crowdstrike/actions)  | 3 days | False |
 | cisagov/ansible-role-cyhy-archive | [![GitHub Build Status](https://github.com/cisagov/ansible-role-cyhy-archive/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/ansible-role-cyhy-archive/actions)  | 2 days | False |
 | cisagov/ansible-role-cyhy-commander | [![GitHub Build Status](https://github.com/cisagov/ansible-role-cyhy-commander/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/ansible-role-cyhy-commander/actions)  | 5 days | False |
