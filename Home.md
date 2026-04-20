@@ -1,7 +1,7 @@
 
 # APB Status
 
-## 2026-04-20T08:49:04.811845
+## 2026-04-20T09:39:08.044427
 
 ## `org:cisagov archived:false`
 
@@ -306,7 +306,7 @@
 | cisagov/provisionaccount-role-tf-module | [![GitHub Build Status](https://github.com/cisagov/provisionaccount-role-tf-module/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/provisionaccount-role-tf-module/actions)  | 3 days | False |
 | cisagov/pshtt | [![GitHub Build Status](https://github.com/cisagov/pshtt/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/pshtt/actions)  | 4 days | False |
 | cisagov/pshtt_reporter | [![GitHub Build Status](https://github.com/cisagov/pshtt_reporter/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/pshtt_reporter/actions)  | 1 day | False |
-| cisagov/publish-egress-ip-lambda | [![GitHub Build Status](https://github.com/cisagov/publish-egress-ip-lambda/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/publish-egress-ip-lambda/actions)  | 6 days | False |
+| cisagov/publish-egress-ip-lambda |  No workflow |  |  |
 | cisagov/publish-egress-ip-terraform | [![GitHub Build Status](https://github.com/cisagov/publish-egress-ip-terraform/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/publish-egress-ip-terraform/actions)  | 3 days | False |
 | cisagov/qualys-wasreport-generator |  No workflow |  |  |
 | cisagov/s3-read-role-tf-module | [![GitHub Build Status](https://github.com/cisagov/s3-read-role-tf-module/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/s3-read-role-tf-module/actions)  | 3 days | False |
