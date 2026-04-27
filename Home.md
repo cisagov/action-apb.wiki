@@ -1,7 +1,7 @@
 
 # APB Status
 
-## 2026-04-27T07:53:29.826905
+## 2026-04-27T08:54:46.501023
 
 ## `org:cisagov archived:false`
 
@@ -113,7 +113,7 @@
 | cisagov/ansible-role-terraform | [![GitHub Build Status](https://github.com/cisagov/ansible-role-terraform/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/ansible-role-terraform/actions)  | 3 days | False |
 | cisagov/ansible-role-ufw | [![GitHub Build Status](https://github.com/cisagov/ansible-role-ufw/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/ansible-role-ufw/actions)  | 4 days | False |
 | cisagov/ansible-role-upgrade | [![GitHub Build Status](https://github.com/cisagov/ansible-role-upgrade/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/ansible-role-upgrade/actions)  | 3 days | False |
-| cisagov/ansible-role-user-with-ssh-access | [![GitHub Build Status](https://github.com/cisagov/ansible-role-user-with-ssh-access/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/ansible-role-user-with-ssh-access/actions)  | 6 days | False |
+| cisagov/ansible-role-user-with-ssh-access | [![GitHub Build Status](https://github.com/cisagov/ansible-role-user-with-ssh-access/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/ansible-role-user-with-ssh-access/actions)  | 1 week | False |
 | cisagov/ansible-role-valkey-cli | [![GitHub Build Status](https://github.com/cisagov/ansible-role-valkey-cli/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/ansible-role-valkey-cli/actions)  | 2 days | False |
 | cisagov/ansible-role-vdp-scanner | [![GitHub Build Status](https://github.com/cisagov/ansible-role-vdp-scanner/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/ansible-role-vdp-scanner/actions)  | 3 days | False |
 | cisagov/ansible-role-vnc-server | [![GitHub Build Status](https://github.com/cisagov/ansible-role-vnc-server/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/ansible-role-vnc-server/actions)  | 1 week | False |
