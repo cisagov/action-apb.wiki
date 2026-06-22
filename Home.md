@@ -1,7 +1,7 @@
 
 # APB Status
 
-## 2026-06-22T08:06:28.784208
+## 2026-06-22T10:58:04.377652
 
 ## `org:cisagov archived:false`
 
@@ -133,7 +133,7 @@
 | cisagov/code-gov-update | [![GitHub Build Status](https://github.com/cisagov/code-gov-update/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/code-gov-update/actions)  | 1 day | False |
 | cisagov/cool-accounts | [![GitHub Build Status](https://github.com/cisagov/cool-accounts/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/cool-accounts/actions)  | 4 days | False |
 | cisagov/cool-accounts-cyhy-tf-root | [![GitHub Build Status](https://github.com/cisagov/cool-accounts-cyhy-tf-root/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/cool-accounts-cyhy-tf-root/actions)  | 2 days | False |
-| cisagov/cool-accounts-userservices | [![GitHub Build Status](https://github.com/cisagov/cool-accounts-userservices/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/cool-accounts-userservices/actions)  | 5 days | False |
+| cisagov/cool-accounts-userservices | [![GitHub Build Status](https://github.com/cisagov/cool-accounts-userservices/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/cool-accounts-userservices/actions)  | 6 days | False |
 | cisagov/cool-admin-provisioner-iam | [![GitHub Build Status](https://github.com/cisagov/cool-admin-provisioner-iam/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/cool-admin-provisioner-iam/actions)  | 3 days | False |
 | cisagov/cool-assessment-images-manager-iam | [![GitHub Build Status](https://github.com/cisagov/cool-assessment-images-manager-iam/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/cool-assessment-images-manager-iam/actions)  | 3 days | False |
 | cisagov/cool-assessment-provisioner-iam | [![GitHub Build Status](https://github.com/cisagov/cool-assessment-provisioner-iam/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/cool-assessment-provisioner-iam/actions)  | 3 days | False |
@@ -147,12 +147,12 @@
 | cisagov/cool-dns-57.69.64.in-addr.arpa | [![GitHub Build Status](https://github.com/cisagov/cool-dns-57.69.64.in-addr.arpa/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/cool-dns-57.69.64.in-addr.arpa/actions)  | 3 days | False |
 | cisagov/cool-dns-certboto | [![GitHub Build Status](https://github.com/cisagov/cool-dns-certboto/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/cool-dns-certboto/actions)  | 3 days | False |
 | cisagov/cool-dns-cyber.dhs.gov | [![GitHub Build Status](https://github.com/cisagov/cool-dns-cyber.dhs.gov/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/cool-dns-cyber.dhs.gov/actions)  | 3 days | False |
-| cisagov/cool-dns-dmarc-import | [![GitHub Build Status](https://github.com/cisagov/cool-dns-dmarc-import/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/cool-dns-dmarc-import/actions)  | 6 days | False |
+| cisagov/cool-dns-dmarc-import | [![GitHub Build Status](https://github.com/cisagov/cool-dns-dmarc-import/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/cool-dns-dmarc-import/actions)  | 1 week | False |
 | cisagov/cool-iam-user-group-manager-iam | [![GitHub Build Status](https://github.com/cisagov/cool-iam-user-group-manager-iam/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/cool-iam-user-group-manager-iam/actions)  | 2 days | False |
 | cisagov/cool-images-assessment-images | [![GitHub Build Status](https://github.com/cisagov/cool-images-assessment-images/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/cool-images-assessment-images/actions)  | 5 days | False |
 | cisagov/cool-images-parameterstore | [![GitHub Build Status](https://github.com/cisagov/cool-images-parameterstore/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/cool-images-parameterstore/actions)  | 2 days | False |
 | cisagov/cool-images-vmimport | [![GitHub Build Status](https://github.com/cisagov/cool-images-vmimport/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/cool-images-vmimport/actions)  | 3 days | False |
-| cisagov/cool-master-cur | [![GitHub Build Status](https://github.com/cisagov/cool-master-cur/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/cool-master-cur/actions)  | 6 days | False |
+| cisagov/cool-master-cur | [![GitHub Build Status](https://github.com/cisagov/cool-master-cur/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/cool-master-cur/actions)  | 1 week | False |
 | cisagov/cool-ses-send-email-iam | [![GitHub Build Status](https://github.com/cisagov/cool-ses-send-email-iam/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/cool-ses-send-email-iam/actions)  | 2 days | False |
 | cisagov/cool-sharedservices-cdm | [![GitHub Build Status](https://github.com/cisagov/cool-sharedservices-cdm/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/cool-sharedservices-cdm/actions)  | 5 days | False |
 | cisagov/cool-sharedservices-freeipa | [![GitHub Build Status](https://github.com/cisagov/cool-sharedservices-freeipa/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/cool-sharedservices-freeipa/actions)  | 3 days | False |
