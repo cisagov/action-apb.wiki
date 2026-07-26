@@ -1,7 +1,7 @@
 
 # APB Status
 
-## 2026-07-26T08:03:08.788560
+## 2026-07-26T10:26:55.606410
 
 ## `org:cisagov archived:false`
 
@@ -171,7 +171,7 @@
 | cisagov/cool-windows-ami-sharing | [![GitHub Build Status](https://github.com/cisagov/cool-windows-ami-sharing/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/cool-windows-ami-sharing/actions)  | 2 days | False |
 | cisagov/coun7er |  No workflow |  |  |
 | cisagov/crossfeed |  No workflow |  |  |
-| cisagov/cset | [![GitHub Build Status](https://github.com/cisagov/cset/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/cset/actions)  | 2 days | False |
+| cisagov/cset | [![GitHub Build Status](https://github.com/cisagov/cset/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/cset/actions)  | 3 days | False |
 | cisagov/cset-analytics |  No workflow |  |  |
 | cisagov/cset-analytics-api |  No workflow |  |  |
 | cisagov/cset-analytics-cicd |  No workflow |  |  |
@@ -214,8 +214,8 @@
 | cisagov/dmarc-import |  No workflow |  |  |
 | cisagov/dmarc-import-lambda |  No workflow |  |  |
 | cisagov/dmarc-import-tf-module | [![GitHub Build Status](https://github.com/cisagov/dmarc-import-tf-module/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/dmarc-import-tf-module/actions)  | 1 day | False |
-| cisagov/docker-debian14-ansible | [![GitHub Build Status](https://github.com/cisagov/docker-debian14-ansible/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/docker-debian14-ansible/actions)  | 3 hours | False |
-| cisagov/docker-kali-ansible | [![GitHub Build Status](https://github.com/cisagov/docker-kali-ansible/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/docker-kali-ansible/actions)  | 3 hours | False |
+| cisagov/docker-debian14-ansible | [![GitHub Build Status](https://github.com/cisagov/docker-debian14-ansible/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/docker-debian14-ansible/actions)  | 6 hours | False |
+| cisagov/docker-kali-ansible | [![GitHub Build Status](https://github.com/cisagov/docker-kali-ansible/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/docker-kali-ansible/actions)  | 6 hours | False |
 | cisagov/docker-packer | [![GitHub Build Status](https://github.com/cisagov/docker-packer/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/docker-packer/actions)  | 4 days | False |
 | cisagov/dotgov-data |  No workflow |  |  |
 | cisagov/egress-assess-packer | [![GitHub Build Status](https://github.com/cisagov/egress-assess-packer/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/egress-assess-packer/actions)  | 5 days | False |
@@ -305,7 +305,7 @@
 | cisagov/provisionaccount-role-tf-module | [![GitHub Build Status](https://github.com/cisagov/provisionaccount-role-tf-module/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/provisionaccount-role-tf-module/actions)  | 1 day | False |
 | cisagov/pshtt | [![GitHub Build Status](https://github.com/cisagov/pshtt/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/pshtt/actions)  | 2 days | False |
 | cisagov/pshtt_reporter | [![GitHub Build Status](https://github.com/cisagov/pshtt_reporter/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/pshtt_reporter/actions)  | 1 day | False |
-| cisagov/publish-egress-ip-lambda | [![GitHub Build Status](https://github.com/cisagov/publish-egress-ip-lambda/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/publish-egress-ip-lambda/actions)  | 4 days | False |
+| cisagov/publish-egress-ip-lambda | [![GitHub Build Status](https://github.com/cisagov/publish-egress-ip-lambda/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/publish-egress-ip-lambda/actions)  | 5 days | False |
 | cisagov/publish-egress-ip-terraform | [![GitHub Build Status](https://github.com/cisagov/publish-egress-ip-terraform/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/publish-egress-ip-terraform/actions)  | 5 days | False |
 | cisagov/qualys-wasreport-generator |  No workflow |  |  |
 | cisagov/s3-read-role-tf-module | [![GitHub Build Status](https://github.com/cisagov/s3-read-role-tf-module/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/s3-read-role-tf-module/actions)  | 1 day | False |
