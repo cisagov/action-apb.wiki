@@ -1,7 +1,7 @@
 
 # APB Status
 
-## 2026-08-02T08:00:21.278266
+## 2026-08-02T09:54:49.679842
 
 ## `org:cisagov archived:false`
 
@@ -29,7 +29,7 @@
 | cisagov/ScubaGoggles |  No workflow |  |  |
 | cisagov/Sogu |  No workflow |  |  |
 | cisagov/VINCE-NT |  No workflow |  |  |
-| cisagov/XFD | [![GitHub Build Status](https://github.com/cisagov/XFD/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/XFD/actions)  | 1 day | False |
+| cisagov/XFD | [![GitHub Build Status](https://github.com/cisagov/XFD/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/XFD/actions)  | 2 days | False |
 | cisagov/action-apb | [![GitHub Build Status](https://github.com/cisagov/action-apb/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/action-apb/actions)  | 4 days | False |
 | cisagov/action-apb-dashboard | [![GitHub Build Status](https://github.com/cisagov/action-apb-dashboard/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/action-apb-dashboard/actions)  | 1 day | False |
 | cisagov/action-blacken-python2 | [![GitHub Build Status](https://github.com/cisagov/action-blacken-python2/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/action-blacken-python2/actions)  | 4 days | False |
@@ -214,8 +214,8 @@
 | cisagov/dmarc-import |  No workflow |  |  |
 | cisagov/dmarc-import-lambda |  No workflow |  |  |
 | cisagov/dmarc-import-tf-module | [![GitHub Build Status](https://github.com/cisagov/dmarc-import-tf-module/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/dmarc-import-tf-module/actions)  | 1 day | False |
-| cisagov/docker-debian14-ansible | [![GitHub Build Status](https://github.com/cisagov/docker-debian14-ansible/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/docker-debian14-ansible/actions)  | 3 hours | False |
-| cisagov/docker-kali-ansible | [![GitHub Build Status](https://github.com/cisagov/docker-kali-ansible/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/docker-kali-ansible/actions)  | 3 hours | False |
+| cisagov/docker-debian14-ansible | [![GitHub Build Status](https://github.com/cisagov/docker-debian14-ansible/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/docker-debian14-ansible/actions)  | 5 hours | False |
+| cisagov/docker-kali-ansible | [![GitHub Build Status](https://github.com/cisagov/docker-kali-ansible/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/docker-kali-ansible/actions)  | 5 hours | False |
 | cisagov/docker-packer | [![GitHub Build Status](https://github.com/cisagov/docker-packer/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/docker-packer/actions)  | 4 days | False |
 | cisagov/dotgov-data |  No workflow |  |  |
 | cisagov/egress-assess-packer | [![GitHub Build Status](https://github.com/cisagov/egress-assess-packer/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/egress-assess-packer/actions)  | 5 days | False |
@@ -327,7 +327,7 @@
 | cisagov/skeleton-docker | [![GitHub Build Status](https://github.com/cisagov/skeleton-docker/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/skeleton-docker/actions)  | 1 day | False |
 | cisagov/skeleton-generic | [![GitHub Build Status](https://github.com/cisagov/skeleton-generic/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/skeleton-generic/actions)  | 2 days | False |
 | cisagov/skeleton-packer | [![GitHub Build Status](https://github.com/cisagov/skeleton-packer/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/skeleton-packer/actions)  | 4 days | False |
-| cisagov/skeleton-python-library | [![GitHub Build Status](https://github.com/cisagov/skeleton-python-library/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/skeleton-python-library/actions)  | 2 days | False |
+| cisagov/skeleton-python-library | [![GitHub Build Status](https://github.com/cisagov/skeleton-python-library/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/skeleton-python-library/actions)  | 3 days | False |
 | cisagov/skeleton-tf-module | [![GitHub Build Status](https://github.com/cisagov/skeleton-tf-module/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/skeleton-tf-module/actions)  | 3 days | False |
 | cisagov/skeleton-tf-root-module | [![GitHub Build Status](https://github.com/cisagov/skeleton-tf-root-module/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/skeleton-tf-root-module/actions)  | 4 days | False |
 | cisagov/skeleton-typescript |  No workflow |  |  |
