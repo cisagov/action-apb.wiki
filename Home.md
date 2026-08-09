@@ -1,7 +1,7 @@
 
 # APB Status
 
-## 2026-08-09T09:27:36.487585
+## 2026-08-09T10:20:38.576307
 
 ## `org:cisagov archived:false`
 
@@ -38,7 +38,7 @@
 | cisagov/action-job-preamble | [![GitHub Build Status](https://github.com/cisagov/action-job-preamble/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/action-job-preamble/actions)  | 3 days | False |
 | cisagov/action-lineage | [![GitHub Build Status](https://github.com/cisagov/action-lineage/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/action-lineage/actions)  | 4 days | False |
 | cisagov/admiral | [![GitHub Build Status](https://github.com/cisagov/admiral/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/admiral/actions)  | 4 days | False |
-| cisagov/admiral-docker | [![GitHub Build Status](https://github.com/cisagov/admiral-docker/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/admiral-docker/actions)  | 1 day | False |
+| cisagov/admiral-docker | [![GitHub Build Status](https://github.com/cisagov/admiral-docker/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/admiral-docker/actions)  | 34 seconds | False |
 | cisagov/ami-build-iam-user-tf-module | [![GitHub Build Status](https://github.com/cisagov/ami-build-iam-user-tf-module/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/ami-build-iam-user-tf-module/actions)  | 4 days | False |
 | cisagov/ami-launch-permission-tf-module | [![GitHub Build Status](https://github.com/cisagov/ami-launch-permission-tf-module/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/ami-launch-permission-tf-module/actions)  | 1 day | False |
 | cisagov/ansible-manage-user | [![GitHub Build Status](https://github.com/cisagov/ansible-manage-user/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/ansible-manage-user/actions)  | 5 days | False |
@@ -215,8 +215,8 @@
 | cisagov/dmarc-import |  No workflow |  |  |
 | cisagov/dmarc-import-lambda |  No workflow |  |  |
 | cisagov/dmarc-import-tf-module | [![GitHub Build Status](https://github.com/cisagov/dmarc-import-tf-module/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/dmarc-import-tf-module/actions)  | 1 day | False |
-| cisagov/docker-debian14-ansible | [![GitHub Build Status](https://github.com/cisagov/docker-debian14-ansible/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/docker-debian14-ansible/actions)  | 6 hours | False |
-| cisagov/docker-kali-ansible | [![GitHub Build Status](https://github.com/cisagov/docker-kali-ansible/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/docker-kali-ansible/actions)  | 6 hours | False |
+| cisagov/docker-debian14-ansible | [![GitHub Build Status](https://github.com/cisagov/docker-debian14-ansible/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/docker-debian14-ansible/actions)  | 7 hours | False |
+| cisagov/docker-kali-ansible | [![GitHub Build Status](https://github.com/cisagov/docker-kali-ansible/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/docker-kali-ansible/actions)  | 7 hours | False |
 | cisagov/docker-packer | [![GitHub Build Status](https://github.com/cisagov/docker-packer/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/docker-packer/actions)  | 4 days | False |
 | cisagov/dotgov-data |  No workflow |  |  |
 | cisagov/egress-assess-packer | [![GitHub Build Status](https://github.com/cisagov/egress-assess-packer/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/egress-assess-packer/actions)  | 4 days | False |
@@ -240,7 +240,7 @@
 | cisagov/github-actions-python-docker |  No workflow |  |  |
 | cisagov/github-actions-workflows | [![GitHub Build Status](https://github.com/cisagov/github-actions-workflows/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/github-actions-workflows/actions)  | 4 days | False |
 | cisagov/github_org_name_change |  No workflow |  |  |
-| cisagov/gophish-docker | [![GitHub Build Status](https://github.com/cisagov/gophish-docker/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/gophish-docker/actions)  | 1 day | False |
+| cisagov/gophish-docker | [![GitHub Build Status](https://github.com/cisagov/gophish-docker/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/gophish-docker/actions)  | 1 minute | False |
 | cisagov/gophish-tools | [![GitHub Build Status](https://github.com/cisagov/gophish-tools/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/gophish-tools/actions)  | 3 days | False |
 | cisagov/guacamole-composition | [![GitHub Build Status](https://github.com/cisagov/guacamole-composition/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/guacamole-composition/actions)  | 1 day | False |
 | cisagov/guacamole-packer | [![GitHub Build Status](https://github.com/cisagov/guacamole-packer/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/guacamole-packer/actions)  | 3 days | False |
