@@ -1,7 +1,7 @@
 
 # APB Status
 
-## 2026-08-17T08:29:26.424832
+## 2026-08-17T09:28:45.297070
 
 ## `org:cisagov archived:false`
 
@@ -172,7 +172,7 @@
 | cisagov/cool-windows-ami-sharing | [![GitHub Build Status](https://github.com/cisagov/cool-windows-ami-sharing/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/cool-windows-ami-sharing/actions)  | 2 days | False |
 | cisagov/coun7er |  No workflow |  |  |
 | cisagov/crossfeed |  No workflow |  |  |
-| cisagov/cset | [![GitHub Build Status](https://github.com/cisagov/cset/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/cset/actions)  | 3 weeks | True |
+| cisagov/cset | [![GitHub Build Status](https://github.com/cisagov/cset/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/cset/actions)  | 4 weeks | True |
 | cisagov/cset-analytics |  No workflow |  |  |
 | cisagov/cset-analytics-api |  No workflow |  |  |
 | cisagov/cset-analytics-cicd |  No workflow |  |  |
