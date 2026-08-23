@@ -1,7 +1,7 @@
 
 # APB Status
 
-## 2026-08-23T08:15:39.182641
+## 2026-08-23T09:16:36.310660
 
 ## `org:cisagov archived:false`
 
@@ -30,7 +30,7 @@
 | cisagov/Sogu |  No workflow |  |  |
 | cisagov/TAXII-Server |  No workflow |  |  |
 | cisagov/VINCE-NT |  No workflow |  |  |
-| cisagov/XFD | [![GitHub Build Status](https://github.com/cisagov/XFD/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/XFD/actions)  | 2 days | False |
+| cisagov/XFD | [![GitHub Build Status](https://github.com/cisagov/XFD/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/XFD/actions)  | 3 days | False |
 | cisagov/action-apb | [![GitHub Build Status](https://github.com/cisagov/action-apb/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/action-apb/actions)  | 3 days | False |
 | cisagov/action-apb-dashboard | [![GitHub Build Status](https://github.com/cisagov/action-apb-dashboard/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/action-apb-dashboard/actions)  | 3 days | False |
 | cisagov/action-blacken-python2 | [![GitHub Build Status](https://github.com/cisagov/action-blacken-python2/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/action-blacken-python2/actions)  | 6 days | False |
@@ -215,8 +215,8 @@
 | cisagov/dmarc-import |  No workflow |  |  |
 | cisagov/dmarc-import-lambda |  No workflow |  |  |
 | cisagov/dmarc-import-tf-module | [![GitHub Build Status](https://github.com/cisagov/dmarc-import-tf-module/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/dmarc-import-tf-module/actions)  | 1 day | False |
-| cisagov/docker-debian14-ansible | [![GitHub Build Status](https://github.com/cisagov/docker-debian14-ansible/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/docker-debian14-ansible/actions)  | 6 hours | False |
-| cisagov/docker-kali-ansible | [![GitHub Build Status](https://github.com/cisagov/docker-kali-ansible/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/docker-kali-ansible/actions)  | 6 hours | False |
+| cisagov/docker-debian14-ansible | [![GitHub Build Status](https://github.com/cisagov/docker-debian14-ansible/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/docker-debian14-ansible/actions)  | 7 hours | False |
+| cisagov/docker-kali-ansible | [![GitHub Build Status](https://github.com/cisagov/docker-kali-ansible/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/docker-kali-ansible/actions)  | 7 hours | False |
 | cisagov/docker-packer | [![GitHub Build Status](https://github.com/cisagov/docker-packer/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/docker-packer/actions)  | 3 days | False |
 | cisagov/dotgov-data |  No workflow |  |  |
 | cisagov/egress-assess-packer | [![GitHub Build Status](https://github.com/cisagov/egress-assess-packer/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/egress-assess-packer/actions)  | 4 days | False |
