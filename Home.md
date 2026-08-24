@@ -1,7 +1,7 @@
 
 # APB Status
 
-## 2026-08-24T07:48:24.606142
+## 2026-08-24T08:34:28.583891
 
 ## `org:cisagov archived:false`
 
@@ -30,7 +30,7 @@
 | cisagov/Sogu |  No workflow |  |  |
 | cisagov/TAXII-Server |  No workflow |  |  |
 | cisagov/VINCE-NT |  No workflow |  |  |
-| cisagov/XFD | [![GitHub Build Status](https://github.com/cisagov/XFD/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/XFD/actions)  | 3 days | False |
+| cisagov/XFD | [![GitHub Build Status](https://github.com/cisagov/XFD/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/XFD/actions)  | 4 days | False |
 | cisagov/action-apb | [![GitHub Build Status](https://github.com/cisagov/action-apb/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/action-apb/actions)  | 4 days | False |
 | cisagov/action-apb-dashboard | [![GitHub Build Status](https://github.com/cisagov/action-apb-dashboard/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/action-apb-dashboard/actions)  | 4 days | False |
 | cisagov/action-blacken-python2 | [![GitHub Build Status](https://github.com/cisagov/action-blacken-python2/actions/workflows/build.yml/badge.svg)](https://github.com/cisagov/action-blacken-python2/actions)  | 1 week | False |
